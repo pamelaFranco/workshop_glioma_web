@@ -77,6 +77,20 @@ author_profile: true
   margin: 20px 0 32px 0;
 }
 
+/* Grid específico de 2 columnas para los Trabajos Seleccionados */
+.posters-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: 20px 0 32px 0;
+}
+
+@media (max-width: 768px) {
+  .posters-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Tarjetas de Trabajos Seleccionados */
 .poster-card {
   background: #ffffff;
@@ -306,7 +320,7 @@ author_profile: true
   </div>
   <p style="margin-top: 0; color: #64748b; font-size: 0.95rem;">Conoce las investigaciones evaluadas y aceptadas por el Comité Científico del workshop:</p>
 
-  <div class="cards-grid">
+  <div class="posters-grid">
     
     <!-- Trabajo 1 -->
     <div class="poster-card">
