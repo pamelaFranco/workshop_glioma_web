@@ -18,33 +18,33 @@ author_profile: true
   margin-bottom: 24px;
 }
 
-/* Alerta de Fecha Límite */
-.deadline-banner {
+/* Banner de Estado de Convocatoria */
+.status-banner {
   display: flex;
   align-items: center;
   gap: 14px;
-  background: linear-gradient(135deg, #fff5f5 0%, #fef2f2 100%);
-  border: 1px solid #fecaca;
-  border-left: 5px solid #A63737;
+  background: linear-gradient(135deg, #faf8ff 0%, #f3effb 100%);
+  border: 1px solid #d8b4fe;
+  border-left: 5px solid #402C7C;
   border-radius: 10px;
   padding: 16px 20px;
   margin: 24px 0 36px 0;
-  box-shadow: 0 2px 8px rgba(166, 55, 55, 0.06);
+  box-shadow: 0 2px 8px rgba(64, 44, 124, 0.06);
 }
 
-.deadline-icon {
+.status-icon {
   flex-shrink: 0;
   width: 40px;
   height: 40px;
-  background-color: #fee2e2;
-  color: #A63737;
+  background-color: #ede9fe;
+  color: #402C7C;
   border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-/* Encabezados de Pasos */
+/* Encabezados de Sección */
 .step-header {
   display: flex;
   align-items: center;
@@ -69,7 +69,7 @@ author_profile: true
   color: #1e293b;
 }
 
-/* Grid y Tarjetas de Plantillas */
+/* Grid y Tarjetas */
 .cards-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -77,6 +77,60 @@ author_profile: true
   margin: 20px 0 32px 0;
 }
 
+/* Tarjetas de Trabajos Seleccionados */
+.poster-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #402C7C;
+  border-radius: 12px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.poster-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px -6px rgba(64, 44, 124, 0.12);
+}
+
+.poster-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #402C7C;
+  background: #ede9fe;
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.poster-title {
+  margin: 0 0 10px 0 !important;
+  font-size: 1.05rem;
+  color: #1e293b;
+  line-height: 1.35;
+}
+
+.poster-authors {
+  font-size: 0.86rem;
+  color: #475569;
+  margin-bottom: 10px;
+  line-height: 1.45;
+}
+
+.poster-affiliations {
+  font-size: 0.78rem;
+  color: #64748b;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 10px;
+  margin-top: auto;
+}
+
+/* Tarjetas de Plantillas */
 .template-card {
   background: #ffffff;
   border: 1px solid #e2e8f0;
@@ -142,37 +196,6 @@ author_profile: true
   background: #0d9488;
   border-color: #0d9488;
   color: #ffffff !important;
-}
-
-/* Caja Contenedora del CTA Principal */
-.cta-box {
-  background: linear-gradient(180deg, #faf8ff 0%, #f3effb 100%);
-  border: 1px solid #e2d9f3;
-  border-radius: 14px;
-  padding: 32px 24px;
-  text-align: center;
-  margin: 20px 0 44px 0;
-}
-
-.btn-primary-cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  background: linear-gradient(135deg, #4c3592 0%, #37246e 100%);
-  color: #ffffff !important;
-  padding: 15px 34px;
-  border-radius: 999px;
-  text-decoration: none !important;
-  font-weight: 600;
-  font-size: 1rem;
-  box-shadow: 0 6px 18px rgba(64, 44, 124, 0.28);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.btn-primary-cta:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(64, 44, 124, 0.38);
 }
 
 /* Tarjetas del Comité */
@@ -262,78 +285,92 @@ author_profile: true
 
 <div class="resumenes-page">
 
-  <h2>Envío de Resúmenes (Abstracts)</h2>
-  <p class="resumenes-intro">Invitamos a investigadores y especialistas a presentar trabajos relacionados con procesamiento de imágenes médicas, Machine Learning / Deep Learning y aplicaciones clínicas en salud.</p>
+  <h2>Resúmenes y Sesión de Pósteres</h2>
+  <p class="resumenes-intro">Investigaciones seleccionadas sobre procesamiento de imágenes médicas, Machine Learning / Deep Learning y aplicaciones clínicas en neurooncología.</p>
 
-  <!-- Banner de Fecha Límite -->
-  <div class="deadline-banner">
-    <div class="deadline-icon">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+  <!-- Banner de Estado -->
+  <div class="status-banner">
+    <div class="status-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
     </div>
     <div>
-      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: #A63737; font-weight: 700;">Fecha límite de recepción</div>
-      <div style="font-size: 0.98rem; color: #1e293b; font-weight: 600;">15 de noviembre de 2026, 23:59 hrs (GMT-4 / Hora de Chile)</div>
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: #402C7C; font-weight: 700;">Convocatoria Cerrada · Programa Confirmado</div>
+      <div style="font-size: 0.96rem; color: #1e293b; font-weight: 600;">Presentación de pósteres: 10 de diciembre de 2026 — Universidad Andrés Bello, Santiago</div>
     </div>
   </div>
 
-  <!-- Paso 1 -->
+  <!-- Sección Principal: Trabajos Seleccionados -->
   <div class="step-header">
-    <span class="step-badge">Paso 1</span>
-    <h3 class="step-title">Descarga la plantilla oficial</h3>
+    <span class="step-badge">Selección 2026</span>
+    <h3 class="step-title">Trabajos Seleccionados</h3>
   </div>
-  <p style="margin-top: 0; color: #64748b; font-size: 0.95rem;">Selecciona el formato de tu preferencia para preparar tu resumen:</p>
+  <p style="margin-top: 0; color: #64748b; font-size: 0.95rem;">Conoce las investigaciones evaluadas y aceptadas por el Comité Científico del workshop:</p>
 
   <div class="cards-grid">
-    <!-- Opción A: Word -->
-    <div class="template-card word-card">
+    
+    <!-- Trabajo 1 -->
+    <div class="poster-card">
       <div>
-        <div class="card-icon-box word-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+        <span class="poster-tag">Póster 01 · Multimodal DL</span>
+        <h4 class="poster-title">Multimodal Treatment Response Stratification in Diffuse Gliomas Using a Late-Fusion Deep Neural Network</h4>
+        <div class="poster-authors">
+          <strong>Ana Pérez-Martín</strong>, María Y. Martín Moreira, Javier Hermoso-Gil, Alejandro Alonso-Puig, O. Casanova-Carvajal
         </div>
-        <h4 style="margin: 0 0 6px 0; color: #1e293b; font-size: 1.08rem;">Formato Microsoft Word</h4>
-        <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 22px; line-height: 1.45;">Documento <code>.docx</code> con márgenes y estilos preconfigurados, listo para editar en Word o Google Docs.</p>
       </div>
-      <a href="https://docs.google.com/document/d/1190HBUgn2zWm8GyvswGrgzw2nrgt1yDC/edit?usp=drive_link&ouid=100388382858978154255&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="btn-outline btn-word">
-        Descargar plantilla (.docx)
-      </a>
+      <div class="poster-affiliations">
+        UNED · Universidad Alfonso X El Sabio · Universidad Politécnica de Madrid (España)
+      </div>
     </div>
 
-    <!-- Opción B: LaTeX -->
-    <div class="template-card latex-card">
+    <!-- Trabajo 2 -->
+    <div class="poster-card">
       <div>
-        <div class="card-icon-box latex-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+        <span class="poster-tag">Póster 02 · Conectómica & SHAP</span>
+        <h4 class="poster-title">¿Qué mide realmente una centralidad multicapa estructura-función? Auditoría exploratoria dMRI + fMRI en 25 pacientes con tumor cerebral y 11 controles</h4>
+        <div class="poster-authors">
+          <strong>Matías Alonso Fernández Gómez</strong>
         </div>
-        <h4 style="margin: 0 0 6px 0; color: #1e293b; font-size: 1.08rem;">Formato LaTeX</h4>
-        <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 22px; line-height: 1.45;">Archivos fuente (<code>.tex</code>) y recursos listos para compilar directamente en Overleaf o de forma local.</p>
       </div>
-      <a href="https://github.com/pamelaFranco/workshop_glioma/blob/main/Formato%20Abstract/Formato_Resumen___Workshop_IA_Interpretable_Neurooncologia.zip" target="_blank" rel="noopener noreferrer" class="btn-outline btn-latex">
-        Descargar desde GitHub (.zip)
-      </a>
+      <div class="poster-affiliations">
+        Universidad Andrés Bello (Chile)
+      </div>
     </div>
-  </div>
 
-  <!-- Paso 2 -->
-  <div class="step-header">
-    <span class="step-badge">Paso 2</span>
-    <h3 class="step-title">Registra y envía tu propuesta</h3>
-  </div>
+    <!-- Trabajo 3 -->
+    <div class="poster-card">
+      <div>
+        <span class="poster-tag">Póster 03 · Low-Field fMRI</span>
+        <h4 class="poster-title">Activation Detection and Hemodynamic Response Function Estimation in Low-Field (0.55 T) Task fMRI: A Preliminary Comparison with 1.5 T</h4>
+        <div class="poster-authors">
+          <strong>Matías Ávila</strong>, Fernando Ramírez, Ignacio Celis, Cristian Montalba, Cristián Tejos, Marcelo E. Andía, Stéren Chabert
+        </div>
+      </div>
+      <div class="poster-affiliations">
+        Universidad de Valparaíso · Pontificia Universidad Católica de Chile · Instituto Milenio iHEALTH
+      </div>
+    </div>
 
-  <div class="cta-box">
-    <p style="max-width: 540px; margin: 0 auto 22px auto; color: #475569; font-size: 0.96rem;">
-      Una vez finalizado tu documento según el formato oficial, completa el formulario en línea para adjuntar tu resumen.
-    </p>
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLScrvB4-sUyraLQAthbE9K0Ph2O1xWT8xWlNHzRo8drDvrYp3Q/viewform?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-primary-cta">
-      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"></path><path d="M22 2l-7 20-4-9-9-4 20-7z"></path></svg>
-      Enviar mi Abstract Aquí
-    </a>
+    <!-- Trabajo 4 -->
+    <div class="poster-card">
+      <div>
+        <span class="poster-tag">Póster 04 · Segmentación</span>
+        <h4 class="poster-title">Segmentación de gliomas a partir de RM T1w sin contraste: validación frente a anotaciones de radiólogo</h4>
+        <div class="poster-authors">
+          <strong>Francisco Puente</strong>, Juan Miguel Muñoz, Ana María Salas, Cristian Montalba, Ignacio Espinoza, Pamela A. Franco Leiva, M. Daniela Cornejo
+        </div>
+      </div>
+      <div class="poster-affiliations">
+        Pontificia Universidad Católica de Chile
+      </div>
+    </div>
+
   </div>
 
   <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 40px 0;">
 
   <!-- Comité Científico y Organización -->
   <h3 style="color: #1e293b; margin-bottom: 6px;">Comité Científico y Coordinación</h3>
-  <p style="font-size: 0.95rem; color: #64748b; margin-top: 0; margin-bottom: 22px;">Los trabajos recibidos serán evaluados por el comité científico y la dirección del workshop:</p>
+  <p style="font-size: 0.95rem; color: #64748b; margin-top: 0; margin-bottom: 22px;">Los trabajos seleccionados fueron evaluados por el comité científico y la dirección del workshop:</p>
 
   <div class="cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));">
     <!-- Comité Científico -->
@@ -387,5 +424,44 @@ author_profile: true
       <iframe src="https://capable-blini-b87ae4.netlify.app/" width="100%" height="100%" style="border: none;" loading="lazy" title="Visualización 3D del Hemisferio"></iframe>
     </div>
   </details>
+
+  <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 40px 0;">
+
+  <!-- Archivo de Plantillas (Referencia) -->
+  <div class="step-header">
+    <span class="step-badge">Archivo</span>
+    <h3 class="step-title">Plantillas de referencia</h3>
+  </div>
+  <p style="margin-top: 0; color: #64748b; font-size: 0.95rem;">Formatos oficiales utilizados durante el proceso de postulación:</p>
+
+  <div class="cards-grid">
+    <!-- Opción A: Word -->
+    <div class="template-card word-card">
+      <div>
+        <div class="card-icon-box word-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+        </div>
+        <h4 style="margin: 0 0 6px 0; color: #1e293b; font-size: 1.08rem;">Formato Microsoft Word</h4>
+        <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 22px; line-height: 1.45;">Documento <code>.docx</code> con márgenes y estilos preconfigurados.</p>
+      </div>
+      <a href="https://docs.google.com/document/d/1190HBUgn2zWm8GyvswGrgzw2nrgt1yDC/edit?usp=drive_link&ouid=100388382858978154255&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="btn-outline btn-word">
+        Ver plantilla (.docx)
+      </a>
+    </div>
+
+    <!-- Opción B: LaTeX -->
+    <div class="template-card latex-card">
+      <div>
+        <div class="card-icon-box latex-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+        </div>
+        <h4 style="margin: 0 0 6px 0; color: #1e293b; font-size: 1.08rem;">Formato LaTeX</h4>
+        <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 22px; line-height: 1.45;">Archivos fuente (<code>.tex</code>) y recursos para Overleaf o compilación local.</p>
+      </div>
+      <a href="https://github.com/pamelaFranco/workshop_glioma/blob/main/Formato%20Abstract/Formato_Resumen___Workshop_IA_Interpretable_Neurooncologia.zip" target="_blank" rel="noopener noreferrer" class="btn-outline btn-latex">
+        Ver en GitHub (.zip)
+      </a>
+    </div>
+  </div>
 
 </div>
