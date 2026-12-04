@@ -77,8 +77,8 @@ author_profile: true
   margin: 20px 0 32px 0;
 }
 
-/* Grid específico de 2 columnas para los Trabajos Seleccionados */
-.posters-grid {
+/* Grid de 2 columnas (2x2) para Trabajos Seleccionados y Comité */
+.two-col-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
@@ -86,7 +86,7 @@ author_profile: true
 }
 
 @media (max-width: 768px) {
-  .posters-grid {
+  .two-col-grid {
     grid-template-columns: 1fr;
   }
 }
@@ -331,7 +331,7 @@ author_profile: true
   </div>
   <p style="margin-top: 0; color: #64748b; font-size: 0.95rem;">Conoce las investigaciones evaluadas y aceptadas por el Comité Científico del workshop:</p>
 
-  <div class="posters-grid">
+  <div class="two-col-grid">
     
     <!-- Trabajo 1 -->
     <div class="poster-card">
@@ -400,7 +400,7 @@ author_profile: true
   <h3 style="color: #1e293b; margin-bottom: 6px;">Comité Científico y Coordinación</h3>
   <p style="font-size: 0.95rem; color: #64748b; margin-top: 0; margin-bottom: 22px;">Los trabajos seleccionados fueron evaluados por el comité científico, el panel evaluador ad hoc y la dirección del workshop:</p>
 
-  <div class="cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));">
+  <div class="two-col-grid">
     <!-- Comité Científico -->
     <div class="committee-card">
       <h4 class="committee-role">Comité Científico</h4>
