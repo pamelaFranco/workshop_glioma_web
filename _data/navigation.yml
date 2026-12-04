@@ -32,6 +32,9 @@ main:
 
   - title: "Prensa"
     url: /prensa/
+
+ # - title: "Galería"
+ #   url: /galeria/
     
     
 
