@@ -125,7 +125,7 @@ author_profile: true
   }
 
   /* -------------------------------------------------------------
-2. DIRECTORIO DE EXPOSITORES (Tarjetas 2 Columnas)
+2. DIRECTORIO DE EXPOSITORES (Tarjetas 2 Columnas con Foto)
   ------------------------------------------------------------- */
   .grid-speakers {
     display: grid;
@@ -161,23 +161,25 @@ author_profile: true
   }
 
   .speaker-avatar {
-    width: 42px;
-    height: 42px;
+    width: 50px;
+    height: 50px;
     border-radius: 50%;
-    background: rgba(7, 78, 140, 0.09);
-    color: var(--secondary);
-    font-weight: 800;
-    font-size: 0.85rem;
+    background: #f1f5f9;
+    border: 2px solid #e2e8f0;
+    overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    letter-spacing: 0.5px;
   }
 
-  .speaker-card:nth-child(even) .speaker-avatar {
-    background: rgba(64, 44, 124, 0.09);
-    color: var(--accent);
+  .speaker-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    margin: 0 !important;
   }
 
   .speaker-info {
@@ -458,7 +460,9 @@ author_profile: true
 <div class="grid-speakers">
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">HR</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/bio-photo.jpg' | relative_url }}" alt="Dr. Héctor Ramos">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">Dr. Héctor Ramos</span>
         <span class="speaker-topic">Neurooncología Clínica</span>
@@ -479,7 +483,9 @@ author_profile: true
 
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">AC</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/AC.png' | relative_url }}" alt="TM. Alejandro Cerda">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">TM. Alejandro Cerda</span>
         <span class="speaker-topic">Protocolos Clínicos en Gliomas</span>
@@ -500,7 +506,9 @@ author_profile: true
 
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">IE</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/IE.jpg' | relative_url }}" alt="Dr. Ignacio Espinoza">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">Dr. Ignacio Espinoza</span>
         <span class="speaker-topic">Física de la RM</span>
@@ -521,7 +529,9 @@ author_profile: true
 
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">HM</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/HM.png' | relative_url }}" alt="Dr. Hernán Mella">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">Dr. Hernán Mella</span>
         <span class="speaker-topic">Artefactos en RM</span>
@@ -542,7 +552,9 @@ author_profile: true
 
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">CM</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/CM.jpg' | relative_url }}" alt="MSc. Cristian Montalba">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">MSc. Cristian Montalba</span>
         <span class="speaker-topic">Difusión y Tractografía</span>
@@ -563,7 +575,9 @@ author_profile: true
 
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">DC</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/MC.png' | relative_url }}" alt="Dra. M. Daniela Cornejo">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">Dra. M. Daniela Cornejo</span>
         <span class="speaker-topic">Mapeo Funcional fMRI</span>
@@ -584,7 +598,9 @@ author_profile: true
 
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">DO</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/DO.png' | relative_url }}" alt="Dr. David Ortiz-Puerta">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">Dr. David Ortiz-Puerta</span>
         <span class="speaker-topic">PINNs y Modelado BOLD</span>
@@ -605,7 +621,9 @@ author_profile: true
 
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">AE</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/AE.png' | relative_url }}" alt="Dr. Antonio Eblen-Zajjur">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">Dr. Antonio Eblen-Zajjur</span>
         <span class="speaker-topic">Neurovascular y fNIRS</span>
@@ -626,7 +644,9 @@ author_profile: true
 
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">JS</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/JS.png' | relative_url }}" alt="Dr. Julio Sotelo">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">Dr. Julio Sotelo</span>
         <span class="speaker-topic">Hemodinámica y FEM</span>
@@ -647,7 +667,9 @@ author_profile: true
 
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">DM</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/DM.jpg' | relative_url }}" alt="Dr. Domingo Mery">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">Dr. Domingo Mery</span>
         <span class="speaker-topic">Machine Learning</span>
@@ -664,7 +686,9 @@ author_profile: true
 
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">PC</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/PC.png' | relative_url }}" alt="Dra. Paola Caprile">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">Dra. Paola Caprile</span>
         <span class="speaker-topic">Radiómica</span>
@@ -681,7 +705,9 @@ author_profile: true
 
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">PF</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/PF.jpg' | relative_url }}" alt="Dra. Pamela Franco">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">Dra. Pamela Franco</span>
         <span class="speaker-topic">IA e Interpretabilidad</span>
@@ -702,7 +728,9 @@ author_profile: true
 
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">DM</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/DMellado.png' | relative_url }}" alt="Dr. Diego Mellado">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">Dr. Diego Mellado</span>
         <span class="speaker-topic">Interpretabilidad Visual</span>
@@ -723,7 +751,9 @@ author_profile: true
 
   <div class="speaker-card">
     <div class="speaker-main">
-      <div class="speaker-avatar">LJ</div>
+      <div class="speaker-avatar">
+        <img src="{{ '/images/LJ.png' | relative_url }}" alt="Dra. Liliana Jorquera">
+      </div>
       <div class="speaker-info">
         <span class="speaker-name">Dra. Liliana Jorquera</span>
         <span class="speaker-topic">IEEE EMBS Chile</span>
