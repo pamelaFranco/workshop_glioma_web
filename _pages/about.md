@@ -757,7 +757,7 @@ Este encuentro ofrece una inmersión teórico-práctica en el pipeline avanzado 
     <li class="ws-talk-item">
       <div class="ws-talk-title">Optimización y Protocolos de RM</div>
       <div class="ws-talk-desc">Configuración óptima de secuencias y el rol del Tecnólogo Médico en la reproducibilidad multicéntrica.</div>
-      <span class="ws-speaker-badge">TM. Alejandro Cerda · UNAB / ISMRT Sección Chile</span>
+      <span class="ws-speaker-badge">Mg. Alejandro Cerda · UNAB / ISMRT Sección Chile</span>
     </li>
     <li class="ws-talk-item">
       <div class="ws-talk-title">Física de la RM y Espacio K</div>
@@ -779,7 +779,7 @@ Este encuentro ofrece una inmersión teórico-práctica en el pipeline avanzado 
     <li class="ws-talk-item">
       <div class="ws-talk-title">Microestructura por Difusión</div>
       <div class="ws-talk-desc">Exploración del Tensor de Difusión (DTI), métricas de anisotropía (FA, MD) y preservación de tractos de materia blanca.</div>
-      <span class="ws-speaker-badge">MSc. Cristian Montalba · UC / iHEALTH</span>
+      <span class="ws-speaker-badge">Mg. Cristian Montalba · UC / iHEALTH</span>
     </li>
     <li class="ws-talk-item">
       <div class="ws-talk-title">Mapeo Funcional (fMRI)</div>
@@ -866,7 +866,7 @@ Este encuentro ofrece una inmersión teórico-práctica en el pipeline avanzado 
     <div>
       <div style="color: var(--secondary); font-size: 0.73rem; text-transform: uppercase; font-weight: 800; letter-spacing: 0.05em; margin-bottom: 8px;">Scientific Committee</div>
       <ul style="margin: 0; padding-left: 16px; font-size: 0.9rem; color: var(--dark); line-height: 1.55;">
-        <li><strong>MSc. Cristian Montalba</strong> <span style="font-size: 0.7rem; background: var(--secondary-soft); color: var(--secondary); padding: 1px 6px; border-radius: 4px; font-weight: 700;">Chair</span> <span style="color: var(--text-muted); font-size: 0.82rem;">· UC</span></li>
+        <li><strong>Mg. Cristian Montalba</strong> <span style="font-size: 0.7rem; background: var(--secondary-soft); color: var(--secondary); padding: 1px 6px; border-radius: 4px; font-weight: 700;">Chair</span> <span style="color: var(--text-muted); font-size: 0.82rem;">· UC</span></li>
         <li><strong>Dra. M. Daniela Cornejo</strong> <span style="color: var(--text-muted); font-size: 0.82rem;">· UC</span></li>
         <li><strong>Dr. Ignacio Espinoza</strong> <span style="color: var(--text-muted); font-size: 0.82rem;">· UC</span></li>
       </ul>
