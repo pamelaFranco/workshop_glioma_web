@@ -18,6 +18,7 @@ redirect_from:
     --emerald: #15803d;
     --emerald-soft: #f0fdf4;
     --dark: #0f172a;
+    --heading-match: #494e52;
     --text-body: #334155;
     --text-muted: #64748b;
     --surface: #ffffff;
@@ -28,10 +29,12 @@ redirect_from:
     --shadow-hover: 0 12px 28px rgba(15, 23, 42, 0.1);
     --radius-lg: 14px;
     --radius-md: 10px;
+    --font-base: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
   }
 
   /* Contenedor base y tipografía */
   .ws-wrapper {
+    font-family: var(--font-base);
     color: var(--text-body);
     line-height: 1.65;
   }
@@ -54,16 +57,18 @@ redirect_from:
   }
 
   .ws-main-title {
-    font-size: clamp(1.6rem, 3vw, 2.15rem);
-    font-weight: 800;
-    color: var(--dark);
+    font-family: var(--font-base) !important;
+    font-size: clamp(1.55rem, 2.8vw, 1.95rem);
+    font-weight: 700;
+    color: var(--heading-match);
     margin: 0 0 10px;
     line-height: 1.25;
-    letter-spacing: -0.02em;
+    letter-spacing: normal;
   }
 
   .ws-subtitle {
     display: block;
+    font-family: var(--font-base);
     font-size: clamp(1rem, 1.8vw, 1.18rem);
     color: var(--text-muted);
     font-weight: 500;
@@ -109,10 +114,11 @@ redirect_from:
     margin: 0 !important;
     padding: 0 !important;
     border: none !important;
-    font-size: 1.4rem;
-    font-weight: 800;
-    color: var(--dark);
-    letter-spacing: -0.01em;
+    font-family: var(--font-base) !important;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--heading-match);
+    letter-spacing: normal;
   }
 
   .ws-section-bar {
@@ -176,9 +182,10 @@ redirect_from:
 
   .ws-card-feature h4 {
     margin: 0 0 8px !important;
+    font-family: var(--font-base) !important;
     font-size: 1.02rem;
     font-weight: 700;
-    color: var(--dark);
+    color: var(--heading-match);
   }
 
   .ws-card-feature p {
@@ -235,7 +242,7 @@ redirect_from:
   .ws-info-value {
     font-size: 1.02rem;
     font-weight: 700;
-    color: var(--dark);
+    color: var(--heading-match);
     line-height: 1.35;
   }
 
@@ -350,7 +357,7 @@ redirect_from:
   .ws-pillar-title {
     font-size: 0.95rem;
     font-weight: 700;
-    color: var(--dark);
+    color: var(--heading-match);
     margin-bottom: 6px;
     display: flex;
     align-items: center;
@@ -378,7 +385,7 @@ redirect_from:
   .ws-block-tag {
     display: inline-block;
     font-size: 0.72rem;
-    font-weight: 800;
+    font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.06em;
     padding: 3px 10px;
@@ -388,9 +395,10 @@ redirect_from:
 
   .ws-program-block h3 {
     margin: 0 0 16px !important;
+    font-family: var(--font-base) !important;
     font-size: 1.18rem;
-    font-weight: 800;
-    color: var(--dark);
+    font-weight: 700;
+    color: var(--heading-match);
   }
 
   .ws-talk-list {
@@ -415,7 +423,7 @@ redirect_from:
 
   .ws-talk-title {
     font-weight: 700;
-    color: var(--dark);
+    color: var(--heading-match);
     font-size: 0.95rem;
   }
 
@@ -510,8 +518,19 @@ redirect_from:
     border-radius: var(--radius-md);
     padding: 18px 22px;
     margin: 20px 0;
-    color: var(--dark);
+    color: var(--text-body);
     font-size: 0.94rem;
+  }
+
+  .ws-collab-heading {
+    text-align: center;
+    font-family: var(--font-base) !important;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-top: 30px;
   }
 
   .ws-logo-grid {
@@ -856,16 +875,16 @@ Este encuentro ofrece una inmersión teórico-práctica en el pipeline avanzado 
 <div class="ws-grid-committees">
   <div class="ws-committee-card" style="border-top: 4px solid var(--primary);">
     <div>
-      <div style="color: var(--primary); font-size: 0.73rem; text-transform: uppercase; font-weight: 800; letter-spacing: 0.05em;">Workshop Chair & Webmaster</div>
-      <div style="font-size: 1.1rem; font-weight: 800; color: var(--dark); margin-top: 4px;">Dra. Pamela Franco</div>
+      <div style="color: var(--primary); font-size: 0.73rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Workshop Chair &amp; Webmaster</div>
+      <div style="font-size: 1.1rem; font-weight: 700; color: var(--heading-match); margin-top: 4px;">Dra. Pamela Franco</div>
       <div style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">UNAB</div>
     </div>
     <p style="margin: 12px 0 0; font-size: 0.82rem; color: var(--text-body); border-top: 1px dashed var(--border-color); padding-top: 10px;">Gestión de endosos internacionales, dirección estratégica y plataforma web.</p>
   </div>
   <div class="ws-committee-card" style="border-top: 4px solid var(--secondary);">
     <div>
-      <div style="color: var(--secondary); font-size: 0.73rem; text-transform: uppercase; font-weight: 800; letter-spacing: 0.05em; margin-bottom: 8px;">Scientific Committee</div>
-      <ul style="margin: 0; padding-left: 16px; font-size: 0.9rem; color: var(--dark); line-height: 1.55;">
+      <div style="color: var(--secondary); font-size: 0.73rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em; margin-bottom: 8px;">Scientific Committee</div>
+      <ul style="margin: 0; padding-left: 16px; font-size: 0.9rem; color: var(--heading-match); line-height: 1.55;">
         <li><strong>Mg. Cristian Montalba</strong> <span style="font-size: 0.7rem; background: var(--secondary-soft); color: var(--secondary); padding: 1px 6px; border-radius: 4px; font-weight: 700;">Chair</span> <span style="color: var(--text-muted); font-size: 0.82rem;">· UC</span></li>
         <li><strong>Dra. M. Daniela Cornejo</strong> <span style="color: var(--text-muted); font-size: 0.82rem;">· UC</span></li>
         <li><strong>Dr. Ignacio Espinoza</strong> <span style="color: var(--text-muted); font-size: 0.82rem;">· UC</span></li>
@@ -874,8 +893,8 @@ Este encuentro ofrece una inmersión teórico-práctica en el pipeline avanzado 
   </div>
   <div class="ws-committee-card" style="border-top: 4px solid var(--accent);">
     <div>
-      <div style="color: var(--accent); font-size: 0.73rem; text-transform: uppercase; font-weight: 800; letter-spacing: 0.05em;">Diseño y Manufactura 3D</div>
-      <div style="font-size: 1.1rem; font-weight: 800; color: var(--dark); margin-top: 4px;">Manuel Chapa, PhD(c)</div>
+      <div style="color: var(--accent); font-size: 0.73rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Diseño y Manufactura 3D</div>
+      <div style="font-size: 1.1rem; font-weight: 700; color: var(--heading-match); margin-top: 4px;">Manuel Chapa, PhD(c)</div>
       <div style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">UC</div>
     </div>
     <p style="margin: 12px 0 0; font-size: 0.82rem; color: var(--text-body); border-top: 1px dashed var(--border-color); padding-top: 10px;">Diseño y elaboración de galardones 3D para el Concurso Científico de Pósteres.</p>
@@ -893,7 +912,7 @@ Este encuentro ofrece una inmersión teórico-práctica en el pipeline avanzado 
 
 <p>Esta actividad se presenta en el marco de <strong>REBECCA-IA</strong>, una iniciativa financiada por el Programa Iberoamericano de Ciencia y Tecnología para el Desarrollo (<strong>CYTED</strong>) e impulsada por el <a href="https://www.itm.edu.co" target="_blank" rel="noopener noreferrer">Instituto Tecnológico de Medellín (ITM)</a>.</p>
 
-<h3 style="text-align: center; font-size: 1.05rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 30px;">Instituciones y Colaboradores</h3>
+<h3 class="ws-collab-heading">Instituciones y Colaboradores</h3>
 
 <div class="ws-logo-grid">
   <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/unab.png" alt="UNAB" /></div>
