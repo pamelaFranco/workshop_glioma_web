@@ -51,7 +51,7 @@ author_profile: true
   }
 
   /* -------------------------------------------------------------
-     1. ESTADÍSTICAS DESTACADAS (Grid Uniforme con Íconos)
+1. ESTADÍSTICAS DESTACADAS (Grid Uniforme con Íconos)
   ------------------------------------------------------------- */
   .grid-stats {
     display: grid;
@@ -125,7 +125,7 @@ author_profile: true
   }
 
   /* -------------------------------------------------------------
-     2. DIRECTORIO DE EXPOSITORES (Tarjetas 2 Columnas)
+2. DIRECTORIO DE EXPOSITORES (Tarjetas 2 Columnas)
   ------------------------------------------------------------- */
   .grid-speakers {
     display: grid;
@@ -212,13 +212,21 @@ author_profile: true
     letter-spacing: 0.3px;
   }
 
+  .speaker-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
   .social-pill {
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    padding: 5px 10px;
+    padding: 4px 10px;
     border-radius: 20px;
-    font-size: 0.75rem;
+    font-size: 0.73rem;
     font-weight: 700;
     text-decoration: none !important;
     flex-shrink: 0;
@@ -247,12 +255,23 @@ author_profile: true
     border-color: #0077b5;
   }
 
+  .social-pill.pdf-talk {
+    background: rgba(166, 55, 55, 0.08);
+    color: var(--primary) !important;
+    border: 1px solid rgba(166, 55, 55, 0.25);
+  }
+  .social-pill.pdf-talk:hover {
+    background: var(--primary);
+    color: #ffffff !important;
+    border-color: var(--primary);
+  }
+
   @media (max-width: 768px) {
     .grid-speakers { grid-template-columns: 1fr; }
   }
 
   /* -------------------------------------------------------------
-     3. GRID DE FASES DEL WORKSHOP (Codificado por Bloque Temático)
+3. GRID DE FASES DEL WORKSHOP (Codificado por Bloque Temático)
   ------------------------------------------------------------- */
   .grid-phases {
     display: grid;
@@ -334,7 +353,7 @@ author_profile: true
   }
 
   /* -------------------------------------------------------------
-     4. BANNER CTA PROGRAMA COMPLETO
+4. BANNER CTA PROGRAMA COMPLETO
   ------------------------------------------------------------- */
   .cta-banner {
     background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
@@ -358,6 +377,13 @@ author_profile: true
     color: var(--text-muted);
   }
 
+  .cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
   .btn-pdf-cta {
     display: inline-flex;
     align-items: center;
@@ -365,11 +391,11 @@ author_profile: true
     gap: 10px;
     background-color: var(--primary);
     color: #ffffff !important;
-    padding: 13px 30px;
+    padding: 13px 26px;
     text-decoration: none !important;
     border-radius: 30px;
     font-weight: 700;
-    font-size: 0.95rem;
+    font-size: 0.92rem;
     letter-spacing: 0.3px;
     box-shadow: 0 4px 14px rgba(166, 55, 55, 0.25);
     transition: all 0.25s ease;
@@ -381,6 +407,18 @@ author_profile: true
     color: var(--primary) !important;
     transform: translateY(-2px);
     box-shadow: 0 8px 20px rgba(166, 55, 55, 0.2);
+  }
+
+  .btn-pdf-cta.secondary {
+    background-color: #ffffff;
+    color: var(--secondary) !important;
+    border-color: var(--secondary);
+    box-shadow: 0 4px 14px rgba(7, 78, 140, 0.12);
+  }
+
+  .btn-pdf-cta.secondary:hover {
+    background-color: var(--secondary);
+    color: #ffffff !important;
   }
 </style>
 
@@ -431,7 +469,7 @@ author_profile: true
 <div class="ws-section-head">
   <span class="ws-eyebrow">Panel Académico y Clínico</span>
   <h2>Expositores y Especialistas</h2>
-  <p>Equipo multidisciplinario de expertos en física médica, ingeniería, radiología y neurooncología:</p>
+  <p>Equipo multidisciplinario de expertos en física médica, ingeniería, radiología y neurooncología. Haz clic en <strong>Charla (PDF)</strong> para descargar o visualizar las presentaciones disponibles:</p>
 </div>
 
 <div class="grid-speakers">
@@ -444,10 +482,12 @@ author_profile: true
         <span class="speaker-inst">(CIIC) FALP</span>
       </div>
     </div>
-    <a class="social-pill orcid" href="https://orcid.org/0000-0002-0612-8289" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
-      ORCID
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill orcid" href="https://orcid.org/0000-0002-0612-8289" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
   </div>
 
   <div class="speaker-card">
@@ -459,10 +499,16 @@ author_profile: true
         <span class="speaker-inst">UNAB · ISMRT</span>
       </div>
     </div>
-    <a class="social-pill linkedin" href="https://cl.linkedin.com/in/alejandro-cerda-escobar-53b13ba3" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-      LinkedIn
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/Charlas/Charla%202%20-%20Alejandro%20Cerda.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Charla (PDF)
+      </a>
+      <a class="social-pill linkedin" href="https://cl.linkedin.com/in/alejandro-cerda-escobar-53b13ba3" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        LinkedIn
+      </a>
+    </div>
   </div>
 
   <div class="speaker-card">
@@ -474,10 +520,16 @@ author_profile: true
         <span class="speaker-inst">UC</span>
       </div>
     </div>
-    <a class="social-pill orcid" href="https://orcid.org/0000-0003-2400-4498" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
-      ORCID
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/Charlas/Charla%203%20-%20Ignacio%20Espinoza.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Charla (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0003-2400-4498" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
   </div>
 
   <div class="speaker-card">
@@ -489,10 +541,16 @@ author_profile: true
         <span class="speaker-inst">PUCV</span>
       </div>
     </div>
-    <a class="social-pill orcid" href="https://orcid.org/0000-0001-8712-146X" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
-      ORCID
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/Charlas/Charla%204%20-%20Hern%C3%A1n%20Mella.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Charla (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0001-8712-146X" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
   </div>
 
   <div class="speaker-card">
@@ -504,10 +562,16 @@ author_profile: true
         <span class="speaker-inst">UC · iHEALTH</span>
       </div>
     </div>
-    <a class="social-pill orcid" href="https://orcid.org/0000-0003-3370-0233" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
-      ORCID
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/Charlas/Charla%205%20-%20Cristian%20Montalba.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Charla (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0003-3370-0233" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
   </div>
 
   <div class="speaker-card">
@@ -519,10 +583,16 @@ author_profile: true
         <span class="speaker-inst">UC</span>
       </div>
     </div>
-    <a class="social-pill orcid" href="https://orcid.org/0009-0003-0425-5721" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
-      ORCID
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/Charlas/Charla%206%20-%20Daniela%20Cornejo.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Charla (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0009-0003-0425-5721" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
   </div>
 
   <div class="speaker-card">
@@ -534,10 +604,16 @@ author_profile: true
         <span class="speaker-inst">UV · iHEALTH</span>
       </div>
     </div>
-    <a class="social-pill orcid" href="https://orcid.org/0000-0001-6285-3066" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
-      ORCID
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/Charlas/Charla%207%20-%20David%20Ortiz.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Charla (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0001-6285-3066" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
   </div>
 
   <div class="speaker-card">
@@ -549,10 +625,16 @@ author_profile: true
         <span class="speaker-inst">UA</span>
       </div>
     </div>
-    <a class="social-pill orcid" href="https://orcid.org/0000-0002-0077-0318" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
-      ORCID
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/Charlas/Charla%208%20-%20Antonio%20Eblen.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Charla (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0002-0077-0318" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
   </div>
 
   <div class="speaker-card">
@@ -564,10 +646,16 @@ author_profile: true
         <span class="speaker-inst">USM · iHEALTH</span>
       </div>
     </div>
-    <a class="social-pill orcid" href="https://orcid.org/0000-0002-0915-5215" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
-      ORCID
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/Charlas/Charla%209%20-%20Julio%20Sotelo.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Charla (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0002-0915-5215" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
   </div>
 
   <div class="speaker-card">
@@ -579,10 +667,12 @@ author_profile: true
         <span class="speaker-inst">UC · iHEALTH · CENIA</span>
       </div>
     </div>
-    <a class="social-pill orcid" href="https://orcid.org/0000-0003-4748-3882" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
-      ORCID
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill orcid" href="https://orcid.org/0000-0003-4748-3882" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
   </div>
 
   <div class="speaker-card">
@@ -594,10 +684,12 @@ author_profile: true
         <span class="speaker-inst">UC · iHEALTH</span>
       </div>
     </div>
-    <a class="social-pill orcid" href="https://orcid.org/0000-0001-7060-262X" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
-      ORCID
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill orcid" href="https://orcid.org/0000-0001-7060-262X" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
   </div>
 
   <div class="speaker-card">
@@ -609,10 +701,16 @@ author_profile: true
         <span class="speaker-inst">UNAB</span>
       </div>
     </div>
-    <a class="social-pill orcid" href="https://orcid.org/0000-0001-7629-3653" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
-      ORCID
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/Charlas/Charla%2012%20-%20Pamela%20Franco.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Charla (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0001-7629-3653" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
   </div>
 
   <div class="speaker-card">
@@ -624,10 +722,12 @@ author_profile: true
         <span class="speaker-inst">UNAB · ITISB</span>
       </div>
     </div>
-    <a class="social-pill orcid" href="https://orcid.org/0000-0001-8078-253X" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
-      ORCID
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill orcid" href="https://orcid.org/0000-0001-8078-253X" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
   </div>
 
   <div class="speaker-card">
@@ -639,10 +739,16 @@ author_profile: true
         <span class="speaker-inst">UNAB · EMBS</span>
       </div>
     </div>
-    <a class="social-pill orcid" href="https://orcid.org/0000-0002-6530-2080" target="_blank" rel="noopener">
-      <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
-      ORCID
-    </a>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/Charlas/Charla%2014%20-%20IEEE%20EMBS%20Liliana%20Jorquera.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Charla (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0002-6530-2080" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
   </div>
 </div>
 
@@ -723,15 +829,25 @@ author_profile: true
 
 <!-- 4. BANNER CTA PROGRAMA COMPLETO -->
 <div class="cta-banner">
-  <h3>¿Quieres revisar los horarios detallados de cada bloque?</h3>
-  <p>Descarga o visualiza el cronograma completo con las charlas magistrales y sesiones de laboratorio.</p>
-  <a class="btn-pdf-cta" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/pamelaFranco/workshop_glioma/main/Programa/Charlas___Workshop_IA_Interpretable_Neurooncologia.pdf" target="_blank" rel="noopener">
-    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-      <polyline points="14 2 14 8 20 8"></polyline>
-      <line x1="16" y1="13" x2="8" y2="13"></line>
-      <line x1="16" y1="17" x2="8" y2="17"></line>
-    </svg>
-    Ver Programa Completo (PDF)
-  </a>
+  <h3>¿Quieres revisar los horarios detallados y la presentación inaugural?</h3>
+  <p>Descarga o visualiza el cronograma completo junto con la charla introductoria del equipo organizador.</p>
+  <div class="cta-buttons">
+    <a class="btn-pdf-cta" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/pamelaFranco/workshop_glioma/main/Programa/Charlas___Workshop_IA_Interpretable_Neurooncologia.pdf" target="_blank" rel="noopener">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+        <polyline points="14 2 14 8 20 8"></polyline>
+        <line x1="16" y1="13" x2="8" y2="13"></line>
+        <line x1="16" y1="17" x2="8" y2="17"></line>
+      </svg>
+      Ver Programa Completo (PDF)
+    </a>
+    <a class="btn-pdf-cta secondary" href="{{ '/Charlas/Charla%201%20-%20Equipo%20Workshop.pdf' | relative_url }}" target="_blank" rel="noopener">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+        <polyline points="7 10 12 15 17 10"></polyline>
+        <line x1="12" y1="15" x2="12" y2="3"></line>
+      </svg>
+      Charla 1 · Equipo Workshop (PDF)
+    </a>
+  </div>
 </div>
