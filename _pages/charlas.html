@@ -11,22 +11,26 @@ author_profile: true
     --secondary: #074E8C;
     --accent: #402C7C;
     --dark: #0f172a;
+    --heading-match: #494e52;
     --text-muted: #64748b;
     --light-bg: #f8fafc;
     --border-color: #e2e8f0;
+    --font-base: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
   }
 
   /* -------------------------------------------------------------
-     ENCABEZADOS DE SECCIÓN (Anula estilos base de Jekyll/Minimal Mistakes)
+     ENCABEZADOS DE SECCIÓN (Unificados con el título de la página)
   ------------------------------------------------------------- */
   .ws-section-head {
     margin: 42px 0 22px 0;
+    font-family: var(--font-base);
   }
 
   .ws-eyebrow {
     display: block;
+    font-family: var(--font-base);
     font-size: 0.72rem;
-    font-weight: 800;
+    font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1.4px;
     color: var(--primary);
@@ -37,14 +41,16 @@ author_profile: true
     margin: 0 0 8px 0 !important;
     padding: 0 !important;
     border: none !important;
-    font-size: 1.55rem;
-    font-weight: 800;
-    color: var(--dark);
-    letter-spacing: -0.3px;
+    font-family: var(--font-base) !important;
+    font-size: 1.563em;
+    font-weight: 700;
+    color: var(--heading-match);
+    letter-spacing: normal;
   }
 
   .ws-section-head p {
     margin: 0 !important;
+    font-family: var(--font-base);
     color: var(--text-muted);
     font-size: 0.95rem;
     line-height: 1.5;
@@ -58,6 +64,7 @@ author_profile: true
     grid-template-columns: repeat(5, 1fr);
     gap: 14px;
     margin: 24px 0 40px 0;
+    font-family: var(--font-base);
   }
 
   .stat-card {
@@ -98,8 +105,8 @@ author_profile: true
     justify-content: center;
     min-height: 2.1rem;
     font-size: 1.65rem;
-    font-weight: 800;
-    color: var(--dark);
+    font-weight: 700;
+    color: var(--heading-match);
     line-height: 1.1;
     margin-bottom: 4px;
   }
@@ -132,6 +139,7 @@ author_profile: true
     grid-template-columns: repeat(2, 1fr);
     gap: 14px;
     margin-bottom: 45px;
+    font-family: var(--font-base);
   }
 
   .speaker-card {
@@ -190,7 +198,7 @@ author_profile: true
     display: block;
     font-size: 0.95rem;
     font-weight: 700;
-    color: var(--dark);
+    color: var(--heading-match);
     line-height: 1.25;
     margin-bottom: 2px;
   }
@@ -280,6 +288,7 @@ author_profile: true
     grid-template-columns: repeat(3, 1fr);
     gap: 16px;
     margin: 22px 0 40px 0;
+    font-family: var(--font-base);
   }
 
   .phase-card {
@@ -312,7 +321,7 @@ author_profile: true
     top: 8px;
     right: 12px;
     font-size: 2.1rem;
-    font-weight: 900;
+    font-weight: 800;
     color: var(--phase-color);
     opacity: 0.07;
     line-height: 1;
@@ -324,7 +333,7 @@ author_profile: true
     display: inline-block;
     background: rgba(7, 78, 140, 0.09);
     color: var(--phase-color);
-    font-weight: 800;
+    font-weight: 700;
     font-size: 0.7rem;
     padding: 3px 8px;
     border-radius: 4px;
@@ -335,8 +344,9 @@ author_profile: true
   .phase-card.mod-ai .phase-badge { background: rgba(166, 55, 55, 0.09); }
 
   .phase-title {
+    font-family: var(--font-base) !important;
     font-weight: 700;
-    color: var(--dark);
+    color: var(--heading-match);
     font-size: 0.98rem;
     margin: 0 0 6px 0 !important;
     line-height: 1.3;
@@ -366,13 +376,15 @@ author_profile: true
     padding: 30px 24px;
     text-align: center;
     margin: 40px 0 30px 0;
+    font-family: var(--font-base);
   }
 
   .cta-banner h3 {
     margin: 0 0 6px 0 !important;
-    font-size: 1.2rem;
-    font-weight: 800;
-    color: var(--dark);
+    font-family: var(--font-base) !important;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--heading-match);
   }
 
   .cta-banner p {
@@ -775,90 +787,82 @@ author_profile: true
 
 <!-- 3. FASES DEL WORKSHOP -->
 <div class="ws-section-head">
-  <span class="ws-eyebrow">Metodología Hands-On</span>
-  <h2>Introducción al Workshop y Fases Prácticas</h2>
-  <p>El laboratorio virtual sobre neurooncología de precisión integra nueve fases críticas de análisis de imágenes médicas:</p>
+  <span class="ws-eyebrow">Ruta de Aprendizaje</span>
+  <h2>Fases Prácticas del Workshop</h2>
+  <p>Recorrido modular desde la física de adquisición en resonancia magnética hasta modelos explicables de aprendizaje automático:</p>
 </div>
 
 <div class="grid-phases">
-  <!-- Bloque 1: Física RM -->
   <div class="phase-card mod-physics">
     <span class="phase-watermark">01</span>
     <span class="phase-badge">FASE 01 · FÍSICA RM</span>
-    <h3 class="phase-title">Fundamentos del Espacio K</h3>
-    <p class="phase-desc">Exploración práctica del dominio de la frecuencia en resonancia magnética.</p>
+    <h4 class="phase-title">Protocolos Clínicos y Adquisición</h4>
+    <p class="phase-desc">Estandarización de secuencias estructurales y funcionales en neurooncología.</p>
   </div>
 
   <div class="phase-card mod-physics">
     <span class="phase-watermark">02</span>
     <span class="phase-badge">FASE 02 · FÍSICA RM</span>
-    <h3 class="phase-title">Simulación de Secuencias</h3>
-    <p class="phase-desc">Modelado interactivo de las ecuaciones de Bloch para entender el contraste (<em>TR</em>, <em>TE</em>, <em>α</em>).</p>
+    <h4 class="phase-title">Espacio K y Reconstrucción</h4>
+    <p class="phase-desc">Fundamentos de la señal de espín, muestreo y transformada de Fourier.</p>
   </div>
 
   <div class="phase-card mod-physics">
     <span class="phase-watermark">03</span>
     <span class="phase-badge">FASE 03 · FÍSICA RM</span>
-    <h3 class="phase-title">Física de Resonancia</h3>
-    <p class="phase-desc">Generación y análisis de mapas paramétricos (<em>T1</em> y <em>T2</em>).</p>
+    <h4 class="phase-title">Corrección de Artefactos</h4>
+    <p class="phase-desc">Detección y mitigación de distorsiones geométricas, aliasing y movimiento.</p>
   </div>
 
-  <!-- Bloque 2: Conectividad y Fisiología -->
   <div class="phase-card mod-func">
     <span class="phase-watermark">04</span>
-    <span class="phase-badge">FASE 04 · CONECTIVIDAD</span>
-    <h3 class="phase-title">Microestructura Tisular</h3>
-    <p class="phase-desc">Procesamiento de Tensores de Difusión (<em>DTI</em>) y reconstrucción tractográfica.</p>
+    <span class="phase-badge">FASE 04 · FUNCIÓN</span>
+    <h4 class="phase-title">Difusión y Tractografía (DTI)</h4>
+    <p class="phase-desc">Estimación de anisotropía (FA, MD) y reconstrucción de tractos peritumorales.</p>
   </div>
 
   <div class="phase-card mod-func">
     <span class="phase-watermark">05</span>
     <span class="phase-badge">FASE 05 · FUNCIÓN</span>
-    <h3 class="phase-title">Mapeo Funcional</h3>
-    <p class="phase-desc">Exploración de la dinámica de la señal <em>BOLD</em> y aplicaciones en <em>fMRI</em>.</p>
+    <h4 class="phase-title">Mapeo Funcional y Señal BOLD</h4>
+    <p class="phase-desc">Identificación de áreas elocuentes y modelado neurovascular con PINNs.</p>
   </div>
 
   <div class="phase-card mod-func">
     <span class="phase-watermark">06</span>
-    <span class="phase-badge">FASE 06 · FISIOLOGÍA</span>
-    <h3 class="phase-title">Hemodinámica y Biomecánica</h3>
-    <p class="phase-desc">Reconstrucción de la vasculatura mediante secuencias <em>TOF-MRA</em>.</p>
+    <span class="phase-badge">FASE 06 · FUNCIÓN</span>
+    <h4 class="phase-title">Hemodinámica y Biomecánica</h4>
+    <p class="phase-desc">Cuantificación de flujos vasculares y simulación mediante elementos finitos.</p>
   </div>
 
-  <!-- Bloque 3: Radiómica e IA -->
   <div class="phase-card mod-ai">
     <span class="phase-watermark">07</span>
-    <span class="phase-badge">FASE 07 · RADIÓMICA</span>
-    <h3 class="phase-title">Extracción de Radiómica</h3>
-    <p class="phase-desc">Extracción de características cuantitativas de grado médico desde imágenes digitales.</p>
+    <span class="phase-badge">FASE 07 · IA &amp; RADIÓMICA</span>
+    <h4 class="phase-title">Extracción de Características Radiómicas</h4>
+    <p class="phase-desc">Cálculo de descriptores de forma, intensidad y matrices de textura (GLCM).</p>
   </div>
 
   <div class="phase-card mod-ai">
     <span class="phase-watermark">08</span>
-    <span class="phase-badge">FASE 08 · IA CLÍNICA</span>
-    <h3 class="phase-title">Clasificación de Gliomas</h3>
-    <p class="phase-desc">Pipeline radiómico automatizado para diferenciar bajo (LGG) y alto grado (HGG) en T1.</p>
+    <span class="phase-badge">FASE 08 · IA &amp; RADIÓMICA</span>
+    <h4 class="phase-title">Modelado Predictivo Multimodal</h4>
+    <p class="phase-desc">Entrenamiento y validación de clasificadores supervisados para severidad tumoral.</p>
   </div>
 
   <div class="phase-card mod-ai">
     <span class="phase-watermark">09</span>
-    <span class="phase-badge">FASE 09 · XAI</span>
-    <h3 class="phase-title">IA Interpretable</h3>
-    <p class="phase-desc">Decodificación de la severidad clínica mediante radiómica explicable con <em>SHAP</em>.</p>
+    <span class="phase-badge">FASE 09 · IA &amp; RADIÓMICA</span>
+    <h4 class="phase-title">Interpretabilidad Clínica (XAI)</h4>
+    <p class="phase-desc">Explicabilidad mediante valores SHAP y mapas de atribución espacial (Grad-CAM).</p>
   </div>
 </div>
 
 <!-- 4. BANNER CTA PROGRAMA COMPLETO -->
 <div class="cta-banner">
-  <h3>¿Quieres revisar los horarios detallados de cada bloque?</h3>
-  <p>Descarga o visualiza el cronograma completo con las charlas magistrales y sesiones de laboratorio.</p>
-  <a class="btn-pdf-cta" href="{{ '/assets/pdf/Charlas___Workshop_IA_Interpretable_Neurooncologia.pdf' | relative_url }}" target="_blank" rel="noopener">
-    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-      <polyline points="14 2 14 8 20 8"></polyline>
-      <line x1="16" y1="13" x2="8" y2="13"></line>
-      <line x1="16" y1="17" x2="8" y2="17"></line>
-    </svg>
+  <h3>Programa Detallado y Horarios</h3>
+  <p>Descarga el documento oficial con el cronograma completo de bloques, charlas magistrales y sesiones prácticas.</p>
+  <a class="btn-pdf-cta" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/pamelaFranco/workshop_glioma/main/Programa/Charlas___Workshop_IA_Interpretable_Neurooncologia.pdf" target="_blank" rel="noopener">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
     Ver Programa Completo (PDF)
   </a>
 </div>
