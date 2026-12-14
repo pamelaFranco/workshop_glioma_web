@@ -482,7 +482,7 @@ redirect_from:
 
   <p>Nuestro propósito es transformar datos complejos de neuroimagenología en herramientas clínicas transparentes y reproducibles, integrando los fundamentos físicos de la <strong>Resonancia Magnética (RM) multimodal</strong> con modelos avanzados de <strong>Aprendizaje Automático e Inteligencia Artificial Interpretable (XAI)</strong>.</p>
 
-  <!-- VITRINA DE NEUROIMAGENOLOGÍA COMPUTACIONAL -->
+<!-- VITRINA DE NEUROIMAGENOLOGÍA COMPUTACIONAL -->
   <div class="gl-section-header">
     <span class="gl-section-bar" style="background: var(--accent);"></span>
     <h2>Neuroimagenología Computacional en Acción</h2>
@@ -503,7 +503,7 @@ redirect_from:
 
     <!-- Tarjeta 2: Tractografía / Fibras -->
     <div class="gl-media-card">
-      <div class="gl-media-frame" style="background: #ffffff;">
+      <div class="gl-media-frame">
         <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/Mosaico_Fibras_Vibrante.png" alt="Tractografía y lesión tumoral" />
       </div>
       <div class="gl-media-info">
