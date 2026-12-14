@@ -5,10 +5,6 @@ permalink: /juegos/
 author_profile: true
 ---
 
-<!-- Carga de p5.js y el script del juego Memoria MRI -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
-<script src="{{ '/assets/js/game-faq.js' | relative_url }}"></script>
-
 <style>
   .juegos-page {
     max-width: 850px;
@@ -25,7 +21,7 @@ author_profile: true
   }
 
   /* -------------------------------------------------------------
-     1. VISOR 3D DESPLEGABLE (Extraído de Resúmenes)
+     1. VISOR 3D DESPLEGABLE
   ------------------------------------------------------------- */
   .viewer-3d-details {
     background: #ffffff;
@@ -74,7 +70,7 @@ author_profile: true
   }
 
   /* -------------------------------------------------------------
-     2. DESAFÍO DE PAUSA COGNITIVA: MEMORIA MRI (Extraído de FAQ)
+     2. BLOQUES DE JUEGOS INTERACTIVOS (Acordeones)
   ------------------------------------------------------------- */
   .faq-item {
     background: #ffffff;
@@ -93,6 +89,19 @@ author_profile: true
 
   .faq-item[open] {
     border-left: 5px solid #A63737;
+  }
+
+  /* Variante de color para el juego de Fourier */
+  .faq-item.fourier-theme:hover {
+    border-color: #0284c7;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.08);
+  }
+  .faq-item.fourier-theme[open] {
+    border-left: 5px solid #0284c7;
+  }
+  .faq-item.fourier-theme .faq-question:hover,
+  .faq-item.fourier-theme .faq-icon {
+    color: #0284c7;
   }
 
   .faq-question {
@@ -138,7 +147,7 @@ author_profile: true
     border-top: 1px solid #f0f0f0;
   }
 
-  #game-wrapper {
+  .game-wrapper {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -157,7 +166,18 @@ author_profile: true
     background-color: #000;
   }
 
-  #game-container canvas {
+  #fourier-game-container {
+    width: 100%;
+    min-height: 420px;
+    border: 2px solid #0284c7;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.15);
+    background-color: #0f172a;
+  }
+
+  #game-container canvas,
+  #fourier-game-container canvas {
     display: block;
     width: 100% !important;
     height: auto !important;
@@ -167,10 +187,10 @@ author_profile: true
 <div class="juegos-page">
 
   <p class="juegos-intro">
-    Explora nuestras herramientas interactivas de neuroimagen: inspecciona el modelo anatómico en 3D del galardón del workshop o pon a prueba tu memoria visual con el desafío cognitivo.
+    Explora nuestras herramientas interactivas de neuroimagen: inspecciona el modelo anatómico en 3D del galardón del workshop, experimenta con el Espacio <em>k</em> o pon a prueba tu memoria visual.
   </p>
 
-  <!-- Bloque Desplegable para la Visualización 3D -->
+  <!-- 1. Bloque Desplegable para la Visualización 3D -->
   <details class="viewer-3d-details" open>
     <summary class="viewer-3d-summary">
       <span style="display: flex; align-items: center; gap: 10px;">
@@ -184,7 +204,23 @@ author_profile: true
     </div>
   </details>
 
-  <!-- Desafío de Pausa Cognitiva: Memoria MRI -->
+  <!-- 2. Desafío Interactivo: Reconstrucción de Fourier en MRI -->
+  <details class="faq-item fourier-theme" id="faq-fourier" open>
+    <summary class="faq-question">
+      <span>¡Desafío Interactivo: Reconstrucción de Fourier en MRI!</span>
+      <span class="faq-icon">+</span>
+    </summary>
+    <div class="faq-answer">
+      <p style="margin-top: 0;">
+        Experimenta con las frecuencias del <em>Espacio k</em>. Ajusta los deslizadores para filtrar frecuencias altas (bordes y detalles) o frecuencias bajas (contraste y estructura global).
+      </p>
+      <div class="game-wrapper">
+        <div id="fourier-game-container"></div>
+      </div>
+    </div>
+  </details>
+
+  <!-- 3. Desafío de Pausa Cognitiva: Memoria MRI -->
   <details class="faq-item" id="faq-juego" open>
     <summary class="faq-question">
       <span>Desafío de Pausa Cognitiva: Memoria MRI (Warhol Brain)</span>
@@ -192,10 +228,15 @@ author_profile: true
     </summary>
     <div class="faq-answer">
       <p style="margin-top: 0;">¡Pon a prueba tu memoria secuencial reconociendo patrones sobre esta resonancia magnética estilizada!</p>
-      <div id="game-wrapper">
+      <div class="game-wrapper">
         <div id="game-container"></div>
       </div>
     </div>
   </details>
 
 </div>
+
+<!-- Carga de p5.js (una sola versión) y scripts al FINAL para que ya existan los contenedores en el DOM -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+<script src="{{ '/assets/js/game-faq.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/fourier-game.js' | relative_url }}"></script>
