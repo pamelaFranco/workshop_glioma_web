@@ -70,23 +70,46 @@ author_profile: true
 
 <p class="gallery-intro">Registro visual del Workshop de Gliomas 2026.</p>
 
-<div class="minimal-gallery">
-  {% assign event_images = site.static_files | where_exp: "file", "file.path contains '/assets/img/evento-2026/'" %}
-  {% for image in event_images %}
-    {% assign ext = image.extname | downcase %}
-    {% if ext == '.jpg' or ext == '.jpeg' or ext == '.png' or ext == '.webp' %}
-      <div class="gallery-item" onclick="openLightbox('{{ image.path | relative_url }}')">
-        <img src="{{ image.path | relative_url }}" alt="Workshop Gliomas 2026" loading="lazy">
-      </div>
-    {% endif %}
-  {% endfor %}
-</div>
+<div id="minimal-gallery" class="minimal-gallery"></div>
 
 <div id="lightbox" class="lightbox" onclick="closeLightbox()">
   <img id="lightbox-img" src="" alt="Vista ampliada">
 </div>
 
 <script>
+  function renderWorkshopGallery() {
+    var gallery = document.getElementById('minimal-gallery');
+    if (!gallery) return;
+
+    var images = window.EVENTO_2026_IMAGES || [];
+
+    if (images.length === 0) {
+      gallery.innerHTML = '<p style="color:#888;">No se encontraron imágenes en <code>/assets/img/evento-2026/</code>. Revisa que la carpeta exista en tu repositorio con ese nombre exacto.</p>';
+      return;
+    }
+
+    gallery.innerHTML = '';
+    images.forEach(function(src) {
+      var item = document.createElement('div');
+      item.className = 'gallery-item';
+      item.onclick = function() { openLightbox(src); };
+
+      var img = document.createElement('img');
+      img.src = src;
+      img.alt = 'Workshop Gliomas 2026';
+      img.loading = 'lazy';
+
+      item.appendChild(img);
+      gallery.appendChild(item);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', renderWorkshopGallery);
+  } else {
+    renderWorkshopGallery();
+  }
+
   function openLightbox(src) {
     document.getElementById('lightbox-img').src = src;
     document.getElementById('lightbox').classList.add('active');

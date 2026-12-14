@@ -4,6 +4,7 @@ title: ""
 author_profile: true
 ---
 
+{::nomarkdown}
 <style>
   :root {
     --primary: #A63737;
@@ -616,6 +617,7 @@ author_profile: true
     color: var(--text-muted);
   }
 </style>
+{:/nomarkdown}
 
 <div class="ws-wrapper" id="ws-evento-container">
 
@@ -1052,6 +1054,17 @@ author_profile: true
 
 {::nomarkdown}
 <script>
+window.EVENTO_2026_IMAGES = [
+  {% for file in site.static_files %}
+    {% if file.path contains '/assets/img/evento-2026/' %}
+      {% assign ext = file.extname | downcase %}
+      {% if ext == '.jpg' or ext == '.jpeg' or ext == '.png' or ext == '.webp' %}
+        "{{ file.path | relative_url }}",
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+];
+
 document.addEventListener("DOMContentLoaded", function() {
   var buttons = document.querySelectorAll(".ws-tab-btn");
   var panels = document.querySelectorAll(".ws-tab-panel");
