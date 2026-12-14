@@ -29,14 +29,12 @@ author_profile: true
     --font-base: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
   }
 
-  /* Contenedor base y tipografía */
   .ws-wrapper {
     font-family: var(--font-base);
     color: var(--text-body);
     line-height: 1.65;
   }
 
-  /* Sistema de Pestañas Internas (Tabs) para Evento 2026 */
   .ws-tabs-nav {
     display: flex;
     flex-wrap: wrap;
@@ -89,7 +87,6 @@ author_profile: true
     to { opacity: 1; transform: translateY(0); }
   }
 
-  /* Banner y Encabezado Hero */
   .ws-banner {
     width: 100%;
     border-radius: var(--radius-lg);
@@ -150,7 +147,6 @@ author_profile: true
     transform: translateY(-2px);
   }
 
-  /* Títulos de Sección */
   .ws-section-header {
     margin: 38px 0 20px;
     padding-bottom: 10px;
@@ -179,7 +175,6 @@ author_profile: true
     flex-shrink: 0;
   }
 
-  /* 1. Grid "¿Por qué asistir?" */
   .ws-grid-features {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -245,7 +240,6 @@ author_profile: true
     line-height: 1.45;
   }
 
-  /* 2. Bento Grid Información General (2x2) */
   .ws-bento-info {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -303,7 +297,6 @@ author_profile: true
     line-height: 1.4;
   }
 
-  /* 3. Registro y Recursos */
   .ws-cta-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -383,7 +376,6 @@ author_profile: true
     border-color: currentColor;
   }
 
-  /* 4. Ejes Temáticos */
   .ws-pillars-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -421,7 +413,6 @@ author_profile: true
     flex-shrink: 0;
   }
 
-  /* 5. Bloques del Programa */
   .ws-program-block {
     background: var(--surface);
     border: 1px solid var(--border-color);
@@ -496,7 +487,6 @@ author_profile: true
     border-radius: 6px;
   }
 
-  /* 6. Destacado Pósteres y Cierre */
   .ws-poster-box {
     background: linear-gradient(135deg, #ffffff 0%, var(--accent-soft) 100%);
     border: 1px solid #ddd6fe;
@@ -520,7 +510,6 @@ author_profile: true
     margin: 10px 0 14px;
   }
 
-  /* 7. Grid Comités */
   .ws-grid-committees {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -560,7 +549,6 @@ author_profile: true
     justify-content: space-between;
   }
 
-  /* 8. Endoso & Logos */
   .ws-callout-ismrt {
     background: var(--secondary-soft);
     border: 1px solid #bae6fd;
@@ -629,22 +617,19 @@ author_profile: true
   }
 </style>
 
-<div class="ws-wrapper">
+<div class="ws-wrapper" id="ws-evento-container">
 
-  <!-- BARRA DE PESTAÑAS INTERNAS DE EVENTO 2026 -->
   <div class="ws-tabs-nav" role="tablist">
-    <button type="button" class="ws-tab-btn active" onclick="openWsTab(event, 'tab-about')">Sobre el Workshop</button>
-    <button type="button" class="ws-tab-btn" onclick="openWsTab(event, 'tab-charlas')">Charlas</button>
-    <button type="button" class="ws-tab-btn" onclick="openWsTab(event, 'tab-handson')">Hands-on</button>
-    <button type="button" class="ws-tab-btn" onclick="openWsTab(event, 'tab-resumenes')">Resúmenes</button>
-    <button type="button" class="ws-tab-btn" onclick="openWsTab(event, 'tab-apoyos')">Apoyos</button>
-    <button type="button" class="ws-tab-btn" onclick="openWsTab(event, 'tab-faq')">FAQ</button>
-    <button type="button" class="ws-tab-btn" onclick="openWsTab(event, 'tab-galeria')">Galería</button>
+    <button type="button" class="ws-tab-btn active" data-tab="tab-about">Sobre el Workshop</button>
+    <button type="button" class="ws-tab-btn" data-tab="tab-charlas">Charlas</button>
+    <button type="button" class="ws-tab-btn" data-tab="tab-handson">Hands-on</button>
+    <button type="button" class="ws-tab-btn" data-tab="tab-resumenes">Resúmenes</button>
+    <button type="button" class="ws-tab-btn" data-tab="tab-apoyos">Apoyos</button>
+    <button type="button" class="ws-tab-btn" data-tab="tab-faq">FAQ</button>
+    <button type="button" class="ws-tab-btn" data-tab="tab-galeria">Galería</button>
   </div>
 
-  <!-- ========================================================= -->
-  <!-- PESTAÑA 1: SOBRE EL WORKSHOP                              -->
-  <!-- ========================================================= -->
+  <!-- PESTAÑA 1: SOBRE EL WORKSHOP -->
   <div id="tab-about" class="ws-tab-panel active">
 
     <img src="/Figuras/banner.png" alt="Banner Workshop IA Interpretable en Neurooncología" class="ws-banner" />
@@ -997,9 +982,7 @@ author_profile: true
 
   </div>
 
-  <!-- ========================================================= -->
-  <!-- PESTAÑA 2: CHARLAS (Carga desde charlas.html)             -->
-  <!-- ========================================================= -->
+  <!-- PESTAÑA 2: CHARLAS -->
   <div id="tab-charlas" class="ws-tab-panel">
     {% assign p_charlas = site.pages | where: "permalink", "/charlas/" | first %}
     {% if p_charlas %}
@@ -1009,9 +992,7 @@ author_profile: true
     {% endif %}
   </div>
 
-  <!-- ========================================================= -->
-  <!-- PESTAÑA 3: HANDS-ON (Página _pages/hands-on.md)           -->
-  <!-- ========================================================= -->
+  <!-- PESTAÑA 3: HANDS-ON -->
   <div id="tab-handson" class="ws-tab-panel">
     <div class="ws-section-header" style="margin-top: 0;">
       <span class="ws-section-bar" style="background: var(--accent);"></span>
@@ -1027,9 +1008,7 @@ author_profile: true
     </div>
   </div>
 
-  <!-- ========================================================= -->
-  <!-- PESTAÑA 4: RESÚMENES (Carga desde resumenes.html)         -->
-  <!-- ========================================================= -->
+  <!-- PESTAÑA 4: RESÚMENES -->
   <div id="tab-resumenes" class="ws-tab-panel">
     {% assign p_resumenes = site.pages | where: "permalink", "/resumenes/" | first %}
     {% if p_resumenes %}
@@ -1039,9 +1018,7 @@ author_profile: true
     {% endif %}
   </div>
 
-  <!-- ========================================================= -->
-  <!-- PESTAÑA 5: APOYOS (Carga desde apoyos.html)               -->
-  <!-- ========================================================= -->
+  <!-- PESTAÑA 5: APOYOS -->
   <div id="tab-apoyos" class="ws-tab-panel">
     {% assign p_apoyos = site.pages | where: "permalink", "/apoyos/" | first %}
     {% if p_apoyos %}
@@ -1051,9 +1028,7 @@ author_profile: true
     {% endif %}
   </div>
 
-  <!-- ========================================================= -->
-  <!-- PESTAÑA 6: FAQ (Carga desde faq.html)                     -->
-  <!-- ========================================================= -->
+  <!-- PESTAÑA 6: FAQ -->
   <div id="tab-faq" class="ws-tab-panel">
     {% assign p_faq = site.pages | where: "permalink", "/faq/" | first %}
     {% if p_faq %}
@@ -1063,9 +1038,7 @@ author_profile: true
     {% endif %}
   </div>
 
-  <!-- ========================================================= -->
-  <!-- PESTAÑA 7: GALERÍA (Carga desde galeria.html)             -->
-  <!-- ========================================================= -->
+  <!-- PESTAÑA 7: GALERÍA -->
   <div id="tab-galeria" class="ws-tab-panel">
     {% assign p_galeria = site.pages | where: "permalink", "/galeria/" | first %}
     {% if p_galeria %}
@@ -1077,22 +1050,27 @@ author_profile: true
 
 </div>
 
+{::nomarkdown}
 <script>
-  function openWsTab(evt, tabId) {
-    var panels = document.getElementsByClassName("ws-tab-panel");
-    for (var i = 0; i < panels.length; i++) {
-      panels[i].classList.remove("active");
-    }
-    var buttons = document.getElementsByClassName("ws-tab-btn");
-    for (var i = 0; i < buttons.length; i++) {
-      buttons[i].classList.remove("active");
-    }
-    document.getElementById(tabId).classList.add("active");
-    evt.currentTarget.classList.add("active");
-
-    // Fuerza el recálculo del canvas de p5.js al abrir la pestaña FAQ
-    if (tabId === 'tab-faq') {
-      window.dispatchEvent(new Event('resize'));
-    }
+document.addEventListener("DOMContentLoaded", function() {
+  var buttons = document.querySelectorAll(".ws-tab-btn");
+  var panels = document.querySelectorAll(".ws-tab-panel");
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener("click", function() {
+      var targetId = this.getAttribute("data-tab");
+      for (var j = 0; j < panels.length; j++) {
+        panels[j].classList.remove("active");
+      }
+      for (var k = 0; k < buttons.length; k++) {
+        buttons[k].classList.remove("active");
+      }
+      var target = document.getElementById(targetId);
+      if (target) {
+        target.classList.add("active");
+      }
+      this.classList.add("active");
+    });
   }
+});
 </script>
+{:/nomarkdown}
