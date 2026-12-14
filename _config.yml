@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                  : "es-CL"
 site_theme              : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                   : "Workshop"
+title                   : "GliomaLab"
 title_separator         : "-"
-name                    : &name "Workshop IA Neurooncología"
-description             : &description "Decodificando la severidad tumoral mediante resonancia multimodal"
+name                    : &name "GliomaLab"
+description             : &description "Laboratorio de IA e interpretabilidad aplicada a la neurooncología"
 url                     : "https://gliomalab.cl" # Mantener la URL base donde se desplegará en GitHub Pages
 baseurl                 : "" 
 repository              : "pamelaFranco/workshop_glioma_web"
@@ -21,11 +21,11 @@ repository              : "pamelaFranco/workshop_glioma_web"
 author:
   # Biographic information
   avatar           : "profile.png" 
-  name             : "IA en Neurooncología"
+  name             : "GliomaLab"
   pronouns         : ""  
   bio              : "Espacio interinstitucional de difusión y práctica sobre IA e interpretabilidad aplicada a la neurooncología."
   location         : "Santiago, Chile"
-  employer         : "UNAB - UC - FALP"
+  employer         : "UNAB - UC"
   uri              : 
   email            : "neurooncologia.ia@gmail.com" 
 
