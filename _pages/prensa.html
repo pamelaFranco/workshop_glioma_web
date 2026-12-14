@@ -165,12 +165,21 @@ author_profile: true
   <a class="ig-follow-link" href="https://www.instagram.com/neuro_artint/" target="_blank" rel="noopener noreferrer">Ver perfil @neuro_artint →</a>
 </div>
 
-<behold-widget feed-id="WyvDvIsYkO3DNjuCcxB8"></behold-widget>
+<div id="behold-wrapper" style="width: 100%; min-height: 320px; display: block; clear: both;">
+  <behold-widget feed-id="WyvDvIsYkO3DNjuCcxB8"></behold-widget>
+</div>
+
 <script>
   (() => {
-    if(window.__bhldScript)return;window.__bhldScript=true;
-    const d=document,s=d.createElement("script");s.type="module";
-    s.src="https://w.behold.so/widget.js";setTimeout(()=>{d.head.append(s);},0);
+    if (window.__bhldScript) return;
+    window.__bhldScript = true;
+    const d = document, s = d.createElement("script");
+    s.type = "module";
+    s.src = "https://w.behold.so/widget.js";
+    s.onerror = () => {
+      document.getElementById("behold-wrapper").innerHTML =
+        '<p style="color:#666; font-size:0.9rem;">No se pudo cargar el feed (posible bloqueo de extensiones o red). <a href="https://www.instagram.com/neuro_artint/" target="_blank" rel="noopener noreferrer">Ver en Instagram</a>.</p>';
+    };
+    d.head.append(s);
   })();
 </script>
-
