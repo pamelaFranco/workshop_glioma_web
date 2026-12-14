@@ -1,201 +1,281 @@
 ---
 layout: archive
-permalink: /faq/
-title: "FAQ"
+title: "Proyectos"
+permalink: /proyectos/
 author_profile: true
-redirect_from:
-  - /wordpress/blog-posts/
 ---
 
-<!-- Carga de la librería p5.js y tu nuevo archivo externo -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
-<script src="{{ '/assets/js/game-faq.js' | relative_url }}"></script>
-
 <style>
-  .faq-container {
-    max-width: 800px;
-    margin: 25px auto;
-    font-family: system-ui, -apple-system, sans-serif;
+  .projects-intro {
+    font-size: 1.05em;
+    color: #555;
+    margin-bottom: 1.5em;
   }
 
-  .faq-item {
-    background: #ffffff;
-    border: 1px solid #e1e4e8;
-    border-radius: 8px;
-    margin-bottom: 14px;
-    overflow: hidden;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
-    transition: all 0.2s ease-in-out;
+  .filters {
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 1.75rem;
+    flex-wrap: wrap;
   }
 
-  .faq-item:hover {
-    border-color: #A63737;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.06);
-  }
-
-  .faq-item[open] {
-    border-left: 5px solid #A63737;
-  }
-
-  .faq-question {
-    padding: 16px 20px;
-    font-size: 1.05rem;
-    font-weight: 600;
-    color: #24292e;
+  .filter-btn {
+    background: #fff;
+    border: 1px solid #d1d5db;
+    padding: 0.4rem 0.9rem;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #374151;
     cursor: pointer;
-    list-style: none;
+    transition: all 0.2s ease;
+  }
+
+  .filter-btn:hover,
+  .filter-btn.active {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .project-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .project-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  }
+
+  .project-meta-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    user-select: none;
-    transition: background-color 0.2s ease;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
   }
 
-  .faq-question::-webkit-details-marker {
-    display: none;
+  .code-badge {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    font-family: monospace;
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 0.25rem 0.65rem;
+    border-radius: 4px;
+    border: 1px solid #bfdbfe;
   }
 
-  .faq-question:hover {
-    background-color: #f8f9fa;
-    color: #A63737;
-  }
-
-  .faq-icon {
-    font-size: 1.2rem;
-    font-weight: bold;
-    color: #A63737;
-    transition: transform 0.2s ease;
-  }
-
-  .faq-item[open] .faq-icon {
-    transform: rotate(45deg);
-  }
-
-  .faq-answer {
-    padding: 0 20px 18px 20px;
-    color: #4a5568;
-    font-size: 0.95rem;
-    line-height: 1.6;
-    border-top: 1px solid #f0f0f0;
-    margin-top: 4px;
-    padding-top: 12px;
-  }
-
-  .faq-footer {
-    text-align: center;
-    margin-top: 45px;
-    padding: 25px 20px;
-    background-color: #f8f9fa;
-    border-radius: 10px;
-    border: 1px solid #e9ecef;
-  }
-
-  .faq-footer img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 6px;
-    margin-bottom: 15px;
-  }
-
-  .faq-footer p {
-    margin: 0;
-    font-size: 0.95rem;
-    color: #495057;
-  }
-
-  .faq-footer a {
-    color: #A63737;
+  .status-badge {
+    background-color: #dcfce7;
+    color: #166534;
+    font-size: 0.75rem;
     font-weight: 600;
-    text-decoration: none;
-    border-bottom: 1px dashed #A63737;
+    padding: 0.2rem 0.65rem;
+    border-radius: 9999px;
+    text-transform: uppercase;
   }
 
-  #game-wrapper {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 10px 0;
+  .project-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #111827;
+    margin-top: 0;
+    margin-bottom: 0.4rem;
+    line-height: 1.35;
   }
 
-  #game-container {
-    width: 100%;
-    max-width: 500px;
-    min-height: 200px;
-    border: 2px solid #A63737;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px rgba(166, 55, 55, 0.2);
-    background-color: #000;
+  .project-funding {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #6b7280;
+    margin-bottom: 0.85rem;
   }
 
-  #game-container canvas {
+  .project-description {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    color: #374151;
+    line-height: 1.55;
+  }
+
+  .project-details {
+    background-color: #f9fafb;
+    border-radius: 6px;
+    padding: 0.85rem 1rem;
+    font-size: 0.85rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .detail-item strong {
     display: block;
-    width: 100% !important;
-    height: auto !important;
+    color: #111827;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    margin-bottom: 0.15rem;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .tag {
+    background: #f3f4f6;
+    color: #4b5563;
+    font-size: 0.78rem;
+    padding: 0.2rem 0.55rem;
+    border-radius: 4px;
   }
 </style>
 
-<h2>Preguntas Frecuentes (FAQ)</h2>
+<p class="projects-intro">
+  Iniciativas adjudicadas y en ejecución enfocadas en neuroimagen multimodal, radiómica, aprendizaje automático interpretable e investigación interdisciplinaria.
+</p>
 
-<div class="faq-container">
+<div class="filters">
+  <button class="filter-btn active" onclick="filterProjects('all', this)">Todos (3)</button>
+  <button class="filter-btn" onclick="filterProjects('neuroimagen', this)">Neuroimagen & IA</button>
+  <button class="filter-btn" onclick="filterProjects('institucional', this)">Desarrollo Institucional</button>
+</div>
 
-  <details class="faq-item" open>
-    <summary class="faq-question">
-      <span>1. ¿El workshop tiene algún costo asociado?</span>
-      <span class="faq-icon">+</span>
-    </summary>
-    <div class="faq-answer">
-      <strong>No, el taller es totalmente gratuito.</strong> Sin embargo, los cupos son limitados; para asegurar tu lugar, es indispensable completar el <strong>formulario de inscripción</strong>.
+<div class="projects-grid">
+
+  <!-- PROYECTO 1: DI-07-25/ICS -->
+  <article class="project-card" data-category="neuroimagen">
+    <div class="project-meta-top">
+      <span class="code-badge">Código: DI-07-25/ICS</span>
+      <span class="status-badge">Adjudicado · 2025</span>
     </div>
-  </details>
-
-  <details class="faq-item">
-    <summary class="faq-question">
-      <span>2. ¿Es necesario instalar software especializado?</span>
-      <span class="faq-icon">+</span>
-    </summary>
-    <div class="faq-answer">
-      No. El workshop está diseñado para ejecutarse completamente en la nube a través de <strong>Google Colab</strong>. Solo necesitas una cuenta de Google y una conexión a internet estable.
+    <h2 class="project-title">
+      Detección No Invasiva de Biomarcadores de Glioma mediante Radiómica y Aprendizaje Automático en Imágenes Multimodales de Resonancia Magnética de la Fundación Arturo López Pérez
+    </h2>
+    <div class="project-funding">
+      Concurso Endowment I+D · Investigación Clínica para la Salud 2025
     </div>
-  </details>
-
-  <details class="faq-item">
-    <summary class="faq-question">
-      <span>3. ¿Qué nivel de conocimientos técnicos se requiere?</span>
-      <span class="faq-icon">+</span>
-    </summary>
-    <div class="faq-answer">
-      El taller es de inmersión técnica. Se recomienda una familiaridad básica con Python, aunque todos los <em>notebooks</em> están guiados paso a paso para que profesionales con perfiles clínicos o biológicos puedan seguirlos sin inconvenientes.
+    <p class="project-description">
+      Desarrollo de un marco no invasivo para la identificación de biomarcadores de gliomas (bajo y alto grado) integrando mapas de difusión (DTI: FA, MD, AD, RD), tractografía de conectividad estructural y resonancia magnética funcional (fMRI). Mediante extracción de características radiómicas y modelos de aprendizaje automático interpretables (SHAP/LIME), el proyecto busca apoyar la planificación quirúrgica y terapias oncológicas personalizadas.
+    </p>
+    <div class="project-details">
+      <div class="detail-item">
+        <strong>Investigadora Responsable</strong>
+        Dra. Pamela Franco (Facultad de Ingeniería, UNAB)
+      </div>
+      <div class="detail-item">
+        <strong>Equipo Co-investigador</strong>
+        Ignacio Espinoza (PUC), Daniela Cornejo (PUC), Daniela Quenti (FALP)
+      </div>
+      <div class="detail-item">
+        <strong>Institución Asociada</strong>
+        Fundación Arturo López Pérez (FALP)
+      </div>
     </div>
-  </details>
-
-  <details class="faq-item">
-    <summary class="faq-question">
-      <span>4. ¿Habrá premios por la presentación de trabajos?</span>
-      <span class="faq-icon">+</span>
-    </summary>
-    <div class="faq-answer">
-      Sí. El comité científico premiará al <strong>Mejor Póster con $100.000 CLP (nacionales) o $100 USD (extranjeros)</strong>, además de otorgar menciones honrosas a los trabajos destacados.
+    <div class="tags">
+      <span class="tag">Gliomas</span>
+      <span class="tag">Radiómica</span>
+      <span class="tag">DTI & fMRI</span>
+      <span class="tag">Machine Learning Interpretable</span>
+      <span class="tag">SHAP / LIME</span>
     </div>
-  </details>
+  </article>
 
-  <details class="faq-item">
-    <summary class="faq-question">
-      <span>5. ¿Cómo envío mi resumen (abstract)?</span>
-      <span class="faq-icon">+</span>
-    </summary>
-    <div class="faq-answer">
-      Debes enviarlo antes del <strong>15 de noviembre de 2026</strong> utilizando el botón o formulario de envío de <em>abstracts</em> disponible en la plataforma.
+  <!-- PROYECTO 2: DI-01-26/FPFI-IGI -->
+  <article class="project-card" data-category="neuroimagen">
+    <div class="project-meta-top">
+      <span class="code-badge">Código: DI-01-26/FPFI-IGI</span>
+      <span class="status-badge">Adjudicado · 2026</span>
     </div>
-  </details>
+    <h2 class="project-title">
+      Interpretable Machine Learning Models for Biomarker Identification in Neurological Diseases Using Magnetic Resonance Imaging
+    </h2>
+    <div class="project-funding">
+      Fondo de Fomento a la Investigación · Línea IGI
+    </div>
+    <p class="project-description">
+      Diseño y validación de modelos de aprendizaje automático explicables (XAI) aplicados a resonancia magnética estructural y funcional para descubrir biomarcadores cuantitativos asociados a enfermedades neurológicas, priorizando la transparencia algorítmica y su transferibilidad al entorno clínico.
+    </p>
+    <div class="project-details">
+      <div class="detail-item">
+        <strong>Investigadora Responsable</strong>
+        Dra. Pamela Franco (UNAB)
+      </div>
+      <div class="detail-item">
+        <strong>Línea de Investigación</strong>
+        Inteligencia Artificial Explicable y Neurociencias
+      </div>
+    </div>
+    <div class="tags">
+      <span class="tag">Biomarcadores</span>
+      <span class="tag">Enfermedades Neurológicas</span>
+      <span class="tag">MRI</span>
+      <span class="tag">Explainable AI</span>
+    </div>
+  </article>
+
+  <!-- PROYECTO 3: InES Género INGE240010 -->
+  <article class="project-card" data-category="institucional">
+    <div class="project-meta-top">
+      <span class="code-badge">Código: INGE240010</span>
+      <span class="status-badge">Adjudicado · En Ejecución</span>
+    </div>
+    <h2 class="project-title">
+      Proyecto Institucional InES Género (INGE240010)
+    </h2>
+    <div class="project-funding">
+      Innovación en Educación Superior (InES Género) · ANID
+    </div>
+    <p class="project-description">
+      Iniciativa institucional orientada a fortalecer las capacidades de I+D+i+e con perspectiva de género dentro de la universidad, impulsando el liderazgo femenino en ciencia y tecnología, la reducción de brechas en investigación aplicada y la consolidación de redes académicas interdisciplinarias.
+    </p>
+    <div class="project-details">
+      <div class="detail-item">
+        <strong>Participación</strong>
+        Investigación Asociada / Vinculación I+D
+      </div>
+      <div class="detail-item">
+        <strong>Alcance</strong>
+        Institucional · Fortalecimiento de capacidades científicas
+      </div>
+    </div>
+    <div class="tags">
+      <span class="tag">InES Género</span>
+      <span class="tag">I+D+i+e</span>
+      <span class="tag">Liderazgo Científico</span>
+      <span class="tag">ANID</span>
+    </div>
+  </article>
 
 </div>
 
-<div class="faq-footer">
-  <img src="/Figuras/pie_pagina.svg" alt="Banner Informativo">
-  <p>
-    ¿Tienes alguna consulta adicional? Escríbenos directamente a 
-    <a href="mailto:neurooncologia.ia@gmail.com">neurooncologia.ia@gmail.com</a>
-  </p>
-</div>
+<script>
+  function filterProjects(category, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    const cards = document.querySelectorAll('.project-card');
+    cards.forEach(card => {
+      if (category === 'all' || card.getAttribute('data-category') === category) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+</script>

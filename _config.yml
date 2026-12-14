@@ -163,6 +163,9 @@ collections:
   juegos:
     output: true
     permalink: /:collection/:path/
+  proyectos:
+    output: true
+    permalink: /:collection/:path/
 defaults:
   - scope:
       path: ""
