@@ -453,6 +453,9 @@ redirect_from:
         <a href="/evento-2026/" class="gl-btn-primary">
           Explorar Evento 2026 →
         </a>
+        <a href="/proyectos/" class="gl-btn-secondary">
+          Proyectos
+        </a>
         <a href="/publicaciones/" class="gl-btn-secondary">
           Publicaciones
         </a>
