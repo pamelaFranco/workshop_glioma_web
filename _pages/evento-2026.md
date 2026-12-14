@@ -998,27 +998,10 @@ author_profile: true
   </div>
 
   <!-- ========================================================= -->
-  <!-- PESTAÑA 2: CHARLAS (Colección _charlas)                   -->
+  <!-- PESTAÑA 2: CHARLAS (Include desde _includes/tab-charlas)  -->
   <!-- ========================================================= -->
   <div id="tab-charlas" class="ws-tab-panel">
-    <div class="ws-section-header" style="margin-top: 0;">
-      <span class="ws-section-bar" style="background: var(--secondary);"></span>
-      <h2>Charlas</h2>
-    </div>
-    {% if site.charlas.size > 0 %}
-      <div class="ws-program-block" style="border-left-color: var(--secondary);">
-        <ul class="ws-talk-list">
-          {% for charla in site.charlas %}
-          <li class="ws-talk-item">
-            <div class="ws-talk-title"><a href="{{ charla.url | relative_url }}">{{ charla.title }}</a></div>
-            {% if charla.excerpt %}<div class="ws-talk-desc">{{ charla.excerpt | markdownify | strip_html }}</div>{% endif %}
-          </li>
-          {% endfor %}
-        </ul>
-      </div>
-    {% else %}
-      <p>No hay charlas individuales publicadas aún.</p>
-    {% endif %}
+    {% include tab-charlas.html %}
   </div>
 
   <!-- ========================================================= -->
@@ -1040,99 +1023,31 @@ author_profile: true
   </div>
 
   <!-- ========================================================= -->
-  <!-- PESTAÑA 4: RESÚMENES (Colección _resumenes)               -->
+  <!-- PESTAÑA 4: RESÚMENES (Include desde _includes/tab-resumenes) -->
   <!-- ========================================================= -->
   <div id="tab-resumenes" class="ws-tab-panel">
-    <div class="ws-section-header" style="margin-top: 0;">
-      <span class="ws-section-bar" style="background: var(--emerald);"></span>
-      <h2>Resúmenes</h2>
-    </div>
-    {% if site.resumenes.size > 0 %}
-      <div class="ws-program-block" style="border-left-color: var(--emerald);">
-        <ul class="ws-talk-list">
-          {% for resumen in site.resumenes %}
-          <li class="ws-talk-item">
-            <div class="ws-talk-title"><a href="{{ resumen.url | relative_url }}">{{ resumen.title }}</a></div>
-            {% if resumen.authors %}<span class="ws-speaker-badge">{{ resumen.authors }}</span>{% endif %}
-          </li>
-          {% endfor %}
-        </ul>
-      </div>
-    {% else %}
-      <p>No hay resúmenes publicados aún.</p>
-    {% endif %}
+    {% include tab-resumenes.html %}
   </div>
 
   <!-- ========================================================= -->
-  <!-- PESTAÑA 5: APOYOS (Colección _apoyos)                     -->
+  <!-- PESTAÑA 5: APOYOS (Include desde _includes/tab-apoyos)    -->
   <!-- ========================================================= -->
   <div id="tab-apoyos" class="ws-tab-panel">
-    <div class="ws-section-header" style="margin-top: 0;">
-      <span class="ws-section-bar" style="background: var(--secondary);"></span>
-      <h2>Apoyos</h2>
-    </div>
-    {% if site.apoyos.size > 0 %}
-      <div class="ws-logo-grid">
-        {% for apoyo in site.apoyos %}
-          <div class="ws-logo-item">
-            {% if apoyo.image %}
-              <img src="{{ apoyo.image | relative_url }}" alt="{{ apoyo.title }}" />
-            {% else %}
-              <strong>{{ apoyo.title }}</strong>
-            {% endif %}
-          </div>
-        {% endfor %}
-      </div>
-    {% else %}
-      <p>No hay registros de apoyos adicionales publicados.</p>
-    {% endif %}
+    {% include tab-apoyos.html %}
   </div>
 
   <!-- ========================================================= -->
-  <!-- PESTAÑA 6: FAQ (Colección _faq)                           -->
+  <!-- PESTAÑA 6: FAQ (Include desde _includes/tab-faq)          -->
   <!-- ========================================================= -->
   <div id="tab-faq" class="ws-tab-panel">
-    <div class="ws-section-header" style="margin-top: 0;">
-      <span class="ws-section-bar" style="background: var(--accent);"></span>
-      <h2>Preguntas Frecuentes (FAQ)</h2>
-    </div>
-    {% if site.faq.size > 0 %}
-      {% for item in site.faq %}
-      <details class="ws-info-card" style="display: block; margin-bottom: 12px; cursor: pointer;">
-        <summary class="ws-info-value" style="font-size: 0.98rem;">{{ item.title }}</summary>
-        <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border-color); font-size: 0.9rem;">
-          {{ item.content }}
-        </div>
-      </details>
-      {% endfor %}
-    {% else %}
-      <p>No hay preguntas frecuentes publicadas aún.</p>
-    {% endif %}
+    {% include tab-faq.html %}
   </div>
 
   <!-- ========================================================= -->
-  <!-- PESTAÑA 7: GALERÍA (Colección _galeria)                   -->
+  <!-- PESTAÑA 7: GALERÍA (Include desde _includes/tab-galeria)  -->
   <!-- ========================================================= -->
   <div id="tab-galeria" class="ws-tab-panel">
-    <div class="ws-section-header" style="margin-top: 0;">
-      <span class="ws-section-bar" style="background: var(--primary);"></span>
-      <h2>Galería</h2>
-    </div>
-    <p>Registro visual del Workshop de Gliomas 2026[cite: 1].</p>
-    {% if site.galeria.size > 0 %}
-      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin-top: 18px;">
-        {% for foto in site.galeria %}
-          <div class="ws-card-feature" style="padding: 10px; border-top: none;">
-            {% if foto.image %}
-              <img src="{{ foto.image | relative_url }}" alt="{{ foto.title }}" style="width: 100%; border-radius: 8px; object-fit: cover;">
-            {% endif %}
-            {% if foto.title %}<p style="margin-top: 8px !important;"><strong>{{ foto.title }}</strong></p>{% endif %}
-          </div>
-        {% endfor %}
-      </div>
-    {% else %}
-      <p>No hay fotografías publicadas en la galería aún.</p>
-    {% endif %}
+    {% include tab-galeria.html %}
   </div>
 
 </div>
@@ -1149,5 +1064,16 @@ author_profile: true
     }
     document.getElementById(tabId).classList.add("active");
     evt.currentTarget.classList.add("active");
+
+    // Fuerza el recálculo del canvas de p5.js al abrir la pestaña FAQ
+    if (tabId === 'tab-faq') {
+      window.dispatchEvent(new Event('resize'));
+    }
   }
 </script>
+```
+
+### Cómo verificar el resultado:
+1. Compila tu sitio en local (`bundle exec jekyll serve`) o espera a que finalice el *build* en GitHub Pages.
+2. Abre `/evento-2026/` en el navegador y haz clic en cada pestaña (**Charlas**, **Resúmenes**, **Apoyos**, **FAQ**, **Galería**) para comprobar que cargan las tarjetas, imágenes y botones sin encabezados duplicados.
+3. En la pestaña **FAQ**, despliega el acordeón **Desafío de Pausa Cognitiva** para confirmar que el lienzo negro del juego se renderiza a su ancho completo.

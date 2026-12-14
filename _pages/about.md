@@ -273,7 +273,7 @@ redirect_from:
 
   <!-- HERO PRINCIPAL GLIOMALAB -->
   <div class="gl-hero">
-    <span class="gl-badge-top">UNAB · UC · FALP · Red Interinstitucional</span>
+    <span class="gl-badge-top">UNAB · UC · Red Interinstitucional</span>
     <h1 class="gl-main-title">GliomaLab</h1>
     <span class="gl-subtitle">Espacio interinstitucional de investigación, difusión y práctica sobre Inteligencia Artificial e interpretabilidad clínica aplicada a la neurooncología.</span>
     <div class="gl-hero-actions">
@@ -369,7 +369,6 @@ redirect_from:
   <div class="gl-logo-grid">
     <div class="gl-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/unab.png" alt="Universidad Andrés Bello (UNAB)" /></div>
     <div class="gl-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/uc.png" alt="Pontificia Universidad Católica de Chile (UC)" /></div>
-    <div class="gl-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/falp.png" alt="Fundación Arturo López Pérez (FALP)" /></div>
   </div>
 
 </div>
