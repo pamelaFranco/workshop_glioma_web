@@ -157,6 +157,9 @@ collections:
   equipo:
     output: true
     permalink: /:collection/:path/
+  galeria:
+    output: true
+    permalink: /:collection/:path/
 defaults:
   - scope:
       path: ""
