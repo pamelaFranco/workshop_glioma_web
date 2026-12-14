@@ -166,21 +166,22 @@ author_profile: true
     background-color: #000;
   }
 
-  #fourier-game-container {
+  #game-container canvas {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  /* Contenedor aislado (iframe) para Fourier */
+  .fourier-iframe {
     width: 100%;
-    min-height: 420px;
+    height: 620px; /* Ajusta esta altura si los sliders quedan muy abajo */
     border: 2px solid #0284c7;
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 4px 12px rgba(2, 132, 199, 0.15);
     background-color: #0f172a;
-  }
-
-  #game-container canvas,
-  #fourier-game-container canvas {
     display: block;
-    width: 100% !important;
-    height: auto !important;
   }
 </style>
 
@@ -204,7 +205,7 @@ author_profile: true
     </div>
   </details>
 
-  <!-- 2. Desafío Interactivo: Reconstrucción de Fourier en MRI -->
+  <!-- 2. Desafío Interactivo: Reconstrucción de Fourier en MRI (Aislado en iframe) -->
   <details class="faq-item fourier-theme" id="faq-fourier" open>
     <summary class="faq-question">
       <span>¡Desafío Interactivo: Reconstrucción de Fourier en MRI!</span>
@@ -215,7 +216,51 @@ author_profile: true
         Experimenta con las frecuencias del <em>Espacio k</em>. Ajusta los deslizadores para filtrar frecuencias altas (bordes y detalles) o frecuencias bajas (contraste y estructura global).
       </p>
       <div class="game-wrapper">
-        <div id="fourier-game-container"></div>
+        <iframe 
+          class="fourier-iframe"
+          title="Reconstrucción de Fourier en MRI"
+          srcdoc='
+            <!DOCTYPE html>
+            <html lang="es">
+            <head>
+              <meta charset="UTF-8">
+              <style>
+                body {
+                  margin: 0;
+                  padding: 16px;
+                  background-color: #0f172a;
+                  color: #f8fafc;
+                  font-family: system-ui, -apple-system, sans-serif;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                }
+                #fourier-game-container {
+                  width: 100%;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                }
+                canvas {
+                  max-width: 100% !important;
+                  height: auto !important;
+                  border-radius: 6px;
+                }
+                input[type="range"] {
+                  width: 100%;
+                  max-width: 480px;
+                  margin: 8px 0 16px 0;
+                }
+              </style>
+              <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+            </head>
+            <body>
+              <div id="fourier-game-container"></div>
+              <script src="{{ "/assets/js/fourier-game.js" | relative_url }}"></script>
+            </body>
+            </html>
+          '>
+        </iframe>
       </div>
     </div>
   </details>
@@ -236,7 +281,6 @@ author_profile: true
 
 </div>
 
-<!-- Carga de p5.js (una sola versión) y scripts al FINAL para que ya existan los contenedores en el DOM -->
+<!-- Carga de p5.js y script únicamente para el juego de Memoria MRI -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
 <script src="{{ '/assets/js/game-faq.js' | relative_url }}"></script>
-<script src="{{ '/assets/js/fourier-game.js' | relative_url }}"></script>
