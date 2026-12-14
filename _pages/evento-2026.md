@@ -643,7 +643,7 @@ author_profile: true
   </div>
 
   <!-- ========================================================= -->
-  <!-- PESTAÑA 1: SOBRE EL WORKSHOP (ABOUT.MD ORIGINAL COMPLETO) -->
+  <!-- PESTAÑA 1: SOBRE EL WORKSHOP                              -->
   <!-- ========================================================= -->
   <div id="tab-about" class="ws-tab-panel active">
 
@@ -998,10 +998,15 @@ author_profile: true
   </div>
 
   <!-- ========================================================= -->
-  <!-- PESTAÑA 2: CHARLAS (Include desde _includes/tab-charlas)  -->
+  <!-- PESTAÑA 2: CHARLAS (Carga desde charlas.html)             -->
   <!-- ========================================================= -->
   <div id="tab-charlas" class="ws-tab-panel">
-    {% include tab-charlas.html %}
+    {% assign p_charlas = site.pages | where: "permalink", "/charlas/" | first %}
+    {% if p_charlas %}
+      {{ p_charlas.content }}
+    {% else %}
+      <p>No se encontró la página de charlas.</p>
+    {% endif %}
   </div>
 
   <!-- ========================================================= -->
@@ -1023,31 +1028,51 @@ author_profile: true
   </div>
 
   <!-- ========================================================= -->
-  <!-- PESTAÑA 4: RESÚMENES (Include desde _includes/tab-resumenes) -->
+  <!-- PESTAÑA 4: RESÚMENES (Carga desde resumenes.html)         -->
   <!-- ========================================================= -->
   <div id="tab-resumenes" class="ws-tab-panel">
-    {% include tab-resumenes.html %}
+    {% assign p_resumenes = site.pages | where: "permalink", "/resumenes/" | first %}
+    {% if p_resumenes %}
+      {{ p_resumenes.content }}
+    {% else %}
+      <p>No se encontró la página de resúmenes.</p>
+    {% endif %}
   </div>
 
   <!-- ========================================================= -->
-  <!-- PESTAÑA 5: APOYOS (Include desde _includes/tab-apoyos)    -->
+  <!-- PESTAÑA 5: APOYOS (Carga desde apoyos.html)               -->
   <!-- ========================================================= -->
   <div id="tab-apoyos" class="ws-tab-panel">
-    {% include tab-apoyos.html %}
+    {% assign p_apoyos = site.pages | where: "permalink", "/apoyos/" | first %}
+    {% if p_apoyos %}
+      {{ p_apoyos.content }}
+    {% else %}
+      <p>No se encontró la página de apoyos.</p>
+    {% endif %}
   </div>
 
   <!-- ========================================================= -->
-  <!-- PESTAÑA 6: FAQ (Include desde _includes/tab-faq)          -->
+  <!-- PESTAÑA 6: FAQ (Carga desde faq.html)                     -->
   <!-- ========================================================= -->
   <div id="tab-faq" class="ws-tab-panel">
-    {% include tab-faq.html %}
+    {% assign p_faq = site.pages | where: "permalink", "/faq/" | first %}
+    {% if p_faq %}
+      {{ p_faq.content }}
+    {% else %}
+      <p>No se encontró la página de preguntas frecuentes.</p>
+    {% endif %}
   </div>
 
   <!-- ========================================================= -->
-  <!-- PESTAÑA 7: GALERÍA (Include desde _includes/tab-galeria)  -->
+  <!-- PESTAÑA 7: GALERÍA (Carga desde galeria.html)             -->
   <!-- ========================================================= -->
   <div id="tab-galeria" class="ws-tab-panel">
-    {% include tab-galeria.html %}
+    {% assign p_galeria = site.pages | where: "permalink", "/galeria/" | first %}
+    {% if p_galeria %}
+      {{ p_galeria.content }}
+    {% else %}
+      <p>No se encontró la página de galería.</p>
+    {% endif %}
   </div>
 
 </div>
@@ -1071,9 +1096,3 @@ author_profile: true
     }
   }
 </script>
-```
-
-### Cómo verificar el resultado:
-1. Compila tu sitio en local (`bundle exec jekyll serve`) o espera a que finalice el *build* en GitHub Pages.
-2. Abre `/evento-2026/` en el navegador y haz clic en cada pestaña (**Charlas**, **Resúmenes**, **Apoyos**, **FAQ**, **Galería**) para comprobar que cargan las tarjetas, imágenes y botones sin encabezados duplicados.
-3. En la pestaña **FAQ**, despliega el acordeón **Desafío de Pausa Cognitiva** para confirmar que el lienzo negro del juego se renderiza a su ancho completo.
