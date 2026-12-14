@@ -160,6 +160,9 @@ collections:
   galeria:
     output: true
     permalink: /:collection/:path/
+  juegos:
+    output: true
+    permalink: /:collection/:path/
 defaults:
   - scope:
       path: ""

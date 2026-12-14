@@ -1,0 +1,201 @@
+---
+layout: archive
+title: "Juegos y Visualización Interactiva"
+permalink: /juegos/
+author_profile: true
+---
+
+<!-- Carga de p5.js y el script del juego Memoria MRI -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+<script src="{{ '/assets/js/game-faq.js' | relative_url }}"></script>
+
+<style>
+  .juegos-page {
+    max-width: 850px;
+    margin: 20px auto;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #334155;
+    line-height: 1.6;
+  }
+
+  .juegos-intro {
+    font-size: 1.02rem;
+    color: #475569;
+    margin-bottom: 28px;
+  }
+
+  /* -------------------------------------------------------------
+     1. VISOR 3D DESPLEGABLE (Extraído de Resúmenes)
+  ------------------------------------------------------------- */
+  .viewer-3d-details {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .viewer-3d-details:hover {
+    border-color: #402C7C;
+    box-shadow: 0 4px 12px rgba(64, 44, 124, 0.08);
+  }
+
+  .viewer-3d-summary {
+    padding: 16px 20px;
+    font-weight: 600;
+    color: #1e293b;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8fafc;
+    user-select: none;
+    transition: background 0.2s ease;
+  }
+
+  .viewer-3d-summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .viewer-3d-summary:hover {
+    background: #f1f5f9;
+  }
+
+  .viewer-3d-pill {
+    font-size: 0.75rem;
+    background: #402C7C;
+    color: #ffffff;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+
+  /* -------------------------------------------------------------
+     2. DESAFÍO DE PAUSA COGNITIVA: MEMORIA MRI (Extraído de FAQ)
+  ------------------------------------------------------------- */
+  .faq-item {
+    background: #ffffff;
+    border: 1px solid #e1e4e8;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    transition: all 0.2s ease-in-out;
+  }
+
+  .faq-item:hover {
+    border-color: #A63737;
+    box-shadow: 0 4px 12px rgba(166, 55, 55, 0.08);
+  }
+
+  .faq-item[open] {
+    border-left: 5px solid #A63737;
+  }
+
+  .faq-question {
+    padding: 16px 20px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #24292e;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8fafc;
+    user-select: none;
+    transition: background-color 0.2s ease;
+  }
+
+  .faq-question::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq-question:hover {
+    background-color: #f1f5f9;
+    color: #A63737;
+  }
+
+  .faq-icon {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #A63737;
+    transition: transform 0.2s ease;
+  }
+
+  .faq-item[open] .faq-icon {
+    transform: rotate(45deg);
+  }
+
+  .faq-answer {
+    padding: 16px 20px 22px 20px;
+    color: #4a5568;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    border-top: 1px solid #f0f0f0;
+  }
+
+  #game-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0;
+  }
+
+  #game-container {
+    width: 100%;
+    max-width: 500px;
+    min-height: 200px;
+    border: 2px solid #A63737;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(166, 55, 55, 0.2);
+    background-color: #000;
+  }
+
+  #game-container canvas {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+  }
+</style>
+
+<div class="juegos-page">
+
+  <p class="juegos-intro">
+    Explora nuestras herramientas interactivas de neuroimagen: inspecciona el modelo anatómico en 3D del galardón del workshop o pon a prueba tu memoria visual con el desafío cognitivo.
+  </p>
+
+  <!-- Bloque Desplegable para la Visualización 3D -->
+  <details class="viewer-3d-details" open>
+    <summary class="viewer-3d-summary">
+      <span style="display: flex; align-items: center; gap: 10px;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#402C7C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+        Explorar Visualización 3D del Hemisferio (Galardón)
+      </span>
+      <span class="viewer-3d-pill">Modelo Interactivo</span>
+    </summary>
+    <div style="width: 100%; height: 550px; border-top: 1px solid #e2e8f0; background: #0f172a;">
+      <iframe src="https://capable-blini-b87ae4.netlify.app/" width="100%" height="100%" style="border: none;" loading="lazy" title="Visualización 3D del Hemisferio"></iframe>
+    </div>
+  </details>
+
+  <!-- Desafío de Pausa Cognitiva: Memoria MRI -->
+  <details class="faq-item" id="faq-juego" open>
+    <summary class="faq-question">
+      <span>Desafío de Pausa Cognitiva: Memoria MRI (Warhol Brain)</span>
+      <span class="faq-icon">+</span>
+    </summary>
+    <div class="faq-answer">
+      <p style="margin-top: 0;">¡Pon a prueba tu memoria secuencial reconociendo patrones sobre esta resonancia magnética estilizada!</p>
+      <div id="game-wrapper">
+        <div id="game-container"></div>
+      </div>
+    </div>
+  </details>
+
+</div>
