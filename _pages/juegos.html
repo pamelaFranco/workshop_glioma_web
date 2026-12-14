@@ -224,6 +224,7 @@ author_profile: true
             <html lang="es">
             <head>
               <meta charset="UTF-8">
+              <base href="{{ "/" | absolute_url }}">
               <style>
                 body {
                   margin: 0;
@@ -256,7 +257,7 @@ author_profile: true
             </head>
             <body>
               <div id="fourier-game-container"></div>
-              <script src="{{ "/assets/js/fourier-game.js" | relative_url }}"></script>
+              <script src="{{ "/assets/js/fourier-game.js" | absolute_url }}"></script>
             </body>
             </html>
           '>

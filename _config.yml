@@ -166,6 +166,9 @@ collections:
   proyectos:
     output: true
     permalink: /:collection/:path/
+  redes:
+    output: true
+    permalink: /:collection/:path/
 defaults:
   - scope:
       path: ""
