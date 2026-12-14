@@ -132,6 +132,37 @@ author_profile: true
   }
 
   /* -------------------------------------------------------------
+1.5 VIDEO TRANSMISIÓN WORKSHOP (Responsive 16:9)
+  ------------------------------------------------------------- */
+  .video-card {
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 22px 0 40px 0;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+  }
+
+  .video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* Proporción 16:9 */
+    height: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #0f172a;
+  }
+
+  .video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  /* -------------------------------------------------------------
 2. DIRECTORIO DE EXPOSITORES (Tarjetas 2 Columnas con Foto)
   ------------------------------------------------------------- */
   .grid-speakers {
@@ -459,6 +490,25 @@ author_profile: true
     </div>
     <span class="stat-value is-text">Pósteres</span>
     <span class="stat-label">Competencia</span>
+  </div>
+</div>
+
+<!-- VIDEO DE LA TRANSMISIÓN -->
+<div class="ws-section-head">
+  <span class="ws-eyebrow">Registro Audiovisual</span>
+  <h2>Grabación del Workshop</h2>
+  <p>Revive las presentaciones y sesiones de discusión del evento:</p>
+</div>
+
+<div class="video-card">
+  <div class="video-wrapper">
+    <iframe 
+      src="https://www.youtube.com/embed/iwWiOvns9NY?start=15760" 
+      title="Grabación del Workshop" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+      referrerpolicy="strict-origin-when-cross-origin" 
+      allowfullscreen>
+    </iframe>
   </div>
 </div>
 
