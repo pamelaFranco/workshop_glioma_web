@@ -44,12 +44,6 @@ author_profile: true
     height: 2px;
     background-color: var(--primary-accent);
   }
-  .apoyos-sub {
-    font-size: 1.05rem;
-    font-weight: 600;
-    color: #1e293b;
-    margin: 1.5rem 0 0.75rem 0;
-  }
 
   /* Tarjeta destacada (Red Internacional REBECCA-IA) */
   .featured-alliance {
@@ -168,7 +162,7 @@ author_profile: true
     margin: 0;
   }
 
-  /* Tarjetas horizontales (Industria / Respaldos) */
+  /* Tarjetas horizontales (iHEALTH e Industria) */
   .support-card {
     background: var(--bg-surface);
     border: 1px solid var(--border-color);
@@ -225,105 +219,6 @@ author_profile: true
     margin-bottom: 0;
   }
 
-  /* Cajas informativas (Financiamiento e Idioma) */
-  .callout-box {
-    display: flex;
-    align-items: flex-start;
-    gap: 16px;
-    padding: 18px 22px;
-    border-radius: 10px;
-    margin: 16px 0;
-  }
-  .callout-icon {
-    flex-shrink: 0;
-    width: 36px;
-    height: 36px;
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-top: 2px;
-  }
-  .callout-funding {
-    background-color: #fdf8f8;
-    border: 1px solid #f3d8d8;
-    border-left: 4px solid var(--primary-accent);
-  }
-  .callout-funding .callout-icon {
-    background-color: #fae6e6;
-    color: var(--primary-accent);
-  }
-  .project-badge {
-    display: inline-block;
-    background: #ffffff;
-    border: 1px solid #e2c2c2;
-    color: var(--primary-accent);
-    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    font-size: 0.85rem;
-    font-weight: 600;
-    padding: 2px 8px;
-    border-radius: 5px;
-  }
-  .callout-language {
-    background-color: #f4f7fb;
-    border: 1px solid #dbe5f1;
-    border-left: 4px solid var(--secondary-accent);
-    font-size: 0.92rem;
-  }
-  .callout-language .callout-icon {
-    background-color: #e0eaf8;
-    color: var(--secondary-accent);
-  }
-
-  /* Grid de canales de contacto */
-  .contact-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 14px;
-    margin-top: 14px;
-  }
-  .contact-card {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    background: var(--bg-surface);
-    border: 1px solid var(--border-color);
-    border-radius: 10px;
-    padding: 16px 18px;
-    text-decoration: none !important;
-    border-bottom: 1px solid var(--border-color) !important;
-    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-  }
-  .contact-card:hover {
-    transform: translateY(-2px);
-    border-color: var(--primary-accent) !important;
-    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
-  }
-  .contact-card-header {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-weight: 700;
-    font-size: 0.95rem;
-    color: #0f172a;
-  }
-  .contact-card-header svg {
-    color: var(--primary-accent);
-    flex-shrink: 0;
-  }
-  .contact-card-desc {
-    font-size: 0.85rem;
-    color: var(--text-muted);
-    line-height: 1.45;
-  }
-  .contact-card-link {
-    font-size: 0.84rem;
-    font-weight: 600;
-    color: var(--primary-accent);
-    margin-top: auto;
-    padding-top: 4px;
-  }
-
   /* Responsividad */
   @media (max-width: 640px) {
     .featured-top,
@@ -337,10 +232,6 @@ author_profile: true
       flex: initial;
       width: 100%;
       max-width: 220px;
-    }
-    .callout-box {
-      flex-direction: column;
-      gap: 12px;
     }
   }
 </style>
@@ -444,7 +335,7 @@ author_profile: true
   </section>
 
   <!-- SECCIÓN 4: INDUSTRIA -->
-  <section class="apoyos-section">
+  <section class="apoyos-section" style="margin-bottom: 1rem;">
     <h2 class="apoyos-heading">Industria</h2>
     <div class="support-card">
       <div class="support-logo-wrapper">
@@ -454,93 +345,6 @@ author_profile: true
       </div>
       <div class="support-content">
         <p>Agradecemos el destacado <strong>apoyo y colaboración de Guerbet</strong>, líder global en soluciones de imagen médica, medios de contraste e inteligencia artificial aplicada al diagnóstico, cuyo compromiso contribuye activamente al éxito de este espacio de formación en neurorradiología avanzada.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECCIÓN 5: RESPALDO CIENTÍFICO INTERNACIONAL -->
-  <section class="apoyos-section">
-    <h2 class="apoyos-heading">Respaldo Científico Internacional</h2>
-
-    <div class="support-card">
-      <div class="support-logo-wrapper">
-        <a href="https://www.ismrm.org/ismrt/" target="_blank" rel="noopener noreferrer">
-          <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/ISMRT.png" alt="Logo ISMRT" />
-        </a>
-      </div>
-      <div class="support-content">
-        <p>Este workshop y su entorno de laboratorios virtuales cuentan con el <strong>respaldo oficial (Endorsement) de la ISMRT</strong> (<em>International Society for Magnetic Resonance Technicians</em>), ratificado por su Junta Ejecutiva durante la reunión anual en Ciudad del Cabo, Sudáfrica, 2026.</p>
-        <p>Para conocer más sobre la división y sus directrices internacionales, visite el sitio oficial de la <a href="https://www.ismrm.org/ismrt/" target="_blank" rel="noopener noreferrer"><strong>ISMRT International</strong></a>.</p>
-      </div>
-    </div>
-
-    <div class="support-card">
-      <div class="support-logo-wrapper">
-        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/ieee-embs.png" alt="Logo IEEE EMBS" />
-      </div>
-      <div class="support-content">
-        <p>Asimismo, esta iniciativa cuenta con el valioso <strong>respaldo técnico y académico del Capítulo EMBS</strong> (<em>Engineering in Medicine and Biology Society</em>) de la <strong>IEEE</strong>, fortaleciendo el desarrollo y la difusión de la ingeniería biomédica y la inteligencia artificial en el ámbito de la salud.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECCIÓN 6: FINANCIAMIENTO -->
-  <section class="apoyos-section">
-    <h2 class="apoyos-heading">Financiamiento</h2>
-    <div class="callout-box callout-funding">
-      <div class="callout-icon" aria-hidden="true">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
-      </div>
-      <div>
-        <p style="margin: 0;">Este trabajo fue financiado por el Concurso Endowment I + D en Salud de la <strong>Universidad Andrés Bello (UNAB) 2025</strong>, proyecto <span class="project-badge">DI-07-25/ICS</span>.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECCIÓN 7: CONTACTO E INTERNACIONALIZACIÓN -->
-  <section class="apoyos-section" style="margin-bottom: 1rem;">
-    <h2 class="apoyos-heading">Contacto, Soporte e Internacionalización</h2>
-
-    <h3 class="apoyos-sub">Contacto y Soporte Técnico</h3>
-    <p style="margin-top: 0;">Si tienes dudas académicas, consultas sobre las inscripciones o experimentas problemas técnicos al ejecutar los cuadernos de Google Colab o de forma local, puedes comunicarte a través de los siguientes canales:</p>
-
-    <div class="contact-grid">
-      <a class="contact-card" href="https://github.com/pamelaFranco/workshop_glioma/issues" target="_blank" rel="noopener noreferrer">
-        <div class="contact-card-header">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-          <span>Reportar un problema</span>
-        </div>
-        <span class="contact-card-desc">Abre un Issue detallando errores de código o ejecución en los notebooks.</span>
-        <span class="contact-card-link">GitHub Issues &rarr;</span>
-      </a>
-
-      <a class="contact-card" href="mailto:neurooncologia.ia@gmail.com">
-        <div class="contact-card-header">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          <span>Consultas Generales</span>
-        </div>
-        <span class="contact-card-desc">Escríbenos directamente para dudas académicas o de inscripción.</span>
-        <span class="contact-card-link">neurooncologia.ia@gmail.com</span>
-      </a>
-
-      <a class="contact-card" href="https://www.instagram.com/neuro_artint/" target="_blank" rel="noopener noreferrer">
-        <div class="contact-card-header">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
-          <span>Comunidad</span>
-        </div>
-        <span class="contact-card-desc">Síguenos y envíanos mensajes directos para novedades del workshop.</span>
-        <span class="contact-card-link">@neuro_artint &rarr;</span>
-      </a>
-    </div>
-
-    <h3 class="apoyos-sub" style="margin-top: 2rem;">Language / Idioma</h3>
-    <div class="callout-box callout-language">
-      <div class="callout-icon" aria-hidden="true">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-      </div>
-      <div>
-        <p style="margin-top: 0; margin-bottom: 8px;"><em>The materials, documentation, and interactive notebooks in this repository are written in <strong>Spanish</strong> to support the local Latin American neuro-oncology and medical physics community.</em></p>
-        <p style="margin-bottom: 0;"><strong>Non-Spanish speakers:</strong> You can easily run and translate the Google Colab notebooks using standard browser translation extensions. The underlying Python code and medical imaging libraries (PyRadiomics, NiLearn, DIPY) follow international standards.</p>
       </div>
     </div>
   </section>
