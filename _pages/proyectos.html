@@ -147,19 +147,57 @@ author_profile: true
 </style>
 
 <p class="projects-intro">
-  Iniciativas adjudicadas y en ejecución enfocadas en neuroimagen multimodal, radiómica, aprendizaje automático interpretable e investigación interdisciplinaria.
+  Iniciativas adjudicadas y en ejecución enfocadas en neuroimagen multimodal, radiómica, aprendizaje automático interpretable e investigación clínica.
 </p>
 
 <div class="filters">
-  <button class="filter-btn active" onclick="filterProjects('all', this)">Todos (3)</button>
-  <button class="filter-btn" onclick="filterProjects('neuroimagen', this)">Neuroimagen & IA</button>
-  <button class="filter-btn" onclick="filterProjects('institucional', this)">Desarrollo Institucional</button>
+  <button class="filter-btn active" onclick="filterProjects('all', this)">Todos (2)</button>
+  <button class="filter-btn" onclick="filterProjects('2026', this)">2026</button>
+  <button class="filter-btn" onclick="filterProjects('2025', this)">2025</button>
 </div>
 
 <div class="projects-grid">
 
-  <!-- PROYECTO 1: DI-07-25/ICS -->
-  <article class="project-card" data-category="neuroimagen">
+  <!-- PROYECTO 1: DI-01-26/FPFI-IGI (InES Género INGE240010) -->
+  <article class="project-card" data-year="2026">
+    <div class="project-meta-top">
+      <span class="code-badge">Código: DI-01-26/FPFI-IGI</span>
+      <span class="status-badge">Adjudicado · 2026</span>
+    </div>
+    <h2 class="project-title">
+      Interpretable Machine Learning Models for Biomarker Identification in Neurological Diseases Using Magnetic Resonance Imaging
+    </h2>
+    <div class="project-funding">
+      Proyecto Institucional InES Género (INGE240010) · UNAB
+    </div>
+    <p class="project-description">
+      Diseño y validación de modelos de aprendizaje automático explicables (XAI) aplicados a resonancia magnética para identificar biomarcadores cuantitativos asociados a enfermedades neurológicas. Esta investigación se desarrolla en el marco del Proyecto Institucional InES Género (INGE240010), iniciativa orientada a fortalecer las capacidades de I+D+i+e con perspectiva de género dentro de la universidad, impulsando el liderazgo femenino en ciencia y tecnología, la reducción de brechas en investigación aplicada y la consolidación de redes académicas interdisciplinarias.
+    </p>
+    <div class="project-details">
+      <div class="detail-item">
+        <strong>Investigadora Responsable</strong>
+        Dra. Pamela Franco (UNAB)
+      </div>
+      <div class="detail-item">
+        <strong>Programa Marco</strong>
+        InES Género (INGE240010) · UNAB
+      </div>
+      <div class="detail-item">
+        <strong>Línea de Investigación</strong>
+        Inteligencia Artificial Explicable y Neurociencias
+      </div>
+    </div>
+    <div class="tags">
+      <span class="tag">Biomarcadores</span>
+      <span class="tag">Enfermedades Neurológicas</span>
+      <span class="tag">MRI</span>
+      <span class="tag">Explainable AI</span>
+      <span class="tag">InES Género</span>
+    </div>
+  </article>
+
+  <!-- PROYECTO 2: DI-07-25/ICS -->
+  <article class="project-card" data-year="2025">
     <div class="project-meta-top">
       <span class="code-badge">Código: DI-07-25/ICS</span>
       <span class="status-badge">Adjudicado · 2025</span>
@@ -180,7 +218,7 @@ author_profile: true
       </div>
       <div class="detail-item">
         <strong>Equipo Co-investigador</strong>
-        Ignacio Espinoza (PUC), Daniela Cornejo (PUC), Daniela Quenti (FALP)
+        Ignacio Espinoza (UC), Daniela Cornejo (UC), Daniela Quenti (FALP)
       </div>
       <div class="detail-item">
         <strong>Institución Asociada</strong>
@@ -196,82 +234,16 @@ author_profile: true
     </div>
   </article>
 
-  <!-- PROYECTO 2: DI-01-26/FPFI-IGI -->
-  <article class="project-card" data-category="neuroimagen">
-    <div class="project-meta-top">
-      <span class="code-badge">Código: DI-01-26/FPFI-IGI</span>
-      <span class="status-badge">Adjudicado · 2026</span>
-    </div>
-    <h2 class="project-title">
-      Interpretable Machine Learning Models for Biomarker Identification in Neurological Diseases Using Magnetic Resonance Imaging
-    </h2>
-    <div class="project-funding">
-      Fondo de Fomento a la Investigación · Línea IGI
-    </div>
-    <p class="project-description">
-      Diseño y validación de modelos de aprendizaje automático explicables (XAI) aplicados a resonancia magnética estructural y funcional para descubrir biomarcadores cuantitativos asociados a enfermedades neurológicas, priorizando la transparencia algorítmica y su transferibilidad al entorno clínico.
-    </p>
-    <div class="project-details">
-      <div class="detail-item">
-        <strong>Investigadora Responsable</strong>
-        Dra. Pamela Franco (UNAB)
-      </div>
-      <div class="detail-item">
-        <strong>Línea de Investigación</strong>
-        Inteligencia Artificial Explicable y Neurociencias
-      </div>
-    </div>
-    <div class="tags">
-      <span class="tag">Biomarcadores</span>
-      <span class="tag">Enfermedades Neurológicas</span>
-      <span class="tag">MRI</span>
-      <span class="tag">Explainable AI</span>
-    </div>
-  </article>
-
-  <!-- PROYECTO 3: InES Género INGE240010 -->
-  <article class="project-card" data-category="institucional">
-    <div class="project-meta-top">
-      <span class="code-badge">Código: INGE240010</span>
-      <span class="status-badge">Adjudicado · En Ejecución</span>
-    </div>
-    <h2 class="project-title">
-      Proyecto Institucional InES Género (INGE240010)
-    </h2>
-    <div class="project-funding">
-      Innovación en Educación Superior (InES Género) · ANID
-    </div>
-    <p class="project-description">
-      Iniciativa institucional orientada a fortalecer las capacidades de I+D+i+e con perspectiva de género dentro de la universidad, impulsando el liderazgo femenino en ciencia y tecnología, la reducción de brechas en investigación aplicada y la consolidación de redes académicas interdisciplinarias.
-    </p>
-    <div class="project-details">
-      <div class="detail-item">
-        <strong>Participación</strong>
-        Investigación Asociada / Vinculación I+D
-      </div>
-      <div class="detail-item">
-        <strong>Alcance</strong>
-        Institucional · Fortalecimiento de capacidades científicas
-      </div>
-    </div>
-    <div class="tags">
-      <span class="tag">InES Género</span>
-      <span class="tag">I+D+i+e</span>
-      <span class="tag">Liderazgo Científico</span>
-      <span class="tag">ANID</span>
-    </div>
-  </article>
-
 </div>
 
 <script>
-  function filterProjects(category, btn) {
+  function filterProjects(year, btn) {
     document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
 
     const cards = document.querySelectorAll('.project-card');
     cards.forEach(card => {
-      if (category === 'all' || card.getAttribute('data-category') === category) {
+      if (year === 'all' || card.getAttribute('data-year') === year) {
         card.style.display = 'block';
       } else {
         card.style.display = 'none';
