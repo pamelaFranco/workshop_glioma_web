@@ -56,7 +56,7 @@ redirect_from:
       text-align: center;
     }
     .gl-hero-actions {
-      justify-content: center;
+      margin: 0 auto;
     }
   }
 
@@ -99,23 +99,34 @@ redirect_from:
     line-height: 1.55;
   }
 
+  /* BOTONES SIMÉTRICOS EN CUADRÍCULA 2x2 */
   .gl-hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    max-width: 440px;
+  }
+
+  @media (max-width: 480px) {
+    .gl-hero-actions {
+      grid-template-columns: 1fr;
+    }
   }
 
   .gl-btn-primary {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 8px;
     background: var(--primary);
+    border: 1.5px solid var(--primary);
     color: #ffffff !important;
-    padding: 11px 20px;
+    padding: 11px 16px;
     border-radius: var(--radius-md);
     font-weight: 700;
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     text-decoration: none !important;
+    text-align: center;
     box-shadow: 0 4px 14px rgba(166, 55, 55, 0.28);
     transition: transform 0.2s ease, filter 0.2s ease;
   }
@@ -128,15 +139,17 @@ redirect_from:
   .gl-btn-secondary {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 8px;
     background: var(--surface);
     border: 1.5px solid var(--secondary);
     color: var(--secondary) !important;
-    padding: 10px 18px;
+    padding: 11px 16px;
     border-radius: var(--radius-md);
     font-weight: 700;
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     text-decoration: none !important;
+    text-align: center;
     transition: all 0.2s ease;
   }
 
