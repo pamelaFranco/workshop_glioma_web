@@ -2,7 +2,7 @@
 {% assign nav_menu = site.data.navigation.main %}
 {% assign home_url = base_path | append: '/' %}
 {% if page.lang == 'en' %}
-  {% assign nav_menu = site.data.navigation.main_en %}
+  {% assign nav_menu = site.data.navigation.en | default: site.data.navigation.main_en %}
   {% assign home_url = base_path | append: '/en/' %}
 {% endif %}
 
@@ -12,7 +12,7 @@
       <nav id="site-nav" class="greedy-nav">
         <button><span class="navicon"></span></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' or page.url == '/en/' %}selected{% endif %}">
+          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' or page.url == '/en/' or page.url == '/en/index.html' %}selected{% endif %}">
             <a href="{{ home_url }}">{{ site.title }}</a>
           </li>
 
@@ -30,12 +30,13 @@
           <li class="masthead__menu-item persist tail">
             {% if page.lang == 'en' %}
               {% assign es_url = page.url | remove_first: '/en' %}
-              {% if es_url == '' %}{% assign es_url = '/' %}{% endif %}
+              {% if es_url == '' or es_url == '/index.html' %}{% assign es_url = '/' %}{% endif %}
               <a href="{{ base_path }}{{ es_url }}" title="Cambiar a Español">
                 <i class="fa-solid fa-globe" aria-hidden="true"></i> ES
               </a>
             {% else %}
-              <a href="{{ base_path }}/en{{ page.url }}" title="Switch to English">
+              {% assign current_clean_url = page.url | remove: 'index.html' %}
+              <a href="{{ base_path }}/en{{ current_clean_url }}" title="Switch to English">
                 <i class="fa-solid fa-globe" aria-hidden="true"></i> EN
               </a>
             {% endif %}

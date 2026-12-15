@@ -1,4 +1,3 @@
-# Menú en Español (por defecto)
 main:
   - title: "About"
     url: /
@@ -17,8 +16,7 @@ main:
   - title: "Redes"
     url: /redes/
 
-# Menú en Inglés
-en:
+main_en:
   - title: "About"
     url: /en/
   - title: "Projects"
