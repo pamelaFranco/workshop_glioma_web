@@ -1,18 +1,12 @@
 # Authors
 
-Name Name:
-  name        : "Name Name"
-  uri         : "https://name.com"
-  email       : "name@name.com"
-  bio         : "This is the first name."
-  avatar      : "bio-photo-2.jpg"
-  twitter     : "name"
-  google_plus : "Name"
-
-Name2 Name2:
-  name        : "Name2 Name2"
-  email       : "name2@name2.com"
-  bio         : "I ordered what?"
-  avatar      : "bio-photo.jpg"
-  twitter     : "name2"
-  google_plus : "Name"
+GliomaLab_en:
+  name        : "GliomaLab"
+  avatar      : "profile.png"
+  bio         : "Interinstitutional outreach and practice space on AI and interpretability applied to neuro-oncology."
+  location    : "Santiago, Chile"
+  employer    : "UNAB - UC"
+  email       : "neurooncologia.ia@gmail.com"
+  github      : "pamelaFranco/workshop_glioma"
+  instagram   : "neuro_artint"
+  youtube     : "Neuro_IA_TV"

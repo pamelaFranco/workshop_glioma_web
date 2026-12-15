@@ -169,6 +169,7 @@ collections:
   redes:
     output: true
     permalink: /:collection/:path/
+
 defaults:
   - scope:
       path: ""
@@ -185,6 +186,13 @@ defaults:
       type: pages
     values:
       layout: single
+      author_profile: true
+  - scope:
+      path: "_pages/en"
+      type: pages
+    values:
+      lang: en
+      author: GliomaLab_en
       author_profile: true
 
 sass:
