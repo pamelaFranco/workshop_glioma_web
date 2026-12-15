@@ -1,0 +1,561 @@
+---
+layout: single
+title: "Publications"
+permalink: /en/publicaciones/
+lang: en
+author_profile: true
+---
+
+<style>
+  .pub-hero-figure {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 16px;
+    margin: 20px 0 28px 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+  }
+  .pub-hero-figure img {
+    max-width: 340px;
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    margin: 0 auto;
+  }
+  .pub-hero-caption {
+    flex: 1;
+    min-width: 240px;
+    font-size: 0.9em;
+    color: #334155;
+    line-height: 1.55;
+  }
+  .pub-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .pub-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .filter-btn {
+    background: #f1f5f9;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .filter-btn:hover, .filter-btn.active {
+    background: #0369a1;
+    color: #ffffff;
+    border-color: #0369a1;
+  }
+  .download-all-bib {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #0f172a;
+    color: #ffffff;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 6px;
+    font-size: 0.84em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  .download-all-bib:hover {
+    background: #334155;
+  }
+  .pub-section {
+    margin-bottom: 28px;
+  }
+  .pub-section-title {
+    margin-top: 24px;
+    margin-bottom: 16px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #e2e8f0;
+    color: #0f172a;
+    font-size: 1.2em;
+  }
+  .pub-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+  }
+  .pub-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #0369a1;
+    border-radius: 8px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .pub-card.indexed-conf-card {
+    border-left-color: #0d9488;
+  }
+  .pub-card.abstract-card {
+    border-left-color: #6366f1;
+  }
+  .pub-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(15, 23, 42, 0.08);
+  }
+  .pub-title {
+    font-size: 1.02em;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.4;
+    display: block;
+    margin-bottom: 6px;
+  }
+  .pub-authors {
+    font-size: 0.88em;
+    color: #475569;
+    display: block;
+    margin-bottom: 10px;
+    line-height: 1.45;
+  }
+  .pub-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .badge-venue {
+    padding: 3px 9px;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .badge-journal { background: #e0f2fe; color: #0369a1; }
+  .badge-scopus { background: #ccfbf1; color: #0f766e; }
+  .badge-abstract { background: #e0e7ff; color: #3730a3; }
+  .badge-highlight { background: #fef3c7; color: #92400e; }
+  .pub-venue-detail {
+    font-size: 0.84em;
+    color: #64748b;
+  }
+  .pub-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .pub-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 0.82em;
+    font-weight: 600;
+    text-decoration: none !important;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: opacity 0.15s ease;
+  }
+  .pub-btn:hover { opacity: 0.88; }
+  .pub-btn--paper { background: #0369a1; color: #ffffff !important; }
+  .pub-btn--code { background: #1e293b; color: #ffffff !important; }
+  .pub-btn--bib { background: #f8fafc; color: #334155 !important; border-color: #cbd5e1; }
+  .dimensions-wrapper {
+    display: inline-flex;
+    align-items: center;
+    margin-left: 4px;
+  }
+  .bib-box {
+    display: none;
+    margin-top: 12px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 12px;
+    position: relative;
+  }
+  .bib-box pre {
+    margin: 0;
+    font-size: 0.78em;
+    overflow-x: auto;
+    background: transparent;
+    border: none;
+    padding: 0;
+  }
+  .copy-bib-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: #0369a1;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 0.75em;
+    cursor: pointer;
+  }
+</style>
+
+<div markdown="0">
+  <p>This virtual laboratory implements the structural connectomics, radiomics, and explainable artificial intelligence (XAI) models developed in the following scientific studies.</p>
+
+  <!-- Featured Graphical Abstract -->
+  <div class="pub-hero-figure">
+    <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/Paciente1_dti.fib.gif"
+         alt="DTI tractography and tumor segmentation of Patient 1"
+         loading="lazy">
+    <div class="pub-hero-caption">
+      <strong>Methodological Framework · Tumor-Masked Connectomics</strong><br />
+      Three-dimensional reconstruction using diffusion tensor imaging (DTI) and white matter fiber tractography in a glioma patient, overlaid on volumetric tumor segmentation (in red) to quantify tract disruption and network fragility.
+    </div>
+  </div>
+
+  <!-- Filter Bar and Global BibTeX Download -->
+  <div class="pub-toolbar">
+    <div class="pub-filters" role="group" aria-label="Filter publications">
+      <button class="filter-btn active" onclick="filterPubs('all', this)">All (7)</button>
+      <button class="filter-btn" onclick="filterPubs('journal', this)">Journals (2)</button>
+      <button class="filter-btn" onclick="filterPubs('indexed-conf', this)">Scopus Proceedings (2)</button>
+      <button class="filter-btn" onclick="filterPubs('abstract', this)">Conferences &amp; Abstracts (3)</button>
+      <button class="filter-btn" onclick="filterPubs('code', this)">With Code (6)</button>
+    </div>
+
+    <button class="download-all-bib" onclick="downloadAllBib()" title="Download all references in BibTeX format">
+      <i class="fas fa-download"></i> Download all (.bib)
+    </button>
+  </div>
+
+  <!-- SECTION 1: INDEXED JOURNALS -->
+  <div class="pub-section">
+    <h3 class="pub-section-title">Indexed Journal Articles (WoS / Scopus)</h3>
+    <ul class="pub-list">
+
+      <!-- Article 1 -->
+      <li class="pub-card" data-type="journal" data-code="true">
+        <span class="pub-title">Tumor-masked structural connectomics for assessing tract-specific white matter disruption associated with glioma aggressiveness: an interpretable machine learning pilot study</span>
+        <span class="pub-authors">Franco, P., Montalba, C., Espinoza, I., Cornejo, M. D., Torres, F., Bennett, C., Chabert, S., Salas, R.</span>
+        <div class="pub-meta">
+          <span class="badge-venue badge-journal">Neuroradiology (2026)</span>
+          <span class="pub-venue-detail">Published · November 2026</span>
+        </div>
+        <div class="pub-actions">
+          <a href="https://doi.org/10.1007/s00234-026-04232-0" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--paper">
+            <i class="fas fa-external-link-alt"></i> Read on Springer
+          </a>
+          <a href="https://github.com/pamelaFranco/glioma-connectomics-xai" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--code">
+            <i class="fab fa-github"></i> Code
+          </a>
+          <button class="pub-btn pub-btn--bib" onclick="toggleBib('bib-1')">
+            <i class="fas fa-quote-right"></i> BibTeX
+          </button>
+          <span class="dimensions-wrapper">
+            <span class="__dimensions_badge_embed__" data-doi="10.1007/s00234-026-04232-0" data-style="small_rectangle" data-hide-zero-citations="false"></span>
+          </span>
+        </div>
+        <div id="bib-1" class="bib-box">
+          <button class="copy-bib-btn" onclick="copyBib('bib-1-code', this)">Copy</button>
+          <pre><code id="bib-1-code" class="bib-entry">@article{franco2026quantifying,
+  title={Tumor-masked structural connectomics for assessing tract-specific white matter disruption associated with glioma aggressiveness: an interpretable machine learning pilot study},
+  author={Franco, Pamela and Montalba, Cristian and Espinoza, Ignacio and Cornejo, M. Daniela and Torres, Francisco and Bennett, Carlos and Chabert, Steren and Salas, Rodrigo},
+  journal={Neuroradiology},
+  year={2026},
+  month={nov},
+  doi={10.1007/s00234-026-04232-0},
+  url={https://doi.org/10.1007/s00234-026-04232-0}
+}</code></pre>
+        </div>
+      </li>
+
+      <!-- Article 2 -->
+      <li class="pub-card" data-type="journal" data-code="true">
+        <span class="pub-title">Beyond Binary Classification: A Pilot Study of Imaging-Derived Glioma Severity Modeling Using T1-Weighted and Diffusion MRI Radiomics</span>
+        <span class="pub-authors">Franco, P., Montalba, C., Caulier-Cisterna, R., Espinoza, I., Cornejo, M. D., Torres, F., Bennett, C., Chabert, S., Salas, R.</span>
+        <div class="pub-meta">
+          <span class="badge-venue badge-journal">MAGMA (2026)</span>
+          <span class="pub-venue-detail">Published · April 2026</span>
+        </div>
+        <div class="pub-actions">
+          <a href="https://link.springer.com/article/10.1007/s10334-026-01346-7" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--paper">
+            <i class="fas fa-external-link-alt"></i> Read on Springer
+          </a>
+          <a href="https://github.com/pamelaFranco/continuous-glioma-grading" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--code">
+            <i class="fab fa-github"></i> Code
+          </a>
+          <button class="pub-btn pub-btn--bib" onclick="toggleBib('bib-2')">
+            <i class="fas fa-quote-right"></i> BibTeX
+          </button>
+          <span class="dimensions-wrapper">
+            <span class="__dimensions_badge_embed__" data-doi="10.1007/s10334-026-01346-7" data-style="small_rectangle" data-hide-zero-citations="false"></span>
+          </span>
+        </div>
+        <div id="bib-2" class="bib-box">
+          <button class="copy-bib-btn" onclick="copyBib('bib-2-code', this)">Copy</button>
+          <pre><code id="bib-2-code" class="bib-entry">@article{Franco2026Glioma,
+  title={Beyond Binary Classification: A Pilot Study of Imaging-Derived Glioma Severity Modeling Using T1-Weighted and Diffusion MRI Radiomics},
+  author={Franco, Pamela and Montalba, Cristian and Caulier-Cisterna, Ra{\'u}l and Espinoza, Ignacio and Cornejo, M. Daniela and Torres, Francisco and Bennett, Carlos and Chabert, Steren and Salas, Rodrigo},
+  journal={Magnetic Resonance Materials in Physics, Biology and Medicine (MAGMA)},
+  year={2026},
+  doi={10.1007/s10334-026-01346-7}
+}</code></pre>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- SECTION 2: INDEXED CONFERENCE PROCEEDINGS (SCOPUS / IEEE) -->
+  <div class="pub-section">
+    <h3 class="pub-section-title">Indexed Conference Proceedings (Scopus)</h3>
+    <ul class="pub-list">
+
+      <!-- Article 3 (IEEE JCC 2026) -->
+      <li class="pub-card indexed-conf-card" data-type="indexed-conf" data-code="true">
+        <span class="pub-title">Unsupervised Manifold Mapping of Connectomic Fragility in Glioma: Simulating Global Efficiency Decay and Lobar Vulnerability</span>
+        <span class="pub-authors">Franco, P., Montalba, C., Espinoza, I., Cornejo, M. D., Chabert, S., Torres, F., Bennett, C., &amp; Salas, R.</span>
+        <div class="pub-meta">
+          <span class="badge-venue badge-scopus">IEEE JCC 2026</span>
+          <span class="badge-venue badge-highlight">Scopus / IEEE Xplore (Accepted)</span>
+          <span class="pub-venue-detail">Chilean Workshop on Pattern Recognition — Chilean Computing Conference (JCC)</span>
+        </div>
+        <div class="pub-actions">
+          <a href="https://github.com/pamelaFranco/unsupervised-glioma-connectomics" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--code">
+            <i class="fab fa-github"></i> Code
+          </a>
+          <button class="pub-btn pub-btn--bib" onclick="toggleBib('bib-3')">
+            <i class="fas fa-quote-right"></i> BibTeX
+          </button>
+        </div>
+        <div id="bib-3" class="bib-box">
+          <button class="copy-bib-btn" onclick="copyBib('bib-3-code', this)">Copy</button>
+          <pre><code id="bib-3-code" class="bib-entry">@inproceedings{Franco2026JCC,
+  title={Unsupervised Manifold Mapping of Connectomic Fragility in Glioma: Simulating Global Efficiency Decay and Lobar Vulnerability},
+  author={Franco, Pamela and Montalba, Cristian and Espinoza, Ignacio and Cornejo, M. Daniela and Chabert, Steren and Torres, Francisco and Bennett, Carlos and Salas, Rodrigo},
+  booktitle={Workshop Chileno Sobre Reconocimiento de Patrones, Jornadas Chilenas de Computaci{\'o}n (JCC 2026)},
+  year={2026},
+  publisher={IEEE},
+  note={Aceptado para publicaci{\'o}n en IEEE Xplore}
+}</code></pre>
+        </div>
+      </li>
+
+      <!-- Article 6 (IEEE ICPRS 2025) -->
+      <li class="pub-card indexed-conf-card" data-type="indexed-conf" data-code="true">
+        <span class="pub-title">Radiomic Glioma Grading Using T1-weighted MRI vs. Diffusion Tensor Metrics: A Proof-of-Concept Comparative Analysis with Explainable Machine Learning</span>
+        <span class="pub-authors">Franco, P., Montalba, C., Caulier-Cisterna, R., Espinoza, I., Cornejo, M. D., Torres, F., Bennett, C., Chabert, S., Salas, R.</span>
+        <div class="pub-meta">
+          <span class="badge-venue badge-scopus">IEEE ICPRS 2025</span>
+          <span class="badge-venue badge-highlight">Scopus / IEEE Xplore</span>
+          <span class="pub-venue-detail">15th IEEE International Conference on Pattern Recognition Systems (pp. 1–7)</span>
+        </div>
+        <div class="pub-actions">
+          <a href="https://ieeexplore.ieee.org/document/11302837" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--paper">
+            <i class="fas fa-external-link-alt"></i> IEEE Xplore
+          </a>
+          <a href="https://github.com/pamelaFranco/radiomic-glioma-grading" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--code">
+            <i class="fab fa-github"></i> Code
+          </a>
+          <button class="pub-btn pub-btn--bib" onclick="toggleBib('bib-6')">
+            <i class="fas fa-quote-right"></i> BibTeX
+          </button>
+          <span class="dimensions-wrapper">
+            <span class="__dimensions_badge_embed__" data-doi="10.1109/ICPRS64124.2025.11302837" data-style="small_rectangle" data-hide-zero-citations="false"></span>
+          </span>
+        </div>
+        <div id="bib-6" class="bib-box">
+          <button class="copy-bib-btn" onclick="copyBib('bib-6-code', this)">Copy</button>
+          <pre><code id="bib-6-code" class="bib-entry">@inproceedings{Franco2025ICPRS,
+  title={Radiomic Glioma Grading Using T1-weighted MRI vs. Diffusion Tensor Metrics: A Proof-of-Concept Comparative Analysis with Explainable Machine Learning},
+  author={Franco, Pamela and Montalba, Cristian and Caulier-Cisterna, Ra{\'u}l and Espinoza, Ignacio and Cornejo, M. Daniela and Torres, Francisco and Bennett, Carlos and Chabert, Steren and Salas, Rodrigo},
+  booktitle={2025 15th IEEE International Conference on Pattern Recognition Systems (ICPRS)},
+  pages={1--7},
+  year={2025},
+  publisher={IEEE},
+  doi={10.1109/ICPRS64124.2025.11302837}
+}</code></pre>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- SECTION 3: CONFERENCES, WORKSHOPS & ABSTRACTS -->
+  <div class="pub-section">
+    <h3 class="pub-section-title">Conferences &amp; Abstracts</h3>
+    <ul class="pub-list">
+
+      <!-- Article 4 (CChR 2026) -->
+      <li class="pub-card abstract-card" data-type="abstract" data-code="false">
+        <span class="pub-title">Viabilidad de la conectómica estructural con enmascaramiento tumoral y aprendizaje automático explicable para evaluar alteraciones de la sustancia blanca en gliomas: un estudio piloto</span>
+        <span class="pub-authors">Cuevas, A., Montalba, C., Espinoza, I., Cornejo, M. D., Torres, F., Bennett, C., Chabert, S., Salas, R., &amp; Franco, P.</span>
+        <div class="pub-meta">
+          <span class="badge-venue badge-abstract">CChR 2026</span>
+          <span class="pub-venue-detail">Oral Presentation (Id #2280) — Chilean Congress of Radiology</span>
+        </div>
+        <div class="pub-actions">
+          <button class="pub-btn pub-btn--bib" onclick="toggleBib('bib-4')">
+            <i class="fas fa-quote-right"></i> BibTeX
+          </button>
+        </div>
+        <div id="bib-4" class="bib-box">
+          <button class="copy-bib-btn" onclick="copyBib('bib-4-code', this)">Copy</button>
+          <pre><code id="bib-4-code" class="bib-entry">@inproceedings{cuevas2026viabilidad,
+  title={Viabilidad de la conect{\'o}mica estructural con enmascaramiento tumoral y aprendizaje autom{\'a}tico explicable para evaluar alteraciones de la sustancia blanca en gliomas: un estudio piloto},
+  author={Cuevas, Alexandra and Montalba, Cristian and Espinoza, Ignacio and Cornejo, M. Daniela and Torres, Francisco and Bennett, Carlos and Chabert, Steren and Salas, Rodrigo and Franco, Pamela},
+  booktitle={Congreso Chileno de Radiolog{\'i}a (CChR 2026)},
+  year={2026},
+  note={Presentaci{\'o}n Oral, Id \#2280}
+}</code></pre>
+        </div>
+      </li>
+
+      <!-- Article 5 (ESMRMB 2026) -->
+      <li class="pub-card abstract-card" data-type="abstract" data-code="true">
+        <span class="pub-title">Feasibility of Tumor-Masked Structural Connectomics and Explainable Machine Learning for Assessing White Matter Disruption in Gliomas: A Pilot Study</span>
+        <span class="pub-authors">Montalba, C., Espinoza, I., Cornejo, M. D., Torres, F., Bennett, C., Chabert, S., Salas, R., &amp; Franco, P.</span>
+        <div class="pub-meta">
+          <span class="badge-venue badge-abstract">ESMRMB 2026</span>
+          <span class="badge-venue badge-highlight">GliMR Selected Abstract</span>
+          <span class="pub-venue-detail">Abstract &amp; Lightning Talk (#54477) · Session S4 (PG185) · Book of Abstracts (MAGMA Suppl.)</span>
+        </div>
+        <div class="pub-actions">
+          <a href="https://link.springer.com/journal/10334" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--paper">
+            <i class="fas fa-external-link-alt"></i> Proceedings (ESMRMB)
+          </a>
+          <a href="https://github.com/pamelaFranco/glioma-ml-tractography" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--code">
+            <i class="fab fa-github"></i> Code
+          </a>
+          <button class="pub-btn pub-btn--bib" onclick="toggleBib('bib-5')">
+            <i class="fas fa-quote-right"></i> BibTeX
+          </button>
+        </div>
+        <div id="bib-5" class="bib-box">
+          <button class="copy-bib-btn" onclick="copyBib('bib-5-code', this)">Copy</button>
+          <pre><code id="bib-5-code" class="bib-entry">@inproceedings{montalba2026feasibility,
+  title={Feasibility of Tumor-Masked Structural Connectomics and Explainable Machine Learning for Assessing White Matter Disruption in Gliomas: A Pilot Study},
+  author={Montalba, Cristian and Espinoza, Ignacio and Cornejo, M. Daniela and Torres, Francisco and Bennett, Carlos and Chabert, Steren and Salas, Rodrigo and Franco, Pamela},
+  booktitle={Book of Abstracts of the 42nd Annual Scientific Meeting of the European Society for Magnetic Resonance in Medicine and Biology (ESMRMB 2026)},
+  year={2026},
+  address={Girona, Spain},
+  note={Meeting Abstract \#54477, Lightning Talk D24 - LTD2-3, Session PG185. Selected abstract presentation in GliMR Session S4},
+  url={https://link.springer.com/journal/10334}
+}</code></pre>
+        </div>
+      </li>
+
+      <!-- Article 7 (ESMRMB 2025) -->
+      <li class="pub-card abstract-card" data-type="abstract" data-code="true">
+        <span class="pub-title">Explainable machine learning models for radiomic-based assessment of glioma severity using multiparametric MRI</span>
+        <span class="pub-authors">Franco, P., Montalba, C., Caulier-Cisterna, R., Espinoza, I., Bennett, C., Torres, F., Chabert, S., &amp; Salas, R.</span>
+        <div class="pub-meta">
+          <span class="badge-venue badge-abstract">ESMRMB 2025</span>
+          <span class="pub-venue-detail">Abstract &amp; Lightning Talk (#46748) · MAGMA Abstracts Supplement Vol. 38(1), pp. 201–202</span>
+        </div>
+        <div class="pub-actions">
+          <a href="https://link.springer.com/article/10.1007/s10334-025-01278-8" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--paper">
+            <i class="fas fa-external-link-alt"></i> Proceedings (ESMRMB)
+          </a>
+          <a href="https://github.com/pamelaFranco/radiomic-glioma-grading" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--code">
+            <i class="fab fa-github"></i> Code
+          </a>
+          <button class="pub-btn pub-btn--bib" onclick="toggleBib('bib-7')">
+            <i class="fas fa-quote-right"></i> BibTeX
+          </button>
+          <span class="dimensions-wrapper">
+            <span class="__dimensions_badge_embed__" data-doi="10.1007/s10334-025-01278-8" data-style="small_rectangle" data-hide-zero-citations="false"></span>
+          </span>
+        </div>
+        <div id="bib-7" class="bib-box">
+          <button class="copy-bib-btn" onclick="copyBib('bib-7-code', this)">Copy</button>
+          <pre><code id="bib-7-code" class="bib-entry">@inproceedings{Franco2025ESMRMB,
+  title={Explainable machine learning models for radiomic-based assessment of glioma severity using multiparametric MRI},
+  author={Franco, Pamela and Montalba, Cristian and Caulier-Cisterna, Ra{\'u}l and Espinoza, Ignacio and Bennett, Carlos and Torres, Francisco and Chabert, Steren and Salas, Rodrigo},
+  booktitle={Proceedings of the 41st Annual Scientific Meeting of the European Society for Magnetic Resonance in Medicine and Biology (ESMRMB 2025) -- Book of Abstracts},
+  series={Magnetic Resonance Materials in Physics, Biology and Medicine},
+  volume={38},
+  number={1},
+  pages={201--202},
+  year={2025},
+  publisher={Springer},
+  note={Meeting Abstract \#215 / \#46748},
+  doi={10.1007/s10334-025-01278-8}
+}</code></pre>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- Official Dimensions Badges Script -->
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+
+<script>
+  function toggleBib(id) {
+    const el = document.getElementById(id);
+    el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+  }
+
+  function copyBib(codeId, btn) {
+    const text = document.getElementById(codeId).innerText;
+    navigator.clipboard.writeText(text).then(() => {
+      const original = btn.innerText;
+      btn.innerText = 'Copied!';
+      btn.style.background = '#15803d';
+      setTimeout(() => {
+        btn.innerText = original;
+        btn.style.background = '#0369a1';
+      }, 1800);
+    });
+  }
+
+  function downloadAllBib() {
+    const entries = Array.from(document.querySelectorAll('.bib-entry'))
+      .map(el => el.innerText.trim())
+      .join('\n\n');
+    const blob = new Blob([entries + '\n'], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'publications_glioma_lab.bib';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  }
+
+  function filterPubs(filter, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    const cards = document.querySelectorAll('.pub-card');
+    cards.forEach(card => {
+      const type = card.getAttribute('data-type');
+      const hasCode = card.getAttribute('data-code') === 'true';
+      if (filter === 'all') {
+        card.style.display = 'block';
+      } else if (filter === 'code') {
+        card.style.display = hasCode ? 'block' : 'none';
+      } else {
+        card.style.display = (type === filter) ? 'block' : 'none';
+      }
+    });
+
+    document.querySelectorAll('.pub-section').forEach(section => {
+      const visibleCards = section.querySelectorAll('.pub-card[style*="display: block"]');
+      section.style.display = visibleCards.length > 0 ? 'block' : 'none';
+    });
+  }
+</script>

@@ -1,0 +1,596 @@
+---
+layout: single
+title: "Hands-on"
+permalink: /en/hands-on/
+lang: en
+author_profile: true
+author: "Pamela Franco"
+excerpt: "Materials and interactive Google Colab notebooks for the precision neuro-oncology virtual laboratory."
+header:
+  teaser: https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/handson1.png
+---
+
+<style>
+  :root {
+    --primary: #A63737;
+    --primary-dark: #822a2a;
+    --primary-soft: #fdf5f5;
+    --primary-border: rgba(166, 55, 55, 0.22);
+    --text-main: #1f2328;
+    --text-muted: #59636e;
+    --border-subtle: #e5e7eb;
+    --bg-subtle: #f8fafc;
+  }
+
+  /* Hero / Introduction Container */
+  .workshop-hero {
+    background: linear-gradient(135deg, #ffffff 0%, var(--primary-soft) 100%);
+    border: 1px solid var(--primary-border);
+    border-top: 4px solid var(--primary);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 32px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+  }
+  .workshop-hero p {
+    margin: 0 0 16px 0;
+    color: var(--text-main);
+    font-size: 0.96rem;
+    line-height: 1.6;
+  }
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .meta-pill {
+    background: #ffffff;
+    border: 1px solid var(--border-subtle);
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 5px 11px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .meta-pill svg {
+    color: var(--primary);
+    flex-shrink: 0;
+  }
+
+  /* Main GitHub Button */
+  .btn-github {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--primary);
+    color: #ffffff !important;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+    box-shadow: 0 2px 6px rgba(166, 55, 55, 0.28);
+    transition: all 0.2s ease;
+  }
+  .btn-github:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(166, 55, 55, 0.35);
+  }
+
+  /* Block / Module Headers */
+  .block-header {
+    background: linear-gradient(90deg, var(--bg-subtle) 0%, #ffffff 100%);
+    border-left: 4px solid var(--primary);
+    border-top: 1px solid var(--border-subtle);
+    border-right: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 14px 18px;
+    border-radius: 0 10px 10px 0;
+    margin: 38px 0 18px 0;
+  }
+  .block-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--primary);
+    margin-bottom: 4px;
+  }
+  .block-header h3 {
+    margin: 0 !important;
+    color: var(--text-main);
+    font-size: 1.12rem;
+    font-weight: 700;
+  }
+  .block-header p {
+    margin: 4px 0 0 0 !important;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+
+  /* Grid Containers */
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  @media (max-width: 820px) {
+    .grid-container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media (max-width: 540px) {
+    .grid-container {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Cards */
+  .card-handson {
+    background: #ffffff;
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+  .card-handson:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(166, 55, 55, 0.1);
+    border-color: var(--primary);
+  }
+
+  /* Image container with zoom and badge */
+  .card-img-wrapper {
+    position: relative;
+    width: 100%;
+    height: 140px;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border-subtle);
+    background-color: #f1f5f9;
+  }
+  .card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+  }
+  .card-handson:hover .card-image {
+    transform: scale(1.05);
+  }
+  .card-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(4px);
+    color: var(--primary);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 6px;
+    border: 1px solid var(--primary-border);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  }
+
+  .card-body {
+    padding: 15px 15px 10px 15px;
+  }
+  .card-title {
+    margin: 0 0 7px 0 !important;
+    color: var(--text-main);
+    font-size: 0.98rem;
+    font-weight: 700;
+    line-height: 1.32;
+  }
+  .card-text {
+    font-size: 0.83rem;
+    color: var(--text-muted);
+    margin: 0 !important;
+    line-height: 1.48;
+  }
+
+  .card-footer {
+    padding: 8px 15px 15px 15px;
+  }
+
+  .btn-colab {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background-color: var(--primary-soft);
+    border: 1px solid var(--primary-border);
+    color: var(--primary) !important;
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none !important;
+    font-weight: 600;
+    font-size: 0.82rem;
+    transition: all 0.2s ease;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .btn-colab:hover {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff !important;
+    box-shadow: 0 4px 10px rgba(166, 55, 55, 0.25);
+  }
+
+  /* Repository Structure Grid */
+  .repo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 16px;
+  }
+  @media (max-width: 600px) {
+    .repo-grid { grid-template-columns: 1fr; }
+  }
+  .repo-item {
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+  }
+  .repo-folder {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--text-main);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.86rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .repo-folder svg {
+    color: var(--primary);
+    flex-shrink: 0;
+  }
+
+  /* Technical Requirements Pills */
+  .tech-box {
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 18px;
+    margin-top: 14px;
+  }
+  .tech-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .tech-pill {
+    background: #ffffff;
+    border: 1px solid var(--border-subtle);
+    color: var(--text-main);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.8rem;
+    padding: 4px 10px;
+    border-radius: 6px;
+  }
+  .tech-pill.python-ver {
+    background: var(--primary-soft);
+    border-color: var(--primary-border);
+    color: var(--primary);
+    font-weight: 700;
+  }
+</style>
+
+<div class="workshop-hero">
+  <p>This repository brings together the materials developed by <strong>Pamela Franco</strong> for the virtual laboratory on <strong>precision neuro-oncology</strong>. The workshop integrates nine critical phases of quantitative medical image analysis, progressively organized into three methodological blocks.</p>
+  
+  <div class="hero-meta">
+    <span class="meta-pill">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+      3 Methodological Blocks
+    </span>
+    <span class="meta-pill">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+      9 Interactive Notebooks
+    </span>
+    <span class="meta-pill">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg>
+      Direct execution in Google Colab
+    </span>
+  </div>
+
+  <a href="https://github.com/pamelaFranco/workshop_glioma" target="_blank" class="btn-github">
+    <svg height="18" width="18" viewBox="0 0 16 16" fill="currentColor">
+      <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path>
+    </svg>
+    Main GitHub Repository (@pamelaFranco)
+  </a>
+</div>
+
+<h2>Workshop Activities</h2>
+
+<!-- ================= BLOCK 1 ================= -->
+<div class="block-header">
+  <span class="block-tag">Block I</span>
+  <h3>MRI Physics Fundamentals &amp; Parametric Maps</h3>
+  <p>Image formation in K-space, contrast simulation, and tissue relaxation mapping.</p>
+</div>
+
+<div class="grid-container">
+  <!-- Card 1 -->
+  <div class="card-handson">
+    <div>
+      <div class="card-img-wrapper">
+        <span class="card-badge">Hands-on I.A</span>
+        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/handson1.png" alt="K-Space" class="card-image" />
+      </div>
+      <div class="card-body">
+        <h4 class="card-title">K-Space &amp; Image Formation</h4>
+        <p class="card-text">Understand the relationship between K-Space and real-space images via the Fourier Transform.</p>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://colab.research.google.com/github/pamelaFranco/workshop_glioma/blob/main/Code/EspacioK.ipynb" target="_blank" class="btn-colab">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" alt="Colab Logo" style="height: 15px;" />
+        Open in Colab
+      </a>
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="card-handson">
+    <div>
+      <div class="card-img-wrapper">
+        <span class="card-badge">Hands-on I.B</span>
+        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/handson2.png" alt="Sequence Simulator" class="card-image" />
+      </div>
+      <div class="card-body">
+        <h4 class="card-title">Sequence Simulator (Bloch)</h4>
+        <p class="card-text">Experiment with acquisition parameters (TR, TE, &alpha;) and their effect on phantom contrast.</p>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://colab.research.google.com/github/pamelaFranco/workshop_glioma/blob/main/Code/simulador_secuencias.ipynb" target="_blank" class="btn-colab">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" alt="Colab Logo" style="height: 15px;" />
+        Open in Colab
+      </a>
+    </div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="card-handson">
+    <div>
+      <div class="card-img-wrapper">
+        <span class="card-badge">Hands-on II</span>
+        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/handson3.png" alt="Parametric Maps" class="card-image" />
+      </div>
+      <div class="card-body">
+        <h4 class="card-title">Parametric Maps (T1 &amp; T2)</h4>
+        <p class="card-text">Compute relaxation time maps using nonlinear fitting models for tissue characterization.</p>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://colab.research.google.com/github/pamelaFranco/workshop_glioma/blob/main/Code/T1_T2_maps.ipynb" target="_blank" class="btn-colab">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" alt="Colab Logo" style="height: 15px;" />
+        Open in Colab
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= BLOCK 2 ================= -->
+<div class="block-header">
+  <span class="block-tag">Block II</span>
+  <h3>Advanced Neuroimaging (Microstructure, fMRI &amp; Vasculature)</h3>
+  <p>Assessment of functional connectivity, tissue microstructure, and magnetic resonance angiography.</p>
+</div>
+
+<div class="grid-container">
+  <!-- Card 4 -->
+  <div class="card-handson">
+    <div>
+      <div class="card-img-wrapper">
+        <span class="card-badge">Hands-on III</span>
+        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/handson4.png" alt="Diffusion Maps" class="card-image" />
+      </div>
+      <div class="card-body">
+        <h4 class="card-title">Diffusion Maps (DTI)</h4>
+        <p class="card-text">Generate FA, MD, RD, and AD maps to characterize tissue microstructure and tumor infiltration.</p>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://colab.research.google.com/github/pamelaFranco/workshop_glioma/blob/main/Code/DTI_mapas_difusion.ipynb" target="_blank" class="btn-colab">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" alt="Colab Logo" style="height: 15px;" />
+        Open in Colab
+      </a>
+    </div>
+  </div>
+
+  <!-- Card 5 -->
+  <div class="card-handson">
+    <div>
+      <div class="card-img-wrapper">
+        <span class="card-badge">Hands-on IV</span>
+        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/handson5.png" alt="Functional Mapping" class="card-image" />
+      </div>
+      <div class="card-body">
+        <h4 class="card-title">Functional Mapping (fMRI)</h4>
+        <p class="card-text">Map brain functional architecture by analyzing low-frequency fluctuations (rs-fMRI).</p>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://colab.research.google.com/github/pamelaFranco/workshop_glioma/blob/main/Code/fMRI.ipynb" target="_blank" class="btn-colab">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" alt="Colab Logo" style="height: 15px;" />
+        Open in Colab
+      </a>
+    </div>
+  </div>
+
+  <!-- Card 6 -->
+  <div class="card-handson">
+    <div>
+      <div class="card-img-wrapper">
+        <span class="card-badge">Hands-on V</span>
+        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/handson6.png" alt="Cerebral Hemodynamics" class="card-image" />
+      </div>
+      <div class="card-body">
+        <h4 class="card-title">Hemodynamics &amp; Vasculature</h4>
+        <p class="card-text">3D reconstruction of cerebral vasculature using TOF-MRA images and MIP projections.</p>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://colab.research.google.com/github/pamelaFranco/workshop_glioma/blob/main/Code/Vasculatura_Cerebral.ipynb" target="_blank" class="btn-colab">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" alt="Colab Logo" style="height: 15px;" />
+        Open in Colab
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= BLOCK 3 ================= -->
+<div class="block-header">
+  <span class="block-tag">Block III</span>
+  <h3>Radiomics &amp; Interpretable Artificial Intelligence</h3>
+  <p>Extraction of digital phenotypes, machine learning, and explainable models in neuro-oncology.</p>
+</div>
+
+<div class="grid-container">
+  <!-- Card 7 -->
+  <div class="card-handson">
+    <div>
+      <div class="card-img-wrapper">
+        <span class="card-badge">Hands-on VI</span>
+        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/handson7.png" alt="Radiomics" class="card-image" />
+      </div>
+      <div class="card-body">
+        <h4 class="card-title">Features &amp; Texture (GLCM)</h4>
+        <p class="card-text">Quantify glioma heterogeneity through the extraction of quantitative radiomic metrics.</p>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://colab.research.google.com/github/pamelaFranco/workshop_glioma/blob/main/Code/radiomics.ipynb" target="_blank" class="btn-colab">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" alt="Colab Logo" style="height: 15px;" />
+        Open in Colab
+      </a>
+    </div>
+  </div>
+
+  <!-- Card 8 -->
+  <div class="card-handson">
+    <div>
+      <div class="card-img-wrapper">
+        <span class="card-badge">Hands-on VII.A</span>
+        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/handson8.png" alt="Classification Pipeline" class="card-image" />
+      </div>
+      <div class="card-body">
+        <h4 class="card-title">Radiomics Pipeline (LGG vs. HGG)</h4>
+        <p class="card-text">Machine Learning pipeline to classify tumor grade from radiomic signatures.</p>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://colab.research.google.com/github/pamelaFranco/workshop_glioma/blob/main/Code/ML.ipynb" target="_blank" class="btn-colab">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" alt="Colab Logo" style="height: 15px;" />
+        Open in Colab
+      </a>
+    </div>
+  </div>
+
+  <!-- Card 9 -->
+  <div class="card-handson">
+    <div>
+      <div class="card-img-wrapper">
+        <span class="card-badge">Hands-on VII.B</span>
+        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/handson9.png" alt="SHAP Explainability" class="card-image" />
+      </div>
+      <div class="card-body">
+        <h4 class="card-title">Prediction &amp; Interpretability (SHAP)</h4>
+        <p class="card-text">Model tumor severity using interpretable Machine Learning (White Box) with SHAP analysis.</p>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://colab.research.google.com/github/pamelaFranco/workshop_glioma/blob/main/Code/Glioma_classification.ipynb" target="_blank" class="btn-colab">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" alt="Colab Logo" style="height: 15px;" />
+        Open in Colab
+      </a>
+    </div>
+  </div>
+</div>
+
+<hr style="margin: 40px 0 30px 0;" />
+
+<h2>Repository Structure</h2>
+<div class="repo-grid">
+  <div class="repo-item">
+    <div class="repo-folder">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+      Code/
+    </div>
+    Interactive <code>.ipynb</code> notebooks corresponding to each <em>Hands-on</em> session.
+  </div>
+  <div class="repo-item">
+    <div class="repo-folder">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+      Dataset/
+    </div>
+    Multimodal datasets in <code>.mat</code>, <code>.nii.gz</code>, <code>.dcm</code>, and <code>.csv</code> formats.
+  </div>
+  <div class="repo-item">
+    <div class="repo-folder">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+      Figuras/
+    </div>
+    Visual assets, phantoms, and explanatory diagrams for the workshop.
+  </div>
+  <div class="repo-item">
+    <div class="repo-folder">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+      Formato Abstract/
+    </div>
+    Word and LaTeX templates for preparing your <em>abstract</em>.
+  </div>
+  <div class="repo-item">
+    <div class="repo-folder">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+      Template/
+    </div>
+    Editable presentation template (PPTX) and poster guidelines.
+  </div>
+  <div class="repo-item">
+    <div class="repo-folder">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+      Programa/
+    </div>
+    Detailed workshop session schedule in PDF format.
+  </div>
+</div>
+
+<h2 style="margin-top: 32px;">Technical Requirements (Local Execution)</h2>
+<div class="tech-box">
+  <p style="margin: 0; font-size: 0.88rem; color: var(--text-muted);">If you prefer to clone the repository and run the notebooks in your own local environment, please make sure you have the following installed:</p>
+  <div class="tech-pills">
+    <span class="tech-pill python-ver">Python 3.10+</span>
+    <span class="tech-pill">numpy</span>
+    <span class="tech-pill">pandas</span>
+    <span class="tech-pill">scipy</span>
+    <span class="tech-pill">matplotlib</span>
+    <span class="tech-pill">scikit-learn</span>
+    <span class="tech-pill">nibabel</span>
+    <span class="tech-pill">dipy</span>
+    <span class="tech-pill">nilearn</span>
+    <span class="tech-pill">pyradiomics</span>
+    <span class="tech-pill">shap</span>
+  </div>
+</div>

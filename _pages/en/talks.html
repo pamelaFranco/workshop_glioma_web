@@ -1,0 +1,923 @@
+---
+layout: archive
+title: "Talks & Speakers"
+permalink: /en/charlas/
+lang: en
+author_profile: true
+---
+
+<style>
+  :root {
+    --primary: #A63737;
+    --secondary: #074E8C;
+    --accent: #402C7C;
+    --dark: #0f172a;
+    --heading-match: #494e52;
+    --text-muted: #64748b;
+    --light-bg: #f8fafc;
+    --border-color: #e2e8f0;
+    --font-base: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  }
+
+  /* -------------------------------------------------------------
+     SECTION HEADERS (Unified with page title)
+  ------------------------------------------------------------- */
+  .ws-section-head {
+    margin: 42px 0 22px 0;
+    font-family: var(--font-base);
+  }
+
+  .ws-eyebrow {
+    display: block;
+    font-family: var(--font-base);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+    color: var(--primary);
+    margin-bottom: 4px;
+  }
+
+  .ws-section-head h2 {
+    margin: 0 0 8px 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    font-family: var(--font-base) !important;
+    font-size: 1.563em;
+    font-weight: 700;
+    color: var(--heading-match);
+    letter-spacing: normal;
+  }
+
+  .ws-section-head p {
+    margin: 0 !important;
+    font-family: var(--font-base);
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  /* -------------------------------------------------------------
+1. KEY STATISTICS (Uniform Grid with Icons)
+  ------------------------------------------------------------- */
+  .grid-stats {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+    margin: 24px 0 40px 0;
+    font-family: var(--font-base);
+  }
+
+  .stat-card {
+    background: linear-gradient(180deg, #ffffff 0%, #fcfdfe 100%);
+    border: 1px solid var(--border-color);
+    border-top: 3px solid var(--primary);
+    padding: 18px 10px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
+  }
+
+  .stat-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(166, 55, 55, 0.08);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+  }
+
+  .stat-value {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.1rem;
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--heading-match);
+    line-height: 1.1;
+    margin-bottom: 4px;
+  }
+
+  .stat-value.is-text {
+    font-size: 1.25rem;
+    color: var(--primary);
+  }
+
+  .stat-label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+  }
+
+  @media (max-width: 900px) {
+    .grid-stats { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 550px) {
+    .grid-stats { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* -------------------------------------------------------------
+1.5 WORKSHOP STREAM VIDEO (Responsive 16:9)
+  ------------------------------------------------------------- */
+  .video-card {
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 22px 0 40px 0;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+  }
+
+  .video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    height: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #0f172a;
+  }
+
+  .video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  /* -------------------------------------------------------------
+2. SPEAKERS DIRECTORY (2-Column Cards with Photo)
+  ------------------------------------------------------------- */
+  .grid-speakers {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin-bottom: 45px;
+    font-family: var(--font-base);
+  }
+
+  .speaker-card {
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.02);
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .speaker-card:hover {
+    border-color: #cbd5e1;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.06);
+  }
+
+  .speaker-main {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .speaker-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #f1f5f9;
+    border: 2px solid #e2e8f0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .speaker-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    margin: 0 !important;
+  }
+
+  .speaker-info {
+    min-width: 0;
+  }
+
+  .speaker-name {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--heading-match);
+    line-height: 1.25;
+    margin-bottom: 2px;
+  }
+
+  .speaker-topic {
+    display: block;
+    font-size: 0.82rem;
+    color: #475569;
+    line-height: 1.3;
+    margin-bottom: 5px;
+  }
+
+  .speaker-inst {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: var(--secondary);
+    background: #f1f5f9;
+    padding: 2px 8px;
+    border-radius: 4px;
+    letter-spacing: 0.3px;
+  }
+
+  .speaker-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .social-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.73rem;
+    font-weight: 700;
+    text-decoration: none !important;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+  }
+
+  .social-pill.orcid {
+    background: #f4f9e8;
+    color: #4d6b10 !important;
+    border: 1px solid #d9ebb3;
+  }
+  .social-pill.orcid:hover {
+    background: #a6ce39;
+    color: #ffffff !important;
+    border-color: #a6ce39;
+  }
+
+  .social-pill.linkedin {
+    background: #eef6fb;
+    color: #00669c !important;
+    border: 1px solid #cce3f2;
+  }
+  .social-pill.linkedin:hover {
+    background: #0077b5;
+    color: #ffffff !important;
+    border-color: #0077b5;
+  }
+
+  .social-pill.pdf-talk {
+    background: rgba(166, 55, 55, 0.08);
+    color: var(--primary) !important;
+    border: 1px solid rgba(166, 55, 55, 0.25);
+  }
+  .social-pill.pdf-talk:hover {
+    background: var(--primary);
+    color: #ffffff !important;
+    border-color: var(--primary);
+  }
+
+  @media (max-width: 768px) {
+    .grid-speakers { grid-template-columns: 1fr; }
+  }
+
+  /* -------------------------------------------------------------
+3. WORKSHOP PHASES GRID (Color-Coded by Thematic Block)
+  ------------------------------------------------------------- */
+  .grid-phases {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 22px 0 40px 0;
+    font-family: var(--font-base);
+  }
+
+  .phase-card {
+    --phase-color: var(--secondary);
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--phase-color);
+    border-radius: 10px;
+    padding: 18px 18px 18px 16px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.02);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  /* Module 1 (Phases 1-3): MRI Physics -> Blue */
+  .phase-card.mod-physics { --phase-color: var(--secondary); }
+  /* Module 2 (Phases 4-6): Connectivity & Function -> Purple */
+  .phase-card.mod-func { --phase-color: var(--accent); }
+  /* Module 3 (Phases 7-9): Radiomics & AI -> Burgundy */
+  .phase-card.mod-ai { --phase-color: var(--primary); }
+
+  .phase-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.07);
+  }
+
+  .phase-watermark {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    font-size: 2.1rem;
+    font-weight: 800;
+    color: var(--phase-color);
+    opacity: 0.07;
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .phase-badge {
+    display: inline-block;
+    background: rgba(7, 78, 140, 0.09);
+    color: var(--phase-color);
+    font-weight: 700;
+    font-size: 0.7rem;
+    padding: 3px 8px;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+  }
+  .phase-card.mod-func .phase-badge { background: rgba(64, 44, 124, 0.09); }
+  .phase-card.mod-ai .phase-badge { background: rgba(166, 55, 55, 0.09); }
+
+  .phase-title {
+    font-family: var(--font-base) !important;
+    font-weight: 700;
+    color: var(--heading-match);
+    font-size: 0.98rem;
+    margin: 0 0 6px 0 !important;
+    line-height: 1.3;
+  }
+
+  .phase-desc {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    margin: 0 !important;
+    line-height: 1.45;
+  }
+
+  @media (max-width: 900px) {
+    .grid-phases { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 600px) {
+    .grid-phases { grid-template-columns: 1fr; }
+  }
+
+  /* -------------------------------------------------------------
+4. FULL PROGRAM CTA BANNER
+  ------------------------------------------------------------- */
+  .cta-banner {
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 30px 24px;
+    text-align: center;
+    margin: 40px 0 30px 0;
+    font-family: var(--font-base);
+  }
+
+  .cta-banner h3 {
+    margin: 0 0 6px 0 !important;
+    font-family: var(--font-base) !important;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--heading-match);
+  }
+
+  .cta-banner p {
+    margin: 0 0 20px 0 !important;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+
+  .btn-pdf-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--primary);
+    color: #ffffff !important;
+    padding: 13px 30px;
+    text-decoration: none !important;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+    box-shadow: 0 4px 14px rgba(166, 55, 55, 0.25);
+    transition: all 0.25s ease;
+    border: 2px solid var(--primary);
+  }
+
+  .btn-pdf-cta:hover {
+    background-color: #ffffff;
+    color: var(--primary) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(166, 55, 55, 0.2);
+  }
+</style>
+
+<!-- 1. KEY STATISTICS -->
+<div class="grid-stats">
+  <div class="stat-card">
+    <div class="stat-icon">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+    </div>
+    <span class="stat-value">14</span>
+    <span class="stat-label">Speakers</span>
+  </div>
+
+  <div class="stat-card">
+    <div class="stat-icon">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+    </div>
+    <span class="stat-value">8 hrs</span>
+    <span class="stat-label">Of Content</span>
+  </div>
+
+  <div class="stat-card">
+    <div class="stat-icon">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+    </div>
+    <span class="stat-value">9</span>
+    <span class="stat-label">Hands-on Sessions</span>
+  </div>
+
+  <div class="stat-card">
+    <div class="stat-icon">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+    </div>
+    <span class="stat-value is-text">Hybrid</span>
+    <span class="stat-label">Event Format</span>
+  </div>
+
+  <div class="stat-card">
+    <div class="stat-icon">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+    </div>
+    <span class="stat-value is-text">Posters</span>
+    <span class="stat-label">Competition</span>
+  </div>
+</div>
+
+<!-- STREAM RECORDING VIDEO -->
+<div class="ws-section-head">
+  <span class="ws-eyebrow">Audiovisual Archive</span>
+  <h2>Workshop Recording</h2>
+  <p>Watch the presentations and discussion sessions from the event:</p>
+</div>
+
+<div class="video-card">
+  <div class="video-wrapper">
+    <iframe 
+      src="https://www.youtube.com/embed/iwWiOvns9NY?start=15760" 
+      title="Workshop Recording" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+      referrerpolicy="strict-origin-when-cross-origin" 
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+
+<!-- 2. SPEAKERS DIRECTORY -->
+<div class="ws-section-head">
+  <span class="ws-eyebrow">Academic &amp; Clinical Panel</span>
+  <h2>Speakers &amp; Specialists</h2>
+  <p>Multidisciplinary team of experts in medical physics, engineering, radiology, and neuro-oncology. Click on <strong>Talk (PDF)</strong> to view the available presentations:</p>
+</div>
+
+<div class="grid-speakers">
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/bio-photo.jpg' | relative_url }}" alt="Dr. Héctor Ramos">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Dr. Héctor Ramos</span>
+        <span class="speaker-topic">Clinical Neuro-Oncology</span>
+        <span class="speaker-inst">CIIC · FALP</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/assets/pdf/Charla%201%20-%20Equipo%20Workshop.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Talk (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0002-0612-8289" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
+  </div>
+
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/AC.png' | relative_url }}" alt="Mg. Alejandro Cerda">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Mg. Alejandro Cerda</span>
+        <span class="speaker-topic">Clinical Protocols in Gliomas</span>
+        <span class="speaker-inst">UNAB · ISMRT</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/assets/pdf/Charla%202%20-%20Alejandro%20Cerda.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Talk (PDF)
+      </a>
+      <a class="social-pill linkedin" href="https://cl.linkedin.com/in/alejandro-cerda-escobar-53b13ba3" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+  </div>
+
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/IE.jpg' | relative_url }}" alt="Dr. Ignacio Espinoza">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Dr. Ignacio Espinoza</span>
+        <span class="speaker-topic">MRI Physics</span>
+        <span class="speaker-inst">UC</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/assets/pdf/Charla%203%20-%20Ignacio%20Espinoza.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Talk (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0003-2400-4498" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
+  </div>
+
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/HM.png' | relative_url }}" alt="Dr. Hernán Mella">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Dr. Hernán Mella</span>
+        <span class="speaker-topic">MRI Artifacts</span>
+        <span class="speaker-inst">PUCV</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/assets/pdf/Charla%204%20-%20Hern%C3%A1n%20Mella.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Talk (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0001-8712-146X" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
+  </div>
+
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/CM.jpg' | relative_url }}" alt="Mg. Cristian Montalba">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Mg. Cristian Montalba</span>
+        <span class="speaker-topic">Diffusion &amp; Tractography</span>
+        <span class="speaker-inst">UC · iHEALTH</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/assets/pdf/Charla%205%20-%20Cristian%20Montalba.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Talk (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0003-3370-0233" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
+  </div>
+
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/DM.jpg' | relative_url }}" alt="Dra. M. Daniela Cornejo">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Dra. M. Daniela Cornejo</span>
+        <span class="speaker-topic">Functional Mapping (fMRI)</span>
+        <span class="speaker-inst">UC</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/assets/pdf/Charla%206%20-%20Daniela%20Cornejo.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Talk (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0009-0003-0425-5721" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
+  </div>
+
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/DO.png' | relative_url }}" alt="Dr. David Ortiz-Puerta">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Dr. David Ortiz-Puerta</span>
+        <span class="speaker-topic">PINNs &amp; BOLD Modeling</span>
+        <span class="speaker-inst">UV · iHEALTH</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/assets/pdf/Charla%207%20-%20David%20Ortiz.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Talk (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0001-6285-3066" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
+  </div>
+
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/AE.png' | relative_url }}" alt="Dr. Antonio Eblen-Zajjur">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Dr. Antonio Eblen-Zajjur</span>
+        <span class="speaker-topic">Neurovascular Coupling &amp; fNIRS</span>
+        <span class="speaker-inst">UA</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/assets/pdf/Charla%208%20-%20Antonio%20Eblen.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Talk (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0002-0077-0318" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
+  </div>
+
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/JS.png' | relative_url }}" alt="Dr. Julio Sotelo">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Dr. Julio Sotelo</span>
+        <span class="speaker-topic">Hemodynamics &amp; FEM</span>
+        <span class="speaker-inst">USM · iHEALTH</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/assets/pdf/Charla%209%20-%20Julio%20Sotelo.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Talk (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0002-0915-5215" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
+  </div>
+
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/DM.jpeg' | relative_url }}" alt="Dr. Domingo Mery">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Dr. Domingo Mery</span>
+        <span class="speaker-topic">Machine Learning</span>
+        <span class="speaker-inst">UC · iHEALTH · CENIA</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill orcid" href="https://orcid.org/0000-0003-4748-3882" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
+  </div>
+
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/PC.png' | relative_url }}" alt="Dra. Paola Caprile">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Dra. Paola Caprile</span>
+        <span class="speaker-topic">Radiomics</span>
+        <span class="speaker-inst">UC · iHEALTH</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/assets/pdf/Charla%2011%20-%20Paola%20Caprile.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Talk (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0001-7060-262X" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
+  </div>
+
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/PF.jpg' | relative_url }}" alt="Dra. Pamela Franco">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Dra. Pamela Franco</span>
+        <span class="speaker-topic">AI &amp; Interpretability</span>
+        <span class="speaker-inst">UNAB</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/assets/pdf/Charla%2012%20-%20Pamela%20Franco.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Talk (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0001-7629-3653" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
+  </div>
+
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/DMellado.png' | relative_url }}" alt="Dr. Diego Mellado">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Dr. Diego Mellado</span>
+        <span class="speaker-topic">Visual Interpretability</span>
+        <span class="speaker-inst">UNAB · ITISB</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/assets/pdf/Charla%2013%20-%20Diego%20Mellado.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Talk (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0001-8078-253X" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
+  </div>
+
+  <div class="speaker-card">
+    <div class="speaker-main">
+      <div class="speaker-avatar">
+        <img src="{{ '/images/LJ.png' | relative_url }}" alt="Dra. Liliana Jorquera">
+      </div>
+      <div class="speaker-info">
+        <span class="speaker-name">Dra. Liliana Jorquera</span>
+        <span class="speaker-topic">IEEE EMBS Chile</span>
+        <span class="speaker-inst">UNAB · EMBS</span>
+      </div>
+    </div>
+    <div class="speaker-actions">
+      <a class="social-pill pdf-talk" href="{{ '/assets/pdf/Charla%2014%20-%20IEEE%20EMBS%20Liliana%20Jorquera.pdf' | relative_url }}" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        Talk (PDF)
+      </a>
+      <a class="social-pill orcid" href="https://orcid.org/0000-0002-6530-2080" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 256 256"><path fill="currentColor" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zM86.3 186.2H70.9V79.1h15.4v107.1zm-7.7-121c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zm113.5 67.5c0 33.4-24.7 53.5-58.1 53.5h-32.3V79.1h33.9c31.8 0 56.5 19.3 56.5 53.6zm-15.9 0c0-25.2-16.8-39.8-41.8-39.8h-17.3v79.6h18.1c24.4 0 41-14.8 41-39.8z"/></svg>
+        ORCID
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- 3. WORKSHOP PHASES -->
+<div class="ws-section-head">
+  <span class="ws-eyebrow">Learning Path</span>
+  <h2>Hands-on Workshop Phases</h2>
+  <p>A modular journey from magnetic resonance acquisition physics to explainable machine learning models:</p>
+</div>
+
+<div class="grid-phases">
+  <div class="phase-card mod-physics">
+    <span class="phase-watermark">01</span>
+    <span class="phase-badge">PHASE 01 · MRI PHYSICS</span>
+    <h4 class="phase-title">Clinical Protocols &amp; Acquisition</h4>
+    <p class="phase-desc">Standardization of structural and functional sequences in neuro-oncology.</p>
+  </div>
+
+  <div class="phase-card mod-physics">
+    <span class="phase-watermark">02</span>
+    <span class="phase-badge">PHASE 02 · MRI PHYSICS</span>
+    <h4 class="phase-title">K-Space &amp; Reconstruction</h4>
+    <p class="phase-desc">Fundamentals of the spin signal, sampling, and the Fourier transform.</p>
+  </div>
+
+  <div class="phase-card mod-physics">
+    <span class="phase-watermark">03</span>
+    <span class="phase-badge">PHASE 03 · MRI PHYSICS</span>
+    <h4 class="phase-title">Artifact Correction</h4>
+    <p class="phase-desc">Detection and mitigation of geometric distortions, aliasing, and motion artifacts.</p>
+  </div>
+
+  <div class="phase-card mod-func">
+    <span class="phase-watermark">04</span>
+    <span class="phase-badge">PHASE 04 · FUNCTION</span>
+    <h4 class="phase-title">Diffusion &amp; Tractography (DTI)</h4>
+    <p class="phase-desc">Estimation of anisotropy (FA, MD) and reconstruction of peritumoral tracts.</p>
+  </div>
+
+  <div class="phase-card mod-func">
+    <span class="phase-watermark">05</span>
+    <span class="phase-badge">PHASE 05 · FUNCTION</span>
+    <h4 class="phase-title">Functional Mapping &amp; BOLD Signal</h4>
+    <p class="phase-desc">Identification of eloquent areas and neurovascular modeling using PINNs.</p>
+  </div>
+
+  <div class="phase-card mod-func">
+    <span class="phase-watermark">06</span>
+    <span class="phase-badge">PHASE 06 · FUNCTION</span>
+    <h4 class="phase-title">Hemodynamics &amp; Biomechanics</h4>
+    <p class="phase-desc">Quantification of vascular flows and simulation using finite element methods.</p>
+  </div>
+
+  <div class="phase-card mod-ai">
+    <span class="phase-watermark">07</span>
+    <span class="phase-badge">PHASE 07 · AI &amp; RADIOMICS</span>
+    <h4 class="phase-title">Radiomic Feature Extraction</h4>
+    <p class="phase-desc">Computation of shape, intensity, and texture matrix descriptors (GLCM).</p>
+  </div>
+
+  <div class="phase-card mod-ai">
+    <span class="phase-watermark">08</span>
+    <span class="phase-badge">PHASE 08 · AI &amp; RADIOMICS</span>
+    <h4 class="phase-title">Multimodal Predictive Modeling</h4>
+    <p class="phase-desc">Training and validation of supervised classifiers for tumor severity.</p>
+  </div>
+
+  <div class="phase-card mod-ai">
+    <span class="phase-watermark">09</span>
+    <span class="phase-badge">PHASE 09 · AI &amp; RADIOMICS</span>
+    <h4 class="phase-title">Clinical Interpretability (XAI)</h4>
+    <p class="phase-desc">Explainability using SHAP values and spatial attribution maps (Grad-CAM).</p>
+  </div>
+</div>
+
+<!-- 4. FULL PROGRAM CTA BANNER -->
+<div class="cta-banner">
+  <h3>Detailed Program &amp; Schedule</h3>
+  <p>Download the official document with the complete schedule of modules, keynote lectures, and hands-on sessions.</p>
+  <a class="btn-pdf-cta" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/pamelaFranco/workshop_glioma/main/Programa/Charlas___Workshop_IA_Interpretable_Neurooncologia.pdf" target="_blank" rel="noopener">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+    View Full Program (PDF)
+  </a>
+</div>

@@ -1,0 +1,254 @@
+---
+layout: archive
+title: "Projects"
+permalink: /en/proyectos/
+lang: en
+author_profile: true
+---
+
+<style>
+  .projects-intro {
+    font-size: 1.05em;
+    color: #555;
+    margin-bottom: 1.5em;
+  }
+
+  .filters {
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 1.75rem;
+    flex-wrap: wrap;
+  }
+
+  .filter-btn {
+    background: #fff;
+    border: 1px solid #d1d5db;
+    padding: 0.4rem 0.9rem;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #374151;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .filter-btn:hover,
+  .filter-btn.active {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .project-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .project-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  }
+
+  .project-meta-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .code-badge {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    font-family: monospace;
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 0.25rem 0.65rem;
+    border-radius: 4px;
+    border: 1px solid #bfdbfe;
+  }
+
+  .status-badge {
+    background-color: #dcfce7;
+    color: #166534;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.65rem;
+    border-radius: 9999px;
+    text-transform: uppercase;
+  }
+
+  .project-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #111827;
+    margin-top: 0;
+    margin-bottom: 0.4rem;
+    line-height: 1.35;
+  }
+
+  .project-funding {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #6b7280;
+    margin-bottom: 0.85rem;
+  }
+
+  .project-description {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    color: #374151;
+    line-height: 1.55;
+  }
+
+  .project-details {
+    background-color: #f9fafb;
+    border-radius: 6px;
+    padding: 0.85rem 1rem;
+    font-size: 0.85rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .detail-item strong {
+    display: block;
+    color: #111827;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    margin-bottom: 0.15rem;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .tag {
+    background: #f3f4f6;
+    color: #4b5563;
+    font-size: 0.78rem;
+    padding: 0.2rem 0.55rem;
+    border-radius: 4px;
+  }
+</style>
+
+<p class="projects-intro">
+  Awarded and ongoing research initiatives focused on multimodal neuroimaging, radiomics, interpretable machine learning, and clinical research.
+</p>
+
+<div class="filters">
+  <button class="filter-btn active" onclick="filterProjects('all', this)">All (2)</button>
+  <button class="filter-btn" onclick="filterProjects('2026', this)">2026</button>
+  <button class="filter-btn" onclick="filterProjects('2025', this)">2025</button>
+</div>
+
+<div class="projects-grid">
+
+  <!-- PROJECT 1: DI-01-26/FPFI-IGI (InES Género INGE240010) -->
+  <article class="project-card" data-year="2026">
+    <div class="project-meta-top">
+      <span class="code-badge">Code: DI-01-26/FPFI-IGI</span>
+      <span class="status-badge">Awarded · 2026</span>
+    </div>
+    <h2 class="project-title">
+      Interpretable Machine Learning Models for Biomarker Identification in Neurological Diseases Using Magnetic Resonance Imaging
+    </h2>
+    <div class="project-funding">
+      Institutional Project InES Género (INGE240010) · UNAB
+    </div>
+    <p class="project-description">
+      Design and validation of explainable machine learning (XAI) models applied to magnetic resonance imaging to identify quantitative biomarkers associated with neurological diseases. This research is carried out within the framework of the Institutional Project InES Género (INGE240010), an initiative aimed at strengthening R&amp;D&amp;I+e capabilities with a gender perspective within the university, promoting female leadership in science and technology, narrowing gaps in applied research, and consolidating interdisciplinary academic networks.
+    </p>
+    <div class="project-details">
+      <div class="detail-item">
+        <strong>Principal Investigator</strong>
+        Dra. Pamela Franco (UNAB)
+      </div>
+      <div class="detail-item">
+        <strong>Framework Program</strong>
+        InES Género (INGE240010) · UNAB
+      </div>
+      <div class="detail-item">
+        <strong>Research Line</strong>
+        Explainable Artificial Intelligence &amp; Neuroscience
+      </div>
+    </div>
+    <div class="tags">
+      <span class="tag">Biomarkers</span>
+      <span class="tag">Neurological Diseases</span>
+      <span class="tag">MRI</span>
+      <span class="tag">Explainable AI</span>
+      <span class="tag">InES Género</span>
+    </div>
+  </article>
+
+  <!-- PROJECT 2: DI-07-25/ICS -->
+  <article class="project-card" data-year="2025">
+    <div class="project-meta-top">
+      <span class="code-badge">Code: DI-07-25/ICS</span>
+      <span class="status-badge">Awarded · 2025</span>
+    </div>
+    <h2 class="project-title">
+      Non-Invasive Detection of Glioma Biomarkers via Radiomics and Machine Learning in Multimodal Magnetic Resonance Imaging from Fundación Arturo López Pérez
+    </h2>
+    <div class="project-funding">
+      Endowment R&amp;D Grant · Clinical Research for Health 2025
+    </div>
+    <p class="project-description">
+      Development of a non-invasive framework for identifying glioma biomarkers (low- and high-grade) by integrating diffusion maps (DTI: FA, MD, AD, RD), structural connectivity tractography, and functional magnetic resonance imaging (fMRI). Through radiomic feature extraction and interpretable machine learning models (SHAP/LIME), the project aims to support surgical planning and personalized oncological therapies.
+    </p>
+    <div class="project-details">
+      <div class="detail-item">
+        <strong>Principal Investigator</strong>
+        Dra. Pamela Franco (School of Engineering, UNAB)
+      </div>
+      <div class="detail-item">
+        <strong>Co-Investigator Team</strong>
+        Ignacio Espinoza (UC), Daniela Cornejo (UC), Daniela Quenti (FALP)
+      </div>
+      <div class="detail-item">
+        <strong>Partner Institution</strong>
+        Fundación Arturo López Pérez (FALP)
+      </div>
+    </div>
+    <div class="tags">
+      <span class="tag">Gliomas</span>
+      <span class="tag">Radiomics</span>
+      <span class="tag">DTI &amp; fMRI</span>
+      <span class="tag">Interpretable Machine Learning</span>
+      <span class="tag">SHAP / LIME</span>
+    </div>
+  </article>
+
+</div>
+
+<script>
+  function filterProjects(year, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    const cards = document.querySelectorAll('.project-card');
+    cards.forEach(card => {
+      if (year === 'all' || card.getAttribute('data-year') === year) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+</script>

@@ -1,0 +1,353 @@
+---
+layout: archive
+title: "Networks & Collaborators"
+permalink: /en/redes/
+lang: en
+author_profile: true
+---
+
+<style>
+  .apoyos-container {
+    --primary-accent: #A63737;
+    --secondary-accent: #1e40af;
+    --text-main: #1e293b;
+    --text-muted: #475569;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f8fafc;
+    --border-color: #e2e8f0;
+    color: var(--text-main);
+    font-size: 0.96rem;
+    line-height: 1.65;
+  }
+
+  /* Section Headings */
+  .apoyos-section {
+    margin-bottom: 2.75rem;
+  }
+  .apoyos-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 1.25rem 0;
+    padding-bottom: 0.65rem;
+    border-bottom: 2px solid var(--border-color);
+    position: relative;
+  }
+  .apoyos-heading::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 64px;
+    height: 2px;
+    background-color: var(--primary-accent);
+  }
+
+  /* Featured Card (International Network REBECCA-IA) */
+  .featured-alliance {
+    background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+    border: 1px solid var(--border-color);
+    border-top: 4px solid var(--primary-accent);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+  }
+  .featured-top {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 18px;
+  }
+  .featured-logo {
+    flex: 0 0 190px;
+    background: #ffffff;
+    border: 1px solid #f1f5f9;
+    border-radius: 10px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  }
+  .featured-logo img {
+    width: 100%;
+    max-width: 170px;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+  }
+  .inst-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .inst-pill {
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.88rem;
+  }
+  .inst-pill strong {
+    display: block;
+    color: #0f172a;
+    margin-bottom: 2px;
+  }
+  .inst-pill span {
+    color: var(--text-muted);
+    font-size: 0.82rem;
+  }
+
+  /* 2-Column Grid Cards (Academia & Clinical) */
+  .logo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+  }
+  .logo-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.02);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .logo-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+    border-color: #cbd5e1;
+  }
+  .logo-card-img {
+    width: 100%;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+    padding: 8px;
+  }
+  .logo-card-img a {
+    border-bottom: none !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+  }
+  .logo-card-img img {
+    max-width: 190px;
+    max-height: 92px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+  }
+  .logo-card-title {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #0f172a;
+    margin-bottom: 6px;
+  }
+  .logo-card-desc {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  /* Horizontal Cards (iHEALTH & Industry) */
+  .support-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 22px 24px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.02);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .support-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+    border-color: #cbd5e1;
+  }
+  .support-logo-wrapper {
+    flex: 0 0 175px;
+    height: 105px;
+    background: #ffffff;
+    border: 1px solid #f1f5f9;
+    border-radius: 10px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .support-logo-wrapper a {
+    border-bottom: none !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+  }
+  .support-logo-wrapper img {
+    max-width: 155px;
+    max-height: 82px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+  }
+  .support-content {
+    flex: 1;
+    color: var(--text-main);
+    font-size: 0.94rem;
+  }
+  .support-content p {
+    margin: 0 0 10px 0;
+  }
+  .support-content p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Responsiveness */
+  @media (max-width: 640px) {
+    .featured-top,
+    .support-card {
+      flex-direction: column;
+      text-align: center;
+      gap: 16px;
+    }
+    .featured-logo,
+    .support-logo-wrapper {
+      flex: initial;
+      width: 100%;
+      max-width: 220px;
+    }
+  }
+</style>
+
+<div class="apoyos-container">
+
+  <!-- SECTION 1: INTERNATIONAL NETWORKS (REBECCA-IA) -->
+  <section class="apoyos-section">
+    <h2 class="apoyos-heading">International Networks</h2>
+    <div class="featured-alliance">
+      <div class="featured-top">
+        <div class="featured-logo">
+          <a href="https://www.itm.edu.co" target="_blank" rel="noopener noreferrer" style="border-bottom: none;">
+            <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/rebeccaia.jpg" alt="REBECCA-IA Logo" />
+          </a>
+        </div>
+        <div>
+          <p style="margin-top: 0;">This workshop is organized within the framework of <strong>REBECCA-IA</strong>, an Ibero-American thematic network funded by the Ibero-American Program of Science and Technology for Development (CYTED) and led by the <a href="https://www.itm.edu.co" target="_blank" rel="noopener noreferrer">Instituto Tecnológico Metropolitano (ITM)</a>.</p>
+          <p style="margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem;">Participating international institutions from the <strong>REBECCA-IA</strong> network:</p>
+        </div>
+      </div>
+      <div class="inst-grid">
+        <div class="inst-pill">
+          <strong>Institución Universitaria ITM</strong>
+          <span>Medellín, Colombia</span>
+        </div>
+        <div class="inst-pill">
+          <strong>Univ. Militar Nueva Granada</strong>
+          <span>Bogotá, Colombia</span>
+        </div>
+        <div class="inst-pill">
+          <strong>Universidad de Zacatecas</strong>
+          <span>Zacatecas, Mexico</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: ACADEMIA -->
+  <section class="apoyos-section">
+    <h2 class="apoyos-heading">Academia</h2>
+    <div class="logo-grid">
+      <div class="logo-card">
+        <div class="logo-card-img">
+          <a href="https://www.unab.cl/" target="_blank" rel="noopener noreferrer">
+            <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/unab.png" alt="Universidad Andrés Bello (UNAB) Logo" />
+          </a>
+        </div>
+        <div class="logo-card-title">Universidad Andrés Bello (UNAB)</div>
+        <p class="logo-card-desc">Host and sponsoring institution through the Health R&amp;D Endowment Grant.</p>
+      </div>
+
+      <div class="logo-card">
+        <div class="logo-card-img">
+          <a href="https://www.uc.cl/" target="_blank" rel="noopener noreferrer">
+            <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/uc.png" alt="Pontificia Universidad Católica de Chile (UC) Logo" />
+          </a>
+        </div>
+        <div class="logo-card-title">Pontificia Universidad Católica de Chile (UC)</div>
+        <p class="logo-card-desc">Academic collaboration and interdisciplinary research in biomedical engineering and neuroimaging.</p>
+      </div>
+    </div>
+
+    <!-- Associated Center of Excellence -->
+    <div class="support-card" style="margin-top: 18px;">
+      <div class="support-logo-wrapper">
+        <a href="https://i-health.cl/" target="_blank" rel="noopener noreferrer">
+          <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/iHEALTH.png" alt="iHEALTH Logo" />
+        </a>
+      </div>
+      <div class="support-content">
+        <p>We also count on the valuable support of <strong>iHEALTH</strong> (<em>Millennium Institute for Intelligent Healthcare Engineering</em>), an inter-university center of excellence dedicated to technological development and innovation for advanced medical image analysis.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: CLINICAL PARTNERS -->
+  <section class="apoyos-section">
+    <h2 class="apoyos-heading">Clinical Partners</h2>
+    <div class="logo-grid">
+      <div class="logo-card">
+        <div class="logo-card-img">
+          <a href="https://www.hospitalvanburen.cl/" target="_blank" rel="noopener noreferrer">
+            <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/vanBuren.png" alt="Hospital Carlos Van Buren Logo" />
+          </a>
+        </div>
+        <div class="logo-card-title">Hospital Carlos Van Buren</div>
+        <p class="logo-card-desc">Referral healthcare center in neurosurgery and clinical neurology in the Valparaíso Region.</p>
+      </div>
+
+      <div class="logo-card">
+        <div class="logo-card-img">
+          <a href="https://www.falp.cl/" target="_blank" rel="noopener noreferrer">
+            <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/falp.png" alt="Fundación Arturo López Pérez (FALP) Logo" />
+          </a>
+        </div>
+        <div class="logo-card-title">Fundación Arturo López Pérez (FALP)</div>
+        <p class="logo-card-desc">Comprehensive center for high-complexity oncological diagnosis, treatment, and research.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: INDUSTRY -->
+  <section class="apoyos-section" style="margin-bottom: 1rem;">
+    <h2 class="apoyos-heading">Industry</h2>
+    <div class="support-card">
+      <div class="support-logo-wrapper">
+        <a href="https://www.guerbet.com" target="_blank" rel="noopener noreferrer">
+          <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/guerbet.jpg" alt="Guerbet Logo" />
+        </a>
+      </div>
+      <div class="support-content">
+        <p>We gratefully acknowledge the <strong>support and collaboration of Guerbet</strong>, a global leader in medical imaging solutions, contrast media, and artificial intelligence applied to diagnosis, whose commitment actively contributes to the success of this training space in advanced neuroradiology.</p>
+      </div>
+    </div>
+  </section>
+
+</div>

@@ -1,0 +1,1090 @@
+---
+permalink: /en/evento-2026/
+title: ""
+lang: en
+author_profile: true
+---
+
+{::nomarkdown}
+<style>
+  :root {
+    --primary: #A63737;
+    --primary-soft: #fdf2f2;
+    --secondary: #074E8C;
+    --secondary-soft: #f0f7ff;
+    --accent: #402C7C;
+    --accent-soft: #f5f3ff;
+    --emerald: #15803d;
+    --emerald-soft: #f0fdf4;
+    --dark: #0f172a;
+    --heading-match: #494e52;
+    --text-body: #334155;
+    --text-muted: #64748b;
+    --surface: #ffffff;
+    --surface-subtle: #f8fafc;
+    --border-color: #e2e8f0;
+    --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+    --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.06);
+    --shadow-hover: 0 12px 28px rgba(15, 23, 42, 0.1);
+    --radius-lg: 14px;
+    --radius-md: 10px;
+    --font-base: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  }
+
+  .ws-wrapper {
+    font-family: var(--font-base);
+    color: var(--text-body);
+    line-height: 1.65;
+  }
+
+  .ws-tabs-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-bottom: 2px solid var(--border-color);
+    padding: 10px 0 12px;
+    margin-bottom: 28px;
+    position: sticky;
+    top: 0;
+    background: var(--surface);
+    z-index: 20;
+  }
+
+  .ws-tab-btn {
+    background: var(--surface-subtle);
+    border: 1px solid var(--border-color);
+    color: var(--heading-match);
+    padding: 9px 16px;
+    border-radius: 8px;
+    font-family: var(--font-base);
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .ws-tab-btn:hover {
+    border-color: var(--secondary);
+    color: var(--secondary);
+  }
+
+  .ws-tab-btn.active {
+    background: var(--secondary);
+    border-color: var(--secondary);
+    color: #ffffff;
+    box-shadow: 0 3px 10px rgba(7, 78, 140, 0.2);
+  }
+
+  .ws-tab-panel {
+    display: none;
+  }
+
+  .ws-tab-panel.active {
+    display: block;
+    animation: wsFadeIn 0.25s ease;
+  }
+
+  @keyframes wsFadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .ws-banner {
+    width: 100%;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-color);
+    margin-bottom: 24px;
+    display: block;
+  }
+
+  .ws-hero {
+    text-align: center;
+    padding: 8px 0 28px;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 32px;
+  }
+
+  .ws-main-title {
+    font-family: var(--font-base) !important;
+    font-size: clamp(1.55rem, 2.8vw, 1.95rem);
+    font-weight: 700;
+    color: var(--heading-match);
+    margin: 0 0 10px;
+    line-height: 1.25;
+    letter-spacing: normal;
+  }
+
+  .ws-subtitle {
+    display: block;
+    font-family: var(--font-base);
+    font-size: clamp(1rem, 1.8vw, 1.18rem);
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+
+  .ws-badge-endorsement {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, var(--secondary-soft) 0%, #e0effe 100%);
+    border: 1.5px solid var(--secondary);
+    color: var(--secondary) !important;
+    padding: 8px 20px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none !important;
+    box-shadow: 0 3px 10px rgba(7, 78, 140, 0.12);
+    transition: all 0.25s ease;
+  }
+
+  .ws-badge-endorsement:hover {
+    background: var(--secondary);
+    color: #ffffff !important;
+    box-shadow: 0 6px 16px rgba(7, 78, 140, 0.28);
+    transform: translateY(-2px);
+  }
+
+  .ws-section-header {
+    margin: 38px 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .ws-section-header h2 {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    font-family: var(--font-base) !important;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--heading-match);
+    letter-spacing: normal;
+  }
+
+  .ws-section-bar {
+    width: 6px;
+    height: 22px;
+    border-radius: 4px;
+    background: var(--primary);
+    flex-shrink: 0;
+  }
+
+  .ws-grid-features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin: 22px 0 32px;
+  }
+
+  @media (max-width: 1024px) {
+    .ws-grid-features {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 520px) {
+    .ws-grid-features {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .ws-card-feature {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: 22px 16px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    border-top: 3px solid var(--primary);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .ws-card-feature:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+  }
+
+  .ws-feature-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+  }
+
+  .ws-card-feature h4 {
+    margin: 0 0 8px !important;
+    font-family: var(--font-base) !important;
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--heading-match);
+  }
+
+  .ws-card-feature p {
+    margin: 0 !important;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+  }
+
+  .ws-bento-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin: 22px 0 32px;
+  }
+
+  @media (max-width: 680px) {
+    .ws-bento-info {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .ws-info-card {
+    background: var(--surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 18px 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .ws-info-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .ws-info-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-weight: 700;
+    color: var(--text-muted);
+    margin-bottom: 3px;
+  }
+
+  .ws-info-value {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--heading-match);
+    line-height: 1.35;
+  }
+
+  .ws-info-sub {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    margin-top: 3px;
+    line-height: 1.4;
+  }
+
+  .ws-cta-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 22px 0 18px;
+  }
+
+  @media (max-width: 780px) {
+    .ws-cta-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .ws-btn-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 4px;
+    color: #ffffff !important;
+    padding: 16px 18px;
+    text-decoration: none !important;
+    border-radius: var(--radius-md);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  }
+
+  .ws-btn-cta:hover {
+    transform: translateY(-3px);
+    filter: brightness(106%);
+  }
+
+  .ws-btn-cta-main {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 0.96rem;
+  }
+
+  .ws-btn-cta-sub {
+    font-size: 0.76rem;
+    opacity: 0.9;
+    font-weight: 400;
+  }
+
+  .ws-resource-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    margin-bottom: 32px;
+  }
+
+  .ws-pill-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: var(--surface);
+    border: 1px solid var(--border-color);
+    padding: 8px 15px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.83rem;
+    text-decoration: none !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+    transition: all 0.2s ease;
+  }
+
+  .ws-pill-link:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+    border-color: currentColor;
+  }
+
+  .ws-pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 20px 0 32px;
+  }
+
+  @media (max-width: 820px) {
+    .ws-pillars-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .ws-pillar-card {
+    background: var(--surface-subtle);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 18px;
+  }
+
+  .ws-pillar-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--heading-match);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .ws-pillar-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .ws-program-block {
+    background: var(--surface);
+    border: 1px solid var(--border-color);
+    border-left: 5px solid var(--secondary);
+    border-radius: var(--radius-lg);
+    padding: 22px 24px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .ws-block-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 3px 10px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+  }
+
+  .ws-program-block h3 {
+    margin: 0 0 16px !important;
+    font-family: var(--font-base) !important;
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--heading-match);
+  }
+
+  .ws-talk-list {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .ws-talk-item {
+    padding: 12px 0;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .ws-talk-item:first-child {
+    border-top: none;
+    padding-top: 0;
+  }
+
+  .ws-talk-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .ws-talk-title {
+    font-weight: 700;
+    color: var(--heading-match);
+    font-size: 0.95rem;
+  }
+
+  .ws-talk-desc {
+    font-size: 0.9rem;
+    color: var(--text-body);
+    margin: 3px 0 6px;
+  }
+
+  .ws-speaker-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 2px 10px;
+    border-radius: 6px;
+  }
+
+  .ws-poster-box {
+    background: linear-gradient(135deg, #ffffff 0%, var(--accent-soft) 100%);
+    border: 1px solid #ddd6fe;
+    border-left: 5px solid var(--accent);
+    border-radius: var(--radius-lg);
+    padding: 22px 24px;
+    margin: 20px 0 32px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .ws-prize-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.86rem;
+    padding: 6px 14px;
+    border-radius: 8px;
+    margin: 10px 0 14px;
+  }
+
+  .ws-grid-committees {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 22px 0 32px;
+  }
+
+  @media (max-width: 900px) {
+    .ws-grid-committees {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .ws-grid-committees > div:nth-child(3) {
+      grid-column: 1 / -1;
+      max-width: 480px;
+      margin: 0 auto;
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .ws-grid-committees {
+      grid-template-columns: 1fr;
+    }
+    .ws-grid-committees > div:nth-child(3) {
+      max-width: 100%;
+    }
+  }
+
+  .ws-committee-card {
+    background: var(--surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .ws-callout-ismrt {
+    background: var(--secondary-soft);
+    border: 1px solid #bae6fd;
+    border-left: 5px solid var(--secondary);
+    border-radius: var(--radius-md);
+    padding: 18px 22px;
+    margin: 20px 0;
+    color: var(--text-body);
+    font-size: 0.94rem;
+  }
+
+  .ws-collab-heading {
+    text-align: center;
+    font-family: var(--font-base) !important;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-top: 30px;
+  }
+
+  .ws-logo-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 28px 34px;
+    margin: 24px 0;
+    padding: 28px 20px;
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .ws-logo-item {
+    flex: 0 1 125px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .ws-logo-item img {
+    max-height: 52px;
+    width: auto;
+    object-fit: contain;
+    filter: grayscale(15%) opacity(0.92);
+    transition: transform 0.25s ease, filter 0.25s ease;
+  }
+
+  .ws-logo-item img:hover {
+    transform: scale(1.06);
+    filter: grayscale(0%) opacity(1);
+  }
+
+  .ws-footer-grant {
+    text-align: center;
+    margin-top: 28px;
+    padding: 14px 20px;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    font-size: 0.86rem;
+    color: var(--text-muted);
+  }
+</style>
+{:/nomarkdown}
+
+<div class="ws-wrapper" id="ws-evento-container">
+
+  <div class="ws-tabs-nav" role="tablist">
+    <button type="button" class="ws-tab-btn active" data-tab="tab-about">About the Workshop</button>
+    <button type="button" class="ws-tab-btn" data-tab="tab-charlas">Talks</button>
+    <button type="button" class="ws-tab-btn" data-tab="tab-handson">Hands-on</button>
+    <button type="button" class="ws-tab-btn" data-tab="tab-resumenes">Abstracts</button>
+    <button type="button" class="ws-tab-btn" data-tab="tab-apoyos">Sponsors</button>
+    <button type="button" class="ws-tab-btn" data-tab="tab-faq">FAQ</button>
+    <button type="button" class="ws-tab-btn" data-tab="tab-galeria">Gallery</button>
+  </div>
+
+  <!-- TAB 1: ABOUT THE WORKSHOP -->
+  <div id="tab-about" class="ws-tab-panel active">
+
+    <img src="/Figuras/banner.png" alt="Interpretable AI in Neuro-oncology Workshop Banner" class="ws-banner" />
+
+    <div class="ws-hero">
+      <h1 class="ws-main-title">Workshop: Interpretable AI in Neuro-oncology</h1>
+      <span class="ws-subtitle">Decoding tumor severity through multimodal MRI</span>
+      <a href="https://www.ismrm.org/meetings-workshops/endorsement-request/" target="_blank" rel="noopener noreferrer" class="ws-badge-endorsement">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+        ISMRT-Endorsed Workshop
+      </a>
+    </div>
+
+    <div class="ws-section-header">
+      <span class="ws-section-bar"></span>
+      <h2>Why Attend?</h2>
+    </div>
+
+    <div class="ws-grid-features">
+      <div class="ws-card-feature">
+        <div class="ws-feature-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+        </div>
+        <h4>Learn from Experts</h4>
+        <p>Keynote lectures delivered by leading specialists in medicine, medical physics, and artificial intelligence.</p>
+      </div>
+      <div class="ws-card-feature" style="border-top-color: var(--secondary);">
+        <div class="ws-feature-icon" style="background: var(--secondary-soft); color: var(--secondary);">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+        </div>
+        <h4>Hands-on Coding</h4>
+        <p>Interactive Python sessions using real clinical data and explainable AI models.</p>
+      </div>
+      <div class="ws-card-feature" style="border-top-color: var(--accent);">
+        <div class="ws-feature-icon" style="background: var(--accent-soft); color: var(--accent);">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+        </div>
+        <h4>Poster Competition</h4>
+        <p>Present your scientific research and compete for cash prizes and academic recognition.</p>
+      </div>
+      <div class="ws-card-feature" style="border-top-color: var(--emerald);">
+        <div class="ws-feature-icon" style="background: var(--emerald-soft); color: var(--emerald);">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        </div>
+        <h4>Scientific Networking</h4>
+        <p>Connect with top clinicians, radiologic technologists, physicists, and biomedical engineers.</p>
+      </div>
+    </div>
+
+    <div class="ws-section-header">
+      <span class="ws-section-bar" style="background: var(--secondary);"></span>
+      <h2>General Event Information</h2>
+    </div>
+
+    <div class="ws-bento-info">
+      <div class="ws-info-card">
+        <div class="ws-info-icon" style="background: var(--primary-soft); color: var(--primary);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+        </div>
+        <div>
+          <div class="ws-info-label">Event Date</div>
+          <div class="ws-info-value">Thursday, December 10, 2026</div>
+          <div class="ws-info-sub">Full day of talks and hands-on workshops</div>
+        </div>
+      </div>
+      <div class="ws-info-card">
+        <div class="ws-info-icon" style="background: var(--secondary-soft); color: var(--secondary);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+        </div>
+        <div>
+          <div class="ws-info-label">Official Schedule</div>
+          <div class="ws-info-value">8:00 AM – 5:00 PM</div>
+          <div class="ws-info-sub">GMT-4 / Santiago, Chile local time</div>
+        </div>
+      </div>
+      <div class="ws-info-card">
+        <div class="ws-info-icon" style="background: var(--accent-soft); color: var(--accent);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        </div>
+        <div>
+          <div class="ws-info-label">In-Person Modality</div>
+          <div class="ws-info-value">Zócalo Auditorium, UNAB</div>
+          <div class="ws-info-sub">Antonio Varas 880, Providencia, Santiago.</div>
+        </div>
+      </div>
+      <div class="ws-info-card">
+        <div class="ws-info-icon" style="background: var(--emerald-soft); color: var(--emerald);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 16 2 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+        </div>
+        <div>
+          <div class="ws-info-label">Online Modality</div>
+          <div class="ws-info-value">Live Stream via Zoom</div>
+          <div class="ws-info-sub">Link sent via email upon registration.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ws-section-header">
+      <span class="ws-section-bar" style="background: var(--accent);"></span>
+      <h2>Registration &amp; Resources</h2>
+    </div>
+
+    <div class="ws-cta-grid">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLScVTNZGnZ7jFYkFfVNsTKiw_LQcgZfaXG4y_08lIPOTNVzjhA/viewform?usp=sharing" target="_blank" rel="noopener noreferrer" class="ws-btn-cta" style="background: var(--primary); box-shadow: 0 4px 14px rgba(166, 55, 55, 0.25);">
+        <span class="ws-btn-cta-main">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          In-Person Registration
+        </span>
+        <span class="ws-btn-cta-sub">Attendance at UNAB Auditorium</span>
+      </a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSffyLNNJZKNM4mLKOeudr3ltQmXyKQiwgkqvS51f6Oqe73-_A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="ws-btn-cta" style="background: var(--secondary); box-shadow: 0 4px 14px rgba(7, 78, 140, 0.25);">
+        <span class="ws-btn-cta-main">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 16 2 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+          Online Registration
+        </span>
+        <span class="ws-btn-cta-sub">Remote access via Zoom</span>
+      </a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLScrvB4-sUyraLQAthbE9K0Ph2O1xWT8xWlNHzRo8drDvrYp3Q/viewform?usp=sharing" target="_blank" rel="noopener noreferrer" class="ws-btn-cta" style="background: var(--accent); box-shadow: 0 4px 14px rgba(64, 44, 124, 0.25);">
+        <span class="ws-btn-cta-main">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+          Submit Abstract
+        </span>
+        <span class="ws-btn-cta-sub">Poster Session Application</span>
+      </a>
+    </div>
+
+    <div class="ws-resource-bar">
+      <a href="https://github.com/pamelaFranco/workshop_glioma" target="_blank" rel="noopener noreferrer" class="ws-pill-link" style="color: #1e293b;">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        GitHub Repository
+      </a>
+      <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/pamelaFranco/workshop_glioma/main/Programa/Charlas___Workshop_IA_Interpretable_Neurooncologia.pdf" target="_blank" rel="noopener noreferrer" class="ws-pill-link" style="color: var(--primary);">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+        Program (PDF)
+      </a>
+      <a href="https://www.youtube.com/@Neuro_IA_TV" target="_blank" rel="noopener noreferrer" class="ws-pill-link" style="color: #dc2626;">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        YouTube
+      </a>
+      <a href="https://www.instagram.com/neuro_artint/" target="_blank" rel="noopener noreferrer" class="ws-pill-link" style="color: #db2777;">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        Instagram
+      </a>
+      <a href="mailto:neurooncologia.ia@gmail.com" class="ws-pill-link" style="color: #475569;">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+        Contact Email
+      </a>
+    </div>
+
+    <div class="ws-section-header">
+      <span class="ws-section-bar"></span>
+      <h2>About the Workshop</h2>
+    </div>
+
+    <p>This meeting offers a theoretical and practical immersion into the advanced pipeline of precision neuro-oncology. Through a multidisciplinary approach, the program comprehensively covers the medical data lifecycle: from the molecular biology of glioma and essential physical principles in Magnetic Resonance Imaging (MRI) acquisition, to state-of-the-art predictive modeling using Artificial Intelligence (AI) and clinical interpretability.</p>
+
+    <div class="ws-pillars-grid">
+      <div class="ws-pillar-card">
+        <div class="ws-pillar-title">
+          <span class="ws-pillar-dot" style="background: var(--secondary);"></span>
+          Advanced Physics &amp; Physiology
+        </div>
+        <p style="margin: 0; font-size: 0.86rem; color: var(--text-muted);">In-depth understanding of the BOLD signal, K-Space encoding, and quantitative relaxometry techniques.</p>
+      </div>
+      <div class="ws-pillar-card">
+        <div class="ws-pillar-title">
+          <span class="ws-pillar-dot" style="background: var(--accent);"></span>
+          Microstructure &amp; Hemodynamics
+        </div>
+        <p style="margin: 0; font-size: 0.86rem; color: var(--text-muted);">Advanced diffusion analysis (DTI), tractography, and fluid mechanics using sequences such as TOF-MRA.</p>
+      </div>
+      <div class="ws-pillar-card">
+        <div class="ws-pillar-title">
+          <span class="ws-pillar-dot" style="background: var(--primary);"></span>
+          Interpretable AI &amp; Radiomics
+        </div>
+        <p style="margin: 0; font-size: 0.86rem; color: var(--text-muted);">Transforming biomedical images into mineable biomarkers and explainable analysis using SHAP and attribution maps.</p>
+      </div>
+    </div>
+
+    <div class="ws-section-header">
+      <span class="ws-section-bar" style="background: var(--secondary);"></span>
+      <h2>Program Structure &amp; Talks</h2>
+    </div>
+
+    <div class="ws-program-block" style="border-left-color: var(--secondary);">
+      <span class="ws-block-tag" style="background: var(--secondary-soft); color: var(--secondary);">Block 01</span>
+      <h3>Clinical Context &amp; Magnetic Resonance Physics</h3>
+      <ul class="ws-talk-list">
+        <li class="ws-talk-item">
+          <div class="ws-talk-title">Overview of Neuro-oncology</div>
+          <div class="ws-talk-desc">Introduction to the heterogeneity, spectrum, and challenges in the biological management of glioma.</div>
+          <span class="ws-speaker-badge">Dr. Héctor Ramos · FALP</span>
+        </li>
+        <li class="ws-talk-item">
+          <div class="ws-talk-title">MRI Optimization &amp; Protocols</div>
+          <div class="ws-talk-desc">Optimal sequence configuration and the role of the Radiologic Technologist in multicenter reproducibility.</div>
+          <span class="ws-speaker-badge">Mg. Alejandro Cerda · UNAB / ISMRT Chile Chapter</span>
+        </li>
+        <li class="ws-talk-item">
+          <div class="ws-talk-title">MRI Physics &amp; K-Space</div>
+          <div class="ws-talk-desc">Principles of the physical signal, spin, and image generation via the Fourier Transform.</div>
+          <span class="ws-speaker-badge">Dr. Ignacio Espinoza · UC</span>
+        </li>
+        <li class="ws-talk-item">
+          <div class="ws-talk-title">MRI Artifacts</div>
+          <div class="ws-talk-desc">Mathematical and physical identification of distortions, aliasing, and motion effects in real tissue.</div>
+          <span class="ws-speaker-badge">Dr. Hernán Mella · PUCV</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="ws-program-block" style="border-left-color: var(--accent);">
+      <span class="ws-block-tag" style="background: var(--accent-soft); color: var(--accent);">Block 02</span>
+      <h3>Physiology, Microstructure &amp; Brain Dynamics</h3>
+      <ul class="ws-talk-list">
+        <li class="ws-talk-item">
+          <div class="ws-talk-title">Diffusion Microstructure</div>
+          <div class="ws-talk-desc">Exploration of Diffusion Tensor Imaging (DTI), anisotropy metrics (FA, MD), and white matter tract preservation.</div>
+          <span class="ws-speaker-badge">Mg. Cristian Montalba · UC / iHEALTH</span>
+        </li>
+        <li class="ws-talk-item">
+          <div class="ws-talk-title">Functional Mapping (fMRI)</div>
+          <div class="ws-talk-desc">Neurovascular coupling, the BOLD effect, and localization of eloquent brain areas.</div>
+          <span class="ws-speaker-badge">Dra. M. Daniela Cornejo · UC</span>
+        </li>
+        <li class="ws-talk-item">
+          <div class="ws-talk-title">BOLD Modeling with PINNs</div>
+          <div class="ws-talk-desc">Introduction to Physics-Informed Neural Networks for the tumor microenvironment.</div>
+          <span class="ws-speaker-badge">Dr. David Ortiz-Puerta · UV / iHEALTH</span>
+        </li>
+        <li class="ws-talk-item">
+          <div class="ws-talk-title">Spinal Assessment via fNIRS</div>
+          <div class="ws-talk-desc">Diagnostics of neurovascular response where conventional fMRI faces limitations.</div>
+          <span class="ws-speaker-badge">Dr. A. Eblen-Zajjur · UA</span>
+        </li>
+        <li class="ws-talk-item">
+          <div class="ws-talk-title">Hemodynamics &amp; Biomechanics</div>
+          <div class="ws-talk-desc">Simulation of mechanical forces through Finite Element Modeling (FEM) and flow quantification.</div>
+          <span class="ws-speaker-badge">Dr. Julio Sotelo · USM / iHEALTH</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="ws-program-block" style="border-left-color: var(--primary);">
+      <span class="ws-block-tag" style="background: var(--primary-soft); color: var(--primary);">Block 03</span>
+      <h3>Artificial Intelligence, Radiomics &amp; Interpretability</h3>
+      <ul class="ws-talk-list">
+        <li class="ws-talk-item">
+          <div class="ws-talk-title">Introduction to Machine Learning</div>
+          <div class="ws-talk-desc">Supervised pipelines applied to medical images, vector extraction, and feature selection.</div>
+          <span class="ws-speaker-badge">Dr. Domingo Mery · UC / iHEALTH / CENIA</span>
+        </li>
+        <li class="ws-talk-item">
+          <div class="ws-talk-title">Fundamentals of Radiomics</div>
+          <div class="ws-talk-desc">Computational analysis of shape, intensity, and texture matrix descriptors (GLCM).</div>
+          <span class="ws-speaker-badge">Dra. Paola Caprile · UC / iHEALTH</span>
+        </li>
+        <li class="ws-talk-item">
+          <div class="ws-talk-title">AI in Neuro-oncology &amp; SHAP</div>
+          <div class="ws-talk-desc">Multimodal data fusion and opening the predictive "black box" using SHAP values.</div>
+          <span class="ws-speaker-badge">Dra. Pamela Franco · UNAB</span>
+        </li>
+        <li class="ws-talk-item">
+          <div class="ws-talk-title">Visual Interpretability in Neuroimaging</div>
+          <div class="ws-talk-desc">Application of spatial attribution algorithms (Grad-CAM, RISE, RELAX) in plausible heatmaps.</div>
+          <span class="ws-speaker-badge">Dr. Diego Mellado C. · UNAB / ITISB</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="ws-section-header">
+      <span class="ws-section-bar" style="background: var(--accent);"></span>
+      <h2>Poster Session &amp; Scientific Competition</h2>
+    </div>
+
+    <div class="ws-poster-box">
+      <p style="margin-top: 0;">The workshop will feature a <strong>Poster Session</strong> aimed at undergraduate and graduate students to foster academic exchange in AI and Healthcare, evaluated by a multi-institutional scientific committee.</p>
+      <div class="ws-prize-pill">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+        Best Poster Award: $100,000 CLP (domestic) or $100 USD (international) + 2nd &amp; 3rd Place Honors
+      </div>
+      <ul style="margin-bottom: 14px;">
+        <li><strong>Accepted formats:</strong> In-person (printed poster) and online (e-poster).</li>
+        <li><strong>Closing ceremony:</strong> Special participation by <strong>Dr. Liliana Jorquera</strong> (Chair of the <em>IEEE EMBS Chile Central Chapter</em>), presenting the benefits and invitations of the biomedical engineering network in the country.</li>
+      </ul>
+    </div>
+
+    <div class="ws-section-header">
+      <span class="ws-section-bar"></span>
+      <h2>Committees &amp; Organization</h2>
+    </div>
+
+    <div class="ws-grid-committees">
+      <div class="ws-committee-card" style="border-top: 4px solid var(--primary);">
+        <div>
+          <div style="color: var(--primary); font-size: 0.73rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Workshop Chair &amp; Webmaster</div>
+          <div style="font-size: 1.1rem; font-weight: 700; color: var(--heading-match); margin-top: 4px;">Dra. Pamela Franco</div>
+          <div style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">UNAB</div>
+        </div>
+        <p style="margin: 12px 0 0; font-size: 0.82rem; color: var(--text-body); border-top: 1px dashed var(--border-color); padding-top: 10px;">International endorsements management, strategic direction, and web platform.</p>
+      </div>
+      <div class="ws-committee-card" style="border-top: 4px solid var(--secondary);">
+        <div>
+          <div style="color: var(--secondary); font-size: 0.73rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em; margin-bottom: 8px;">Scientific Committee</div>
+          <ul style="margin: 0; padding-left: 16px; font-size: 0.9rem; color: var(--heading-match); line-height: 1.55;">
+            <li><strong>Mg. Cristian Montalba</strong> <span style="font-size: 0.7rem; background: var(--secondary-soft); color: var(--secondary); padding: 1px 6px; border-radius: 4px; font-weight: 700;">Chair</span> <span style="color: var(--text-muted); font-size: 0.82rem;">· UC</span></li>
+            <li><strong>Dra. M. Daniela Cornejo</strong> <span style="color: var(--text-muted); font-size: 0.82rem;">· UC</span></li>
+            <li><strong>Dr. Ignacio Espinoza</strong> <span style="color: var(--text-muted); font-size: 0.82rem;">· UC</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ws-committee-card" style="border-top: 4px solid var(--accent);">
+        <div>
+          <div style="color: var(--accent); font-size: 0.73rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">3D Design &amp; Manufacturing</div>
+          <div style="font-size: 1.1rem; font-weight: 700; color: var(--heading-match); margin-top: 4px;">Manuel Chapa, PhD(c)</div>
+          <div style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">UC</div>
+        </div>
+        <p style="margin: 12px 0 0; font-size: 0.82rem; color: var(--text-body); border-top: 1px dashed var(--border-color); padding-top: 10px;">Design and 3D printing of trophies for the Scientific Poster Competition.</p>
+      </div>
+    </div>
+
+    <div class="ws-section-header">
+      <span class="ws-section-bar" style="background: var(--secondary);"></span>
+      <h2>International Alliance &amp; Integration</h2>
+    </div>
+
+    <div class="ws-callout-ismrt">
+      <strong>Official International Endorsement:</strong> This Workshop is officially endorsed by the <strong>ISMRT</strong> (<em>International Society for Magnetic Resonance Technicians</em>), approved by its Executive Committee during the annual meeting in Cape Town, South Africa.
+    </div>
+
+    <p>This activity is presented within the framework of <strong>REBECCA-IA</strong>, an initiative funded by the Ibero-American Program of Science and Technology for Development (<strong>CYTED</strong>) and led by the <a href="https://www.itm.edu.co" target="_blank" rel="noopener noreferrer">Instituto Tecnológico Metropolitano (ITM)</a>.</p>
+
+    <h3 class="ws-collab-heading">Institutions &amp; Collaborators</h3>
+
+    <div class="ws-logo-grid">
+      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/unab.png" alt="UNAB" /></div>
+      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/uc.png" alt="UC" /></div>
+      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/falp.png" alt="FALP" /></div>
+      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/ISMRT.png" alt="ISMRT" /></div>
+      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/ieee-embs.png" alt="IEEE EMBS" /></div>
+      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/iHEALTH.png" alt="iHEALTH" /></div>
+      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/guerbet.jpg" alt="Guerbet" /></div>
+      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/rebeccaia.jpg" alt="REBECCA-IA" style="border-radius: 6px;" /></div>
+    </div>
+
+    <div class="ws-footer-grant">
+      <strong>Endowment R&amp;D Project:</strong> Clinical Research for Health (DI-07-25/ICS)
+    </div>
+
+  </div>
+
+  <!-- TAB 2: TALKS -->
+  <div id="tab-charlas" class="ws-tab-panel">
+    {% assign p_charlas = site.pages | where: "permalink", "/en/charlas/" | first %}
+    {% if p_charlas %}
+      {{ p_charlas.content }}
+    {% else %}
+      <p>Talks page not found.</p>
+    {% endif %}
+  </div>
+
+  <!-- TAB 3: HANDS-ON -->
+  <div id="tab-handson" class="ws-tab-panel">
+    <div class="ws-section-header" style="margin-top: 0;">
+      <span class="ws-section-bar" style="background: var(--accent);"></span>
+      <h2>Hands-on</h2>
+    </div>
+    <div class="ws-program-block" style="border-left-color: var(--accent);">
+      {% assign handson_page = site.pages | where: "url", "/en/hands-on/" | first %}
+      {% if handson_page %}
+        {{ handson_page.content }}
+      {% else %}
+        <p style="margin: 0;">Interactive Python hands-on sessions on multimodal neuroimaging and interpretability.</p>
+      {% endif %}
+    </div>
+  </div>
+
+  <!-- TAB 4: ABSTRACTS -->
+  <div id="tab-resumenes" class="ws-tab-panel">
+    {% assign p_resumenes = site.pages | where: "permalink", "/en/resumenes/" | first %}
+    {% if p_resumenes %}
+      {{ p_resumenes.content }}
+    {% else %}
+      <p>Abstracts page not found.</p>
+    {% endif %}
+  </div>
+
+  <!-- TAB 5: SPONSORS -->
+  <div id="tab-apoyos" class="ws-tab-panel">
+    {% assign p_apoyos = site.pages | where: "permalink", "/en/apoyos/" | first %}
+    {% if p_apoyos %}
+      {{ p_apoyos.content }}
+    {% else %}
+      <p>Sponsors page not found.</p>
+    {% endif %}
+  </div>
+
+  <!-- TAB 6: FAQ -->
+  <div id="tab-faq" class="ws-tab-panel">
+    {% assign p_faq = site.pages | where: "permalink", "/en/faq/" | first %}
+    {% if p_faq %}
+      {{ p_faq.content }}
+    {% else %}
+      <p>FAQ page not found.</p>
+    {% endif %}
+  </div>
+
+  <!-- TAB 7: GALLERY -->
+  <div id="tab-galeria" class="ws-tab-panel">
+    {% assign p_galeria = site.pages | where: "permalink", "/en/galeria/" | first %}
+    {% if p_galeria %}
+      {{ p_galeria.content }}
+    {% else %}
+      <p>Gallery page not found.</p>
+    {% endif %}
+  </div>
+
+</div>
+
+{::nomarkdown}
+<script>
+window.EVENTO_2026_IMAGES = [
+  {% for file in site.static_files %}
+    {% if file.path contains '/assets/img/evento-2026/' %}
+      {% assign ext = file.extname | downcase %}
+      {% if ext == '.jpg' or ext == '.jpeg' or ext == '.png' or ext == '.webp' %}
+        "{{ file.path | relative_url }}",
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+];
+
+document.addEventListener("DOMContentLoaded", function() {
+  var buttons = document.querySelectorAll(".ws-tab-btn");
+  var panels = document.querySelectorAll(".ws-tab-panel");
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener("click", function() {
+      var targetId = this.getAttribute("data-tab");
+      for (var j = 0; j < panels.length; j++) {
+        panels[j].classList.remove("active");
+      }
+      for (var k = 0; k < buttons.length; k++) {
+        buttons[k].classList.remove("active");
+      }
+      var target = document.getElementById(targetId);
+      if (target) {
+        target.classList.add("active");
+      }
+      this.classList.add("active");
+    });
+  }
+});
+</script>
+{:/nomarkdown}

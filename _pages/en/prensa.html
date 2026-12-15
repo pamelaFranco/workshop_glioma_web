@@ -1,0 +1,186 @@
+---
+layout: archive
+title: "Press"
+permalink: /en/prensa/
+lang: en
+author_profile: true
+---
+
+<style>
+  /* News and publication cards */
+  .news-card {
+    background: #ffffff;
+    border: 1px solid #e1e4e8;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .news-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.06);
+  }
+
+  .news-logo-wrapper {
+    flex: 0 0 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .news-logo-wrapper img {
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+  }
+
+  .news-content {
+    flex: 1;
+    line-height: 1.6;
+    color: #333333;
+    font-size: 0.95rem;
+  }
+
+  /* Short press release boxes */
+  .press-release {
+    background-color: #f8f9fa;
+    border-left: 4px solid #A63737;
+    padding: 16px 20px;
+    border-radius: 0 8px 8px 0;
+    margin: 20px 0;
+    line-height: 1.6;
+  }
+
+  /* Instagram section header */
+  .ig-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 35px;
+    margin-bottom: 15px;
+  }
+  .ig-section-header h2 {
+    margin: 0;
+  }
+  .ig-follow-link {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #A63737;
+    text-decoration: none;
+  }
+  .ig-follow-link:hover {
+    text-decoration: underline;
+  }
+
+  /* Collapsible block (FAQ/Game) */
+  details.faq-accordion {
+    background: #111111;
+    border: 1px solid #333;
+    border-radius: 8px;
+    margin-top: 30px;
+    padding: 12px 16px;
+    color: #ffffff;
+  }
+  details.faq-accordion summary {
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    color: #A63737;
+    outline: none;
+    padding: 4px 0;
+  }
+  #game-container {
+    width: 100%;
+    max-width: 480px;
+    margin: 15px auto 0 auto;
+    text-align: center;
+  }
+
+  /* Mobile responsiveness */
+  @media (max-width: 600px) {
+    .news-card {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+    }
+    .news-logo-wrapper {
+      flex: initial;
+    }
+  }
+</style>
+
+<h2>Press Releases &amp; Publications</h2>
+
+<!-- ISMRT News -->
+<div class="news-card">
+  <div class="news-logo-wrapper">
+    <a href="https://www.ismrm.org/ismrt/endorsed-events/" target="_blank" rel="noopener noreferrer" style="border-bottom: none;">
+      <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/ISMRT.png" alt="ISMRT Logo" />
+    </a>
+  </div>
+  <div class="news-content">
+    <strong>ISMRT International:</strong> The workshop has been added to the official directory of <a href="https://www.ismrm.org/ismrt/endorsed-events/" target="_blank" rel="noopener noreferrer"><strong>featured international events endorsed by ISMRT</strong></a> (<em>International Society for Magnetic Resonance Technicians</em>).
+  </div>
+</div>
+
+<!-- CYTED / REBECCA-IA News -->
+<div class="news-card">
+  <div class="news-logo-wrapper">
+    <a href="https://www.cyted.org/eventos.php?idm=251&id_rede=590" target="_blank" rel="noopener noreferrer" style="border-bottom: none;">
+      <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/rebeccaia.jpg" alt="REBECCA-IA Logo" />
+    </a>
+  </div>
+  <div class="news-content">
+    <strong>CYTED / REBECCA-IA:</strong> The event is part of the <a href="https://www.cyted.org/conteudo.php?idevento=6234&id_rede=590" target="_blank" rel="noopener noreferrer"><strong>public event agenda of REBECCA-IA</strong></a> within the Ibero-American Program of Science and Technology for Development.
+  </div>
+</div>
+
+<!-- iHealth News -->
+<div class="news-card">
+  <div class="news-logo-wrapper">
+    <a href="https://i-health.cl/events/workshop-interpretable-ai-in-neuro-oncology" target="_blank" rel="noopener noreferrer" style="border-bottom: none;">
+      <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/iHEALTH.png" alt="iHealth Logo" />
+    </a>
+  </div>
+  <div class="news-content">
+    <strong>iHealth:</strong> The event is featured on the agenda of the <a href="https://i-health.cl/events/workshop-interpretable-ai-in-neuro-oncology" target="_blank" rel="noopener noreferrer"><strong>Millennium Institute iHealth</strong></a> as a specialized workshop on interpretable Artificial Intelligence applied to neuro-oncology.
+  </div>
+</div>
+
+<!-- Year of the Brain 2026 Announcement -->
+<div class="press-release">
+  <p style="margin: 0;"><strong>Year of the Brain 2026:</strong> The academic program of this workshop is an official part of the <strong>Year of the Brain 2026</strong> catalog. You can check the official course listing on the <a href="https://xn--aodelcerebro-9gb.minciencia.gob.cl/curso/ia-interpretable-en-neurooncologia-decodificando-la-severidad-tumoral-mediante-resonancia-multimodal/" target="_blank" rel="noopener noreferrer">platform of the Ministry of Science, Technology, Knowledge and Innovation</a>.</p>
+</div>
+
+<!-- Automated Instagram Section -->
+<div class="ig-section-header">
+  <h2>Latest Instagram Posts</h2>
+  <a class="ig-follow-link" href="https://www.instagram.com/neuro_artint/" target="_blank" rel="noopener noreferrer">View profile @neuro_artint →</a>
+</div>
+
+<div id="behold-wrapper" style="width: 100%; min-height: 320px; display: block; clear: both;">
+  <behold-widget feed-id="WyvDvIsYkO3DNjuCcxB8"></behold-widget>
+</div>
+
+<script>
+  (() => {
+    if (window.__bhldScript) return;
+    window.__bhldScript = true;
+    const d = document, s = d.createElement("script");
+    s.type = "module";
+    s.src = "https://w.behold.so/widget.js";
+    s.onerror = () => {
+      document.getElementById("behold-wrapper").innerHTML =
+        '<p style="color:#666; font-size:0.9rem;">Could not load the feed (possible ad-blocker or network restriction). <a href="https://www.instagram.com/neuro_artint/" target="_blank" rel="noopener noreferrer">View on Instagram</a>.</p>';
+    };
+    d.head.append(s);
+  })();
+</script>

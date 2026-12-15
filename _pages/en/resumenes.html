@@ -1,0 +1,500 @@
+---
+layout: archive
+title: "Abstracts"
+permalink: /en/resumenes/
+lang: en
+author_profile: true
+---
+
+<style>
+.resumenes-page {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #334155;
+  line-height: 1.6;
+}
+
+.resumenes-intro {
+  font-size: 1.05rem;
+  color: #475569;
+  margin-bottom: 24px;
+}
+
+/* Call Status Banner */
+.status-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: linear-gradient(135deg, #faf8ff 0%, #f3effb 100%);
+  border: 1px solid #d8b4fe;
+  border-left: 5px solid #402C7C;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin: 24px 0 36px 0;
+  box-shadow: 0 2px 8px rgba(64, 44, 124, 0.06);
+}
+
+.status-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background-color: #ede9fe;
+  color: #402C7C;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Section Headers */
+.step-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 36px 0 10px 0;
+}
+
+.step-badge {
+  background-color: #ede9fe;
+  color: #402C7C;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  text-transform: uppercase;
+}
+
+.step-title {
+  margin: 0 !important;
+  font-size: 1.25rem;
+  color: #1e293b;
+}
+
+/* Grid & Cards */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin: 20px 0 32px 0;
+}
+
+/* 2-Column Grid (2x2) for Selected Works and Committee */
+.two-col-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: 20px 0 32px 0;
+}
+
+@media (max-width: 768px) {
+  .two-col-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Selected Works Cards */
+.poster-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #402C7C;
+  border-radius: 12px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.poster-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px -6px rgba(64, 44, 124, 0.12);
+}
+
+.poster-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #402C7C;
+  background: #ede9fe;
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.poster-title {
+  margin: 0 0 10px 0 !important;
+  font-size: 1.05rem;
+  color: #1e293b;
+  line-height: 1.35;
+}
+
+.poster-authors {
+  font-size: 0.86rem;
+  color: #475569;
+  margin-bottom: 10px;
+  line-height: 1.45;
+}
+
+.poster-affiliations {
+  font-size: 0.78rem;
+  color: #64748b;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 10px;
+  margin-top: auto;
+}
+
+.coi-note {
+  margin-top: 8px;
+  padding: 6px 10px;
+  background: #f8fafc;
+  border-left: 2.5px solid #94a3b8;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  color: #475569;
+  line-height: 1.4;
+}
+
+/* Template Cards */
+.template-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.template-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.1);
+}
+
+.template-card.word-card:hover { border-color: #2b579a; }
+.template-card.latex-card:hover { border-color: #0d9488; }
+
+.card-icon-box {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.word-icon { background: #eff6ff; color: #2b579a; }
+.latex-icon { background: #f0fdfa; color: #0d9488; }
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none !important;
+  font-weight: 600;
+  font-size: 0.88rem;
+  transition: all 0.2s ease;
+}
+
+.btn-word {
+  color: #2b579a !important;
+  background: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+}
+.btn-word:hover {
+  background: #2b579a;
+  border-color: #2b579a;
+  color: #ffffff !important;
+}
+
+.btn-latex {
+  color: #0f766e !important;
+  background: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+}
+.btn-latex:hover {
+  background: #0d9488;
+  border-color: #0d9488;
+  color: #ffffff !important;
+}
+
+/* Committee Cards */
+.committee-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 3px solid #402C7C;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+.committee-role {
+  margin: 0 0 14px 0;
+  color: #402C7C;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+}
+
+.member-item {
+  margin-bottom: 10px;
+  font-size: 0.93rem;
+  color: #1e293b;
+}
+.member-item:last-child { margin-bottom: 0; }
+
+.inst-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: #f1f5f9;
+  color: #475569;
+  padding: 1px 7px;
+  border-radius: 4px;
+  margin-left: 4px;
+}
+
+.chair-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: #ede9fe;
+  color: #402C7C;
+  padding: 1px 7px;
+  border-radius: 4px;
+  margin-left: 4px;
+}
+
+/* Collapsible 3D Viewer */
+.viewer-3d-details {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  margin: 28px 0;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.viewer-3d-summary {
+  padding: 16px 20px;
+  font-weight: 600;
+  color: #1e293b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8fafc;
+  user-select: none;
+  transition: background 0.2s ease;
+}
+
+.viewer-3d-summary:hover {
+  background: #f1f5f9;
+}
+
+.viewer-3d-pill {
+  font-size: 0.75rem;
+  background: #402C7C;
+  color: #ffffff;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+</style>
+
+<div class="resumenes-page">
+
+  <h2>Abstracts &amp; Poster Session</h2>
+  <p class="resumenes-intro">Selected research on medical image processing, Machine Learning / Deep Learning, and clinical applications in neuro-oncology.</p>
+
+  <!-- Status Banner -->
+  <div class="status-banner">
+    <div class="status-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+    </div>
+    <div>
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: #402C7C; font-weight: 700;">Call Closed · Confirmed Program</div>
+      <div style="font-size: 0.96rem; color: #1e293b; font-weight: 600;">Poster presentation: December 10, 2026 — Universidad Andrés Bello, Santiago</div>
+    </div>
+  </div>
+
+  <!-- Main Section: Selected Works -->
+  <div class="step-header">
+    <span class="step-badge">2026 Selection</span>
+    <h3 class="step-title">Selected Works</h3>
+  </div>
+  <p style="margin-top: 0; color: #64748b; font-size: 0.95rem;">Explore the research works evaluated and accepted by the workshop's Scientific Committee:</p>
+
+  <div class="two-col-grid">
+    
+    <!-- Work 1 -->
+    <div class="poster-card">
+      <div>
+        <span class="poster-tag">Poster 01 · Multimodal DL</span>
+        <h4 class="poster-title">Multimodal Treatment Response Stratification in Diffuse Gliomas Using a Late-Fusion Deep Neural Network</h4>
+        <div class="poster-authors">
+          <strong>Ana Pérez-Martín</strong>, María Y. Martín Moreira, Javier Hermoso-Gil, Alejandro Alonso-Puig, O. Casanova-Carvajal
+        </div>
+      </div>
+      <div class="poster-affiliations">
+        UNED · Universidad Alfonso X El Sabio · Universidad Politécnica de Madrid (Spain)
+      </div>
+    </div>
+
+    <!-- Work 2 -->
+    <div class="poster-card">
+      <div>
+        <span class="poster-tag">Poster 02 · Connectomics &amp; SHAP</span>
+        <h4 class="poster-title">¿Qué mide realmente una centralidad multicapa estructura-función? Auditoría exploratoria dMRI + fMRI en 25 pacientes con tumor cerebral y 11 controles</h4>
+        <div class="poster-authors">
+          <strong>Matías Alonso Fernández Gómez</strong>
+        </div>
+      </div>
+      <div class="poster-affiliations">
+        Universidad Andrés Bello (Chile)
+      </div>
+    </div>
+
+    <!-- Work 3 -->
+    <div class="poster-card">
+      <div>
+        <span class="poster-tag">Poster 03 · Low-Field fMRI</span>
+        <h4 class="poster-title">Activation Detection and Hemodynamic Response Function Estimation in Low-Field (0.55 T) Task fMRI: A Preliminary Comparison with 1.5 T</h4>
+        <div class="poster-authors">
+          <strong>Matías Ávila</strong>, Fernando Ramírez, Ignacio Celis, Cristian Montalba, Cristián Tejos, Marcelo E. Andía, Stéren Chabert
+        </div>
+      </div>
+      <div class="poster-affiliations">
+        Universidad de Valparaíso · Pontificia Universidad Católica de Chile · Millennium Institute iHEALTH
+      </div>
+    </div>
+
+    <!-- Work 4 -->
+    <div class="poster-card">
+      <div>
+        <span class="poster-tag">Poster 04 · Segmentation</span>
+        <h4 class="poster-title">Segmentación de gliomas a partir de RM T1w sin contraste: validación frente a anotaciones de radiólogo</h4>
+        <div class="poster-authors">
+          <strong>Francisco Puente</strong>, Juan Miguel Muñoz, Ana María Salas, Cristian Montalba, Ignacio Espinoza, Pamela A. Franco Leiva, M. Daniela Cornejo
+        </div>
+      </div>
+      <div class="poster-affiliations">
+        Pontificia Universidad Católica de Chile
+        <div class="coi-note">
+          <strong>Transparency Statement:</strong> Due to a declared conflict of interest by the standing Scientific Committee, this abstract was independently evaluated by an ad hoc review panel (ITISB–UNAB / CTE–UNAB).
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 40px 0;">
+
+  <!-- Scientific Committee & Coordination -->
+  <h3 style="color: #1e293b; margin-bottom: 6px;">Scientific Committee &amp; Coordination</h3>
+  <p style="font-size: 0.95rem; color: #64748b; margin-top: 0; margin-bottom: 22px;">The selected works were evaluated by the scientific committee, the ad hoc review panel, and the workshop leadership:</p>
+
+  <div class="two-col-grid">
+    <!-- Scientific Committee -->
+    <div class="committee-card">
+      <h4 class="committee-role">Scientific Committee</h4>
+      <div class="member-item">
+        <strong>Mg. Cristian Montalba</strong> <span class="chair-badge">Chair</span> <span class="inst-badge">UC</span>
+      </div>
+      <div class="member-item">
+        <strong>Dra. M. Daniela Cornejo</strong> <span class="inst-badge">UC</span>
+      </div>
+      <div class="member-item">
+        <strong>Dr. Ignacio Espinoza</strong> <span class="inst-badge">UC</span>
+      </div>
+    </div>
+
+    <!-- Ad Hoc Review Panel (Conflict of Interest) -->
+    <div class="committee-card" style="border-top-color: #0d9488;">
+      <h4 class="committee-role" style="color: #0f766e;">Ad Hoc Review Panel (COI)</h4>
+      <div class="member-item">
+        <strong>Dr. Diego Mellado</strong> <span class="inst-badge">ITISB-UNAB</span>
+      </div>
+      <div class="member-item">
+        <strong>Dr. Diego Rojas</strong> <span class="inst-badge">CTE-UNAB</span>
+      </div>
+      <div class="member-item">
+        <strong>Dra. Catalina González</strong> <span class="inst-badge">CTE-UNAB</span>
+      </div>
+      <p style="margin: 12px 0 0 0; font-size: 0.82rem; color: #64748b; line-height: 1.45;">
+        Independent evaluation of Poster 04 following a conflict of interest declaration by standing committee members.
+      </p>
+    </div>
+
+    <!-- Workshop Leadership -->
+    <div class="committee-card">
+      <h4 class="committee-role">Workshop Leadership</h4>
+      <div class="member-item">
+        <strong>Dra. Pamela Franco</strong> <span class="chair-badge">Chair</span> <span class="inst-badge">UNAB</span>
+      </div>
+      <p style="margin: 12px 0 0 0; font-size: 0.84rem; color: #64748b; line-height: 1.45;">
+        General coordination and academic program of the Workshop on Interpretable AI &amp; Neuro-Oncology.
+      </p>
+    </div>
+
+    <!-- 3D Award Design -->
+    <div class="committee-card">
+      <h4 class="committee-role">3D Award Design</h4>
+      <div class="member-item">
+        <strong>Manuel Chapa</strong> <span class="inst-badge">UC</span>
+        <div style="font-size: 0.82rem; color: #64748b;">PhD Candidate</div>
+      </div>
+      <p style="margin: 10px 0 0 0; font-size: 0.84rem; color: #64748b; line-height: 1.45;">
+        Design and additive manufacturing of trophies for the poster competition.
+      </p>
+    </div>
+  </div>
+
+
+  <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 40px 0;">
+
+  <!-- Template Archive (Reference) -->
+  <div class="step-header">
+    <span class="step-badge">Archive</span>
+    <h3 class="step-title">Reference Templates</h3>
+  </div>
+  <p style="margin-top: 0; color: #64748b; font-size: 0.95rem;">Official formats used during the submission process:</p>
+
+  <div class="cards-grid">
+    <!-- Option A: Word -->
+    <div class="template-card word-card">
+      <div>
+        <div class="card-icon-box word-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+        </div>
+        <h4 style="margin: 0 0 6px 0; color: #1e293b; font-size: 1.08rem;">Microsoft Word Format</h4>
+        <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 22px; line-height: 1.45;"><code>.docx</code> document with preconfigured margins and styles.</p>
+      </div>
+      <a href="https://docs.google.com/document/d/1190HBUgn2zWm8GyvswGrgzw2nrgt1yDC/edit?usp=drive_link&ouid=100388382858978154255&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="btn-outline btn-word">
+        View template (.docx)
+      </a>
+    </div>
+
+    <!-- Option B: LaTeX -->
+    <div class="template-card latex-card">
+      <div>
+        <div class="card-icon-box latex-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+        </div>
+        <h4 style="margin: 0 0 6px 0; color: #1e293b; font-size: 1.08rem;">LaTeX Format</h4>
+        <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 22px; line-height: 1.45;">Source files (<code>.tex</code>) and resources for Overleaf or local compilation.</p>
+      </div>
+      <a href="https://github.com/pamelaFranco/workshop_glioma/blob/main/Formato%20Abstract/Formato_Resumen___Workshop_IA_Interpretable_Neurooncologia.zip" target="_blank" rel="noopener noreferrer" class="btn-outline btn-latex">
+        View on GitHub (.zip)
+      </a>
+    </div>
+  </div>
+
+</div>

@@ -1,0 +1,435 @@
+---
+layout: archive
+title: "Sponsors & Support"
+permalink: /en/apoyos/
+lang: en
+author_profile: true
+---
+
+<style>
+  .apoyos-container {
+    --primary-accent: #A63737;
+    --secondary-accent: #1e40af;
+    --text-main: #1e293b;
+    --text-muted: #475569;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f8fafc;
+    --border-color: #e2e8f0;
+    color: var(--text-main);
+    font-size: 0.96rem;
+    line-height: 1.65;
+  }
+
+  /* Section headers */
+  .apoyos-section {
+    margin-bottom: 2.75rem;
+  }
+  .apoyos-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 1.25rem 0;
+    padding-bottom: 0.65rem;
+    border-bottom: 2px solid var(--border-color);
+    position: relative;
+  }
+  .apoyos-heading::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 64px;
+    height: 2px;
+    background-color: var(--primary-accent);
+  }
+  .apoyos-sub {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 1.5rem 0 0.75rem 0;
+  }
+
+  /* Featured card (REBECCA-IA Alliance) */
+  .featured-alliance {
+    background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+    border: 1px solid var(--border-color);
+    border-top: 4px solid var(--primary-accent);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+  }
+  .featured-top {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 18px;
+  }
+  .featured-logo {
+    flex: 0 0 190px;
+    background: #ffffff;
+    border: 1px solid #f1f5f9;
+    border-radius: 10px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  }
+  .featured-logo img {
+    width: 100%;
+    max-width: 170px;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+  }
+  .inst-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .inst-pill {
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.88rem;
+  }
+  .inst-pill strong {
+    display: block;
+    color: #0f172a;
+    margin-bottom: 2px;
+  }
+  .inst-pill span {
+    color: var(--text-muted);
+    font-size: 0.82rem;
+  }
+
+  /* Support / sponsor cards */
+  .support-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 22px 24px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.02);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .support-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+    border-color: #cbd5e1;
+  }
+  .support-logo-wrapper {
+    flex: 0 0 175px;
+    height: 105px;
+    background: #ffffff;
+    border: 1px solid #f1f5f9;
+    border-radius: 10px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .support-logo-wrapper a {
+    border-bottom: none !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+  }
+  .support-logo-wrapper img {
+    max-width: 155px;
+    max-height: 82px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+  }
+  .support-content {
+    flex: 1;
+    color: var(--text-main);
+    font-size: 0.94rem;
+  }
+  .support-content p {
+    margin: 0 0 10px 0;
+  }
+  .support-content p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Info callout boxes (Funding & Language) */
+  .callout-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 22px;
+    border-radius: 10px;
+    margin: 16px 0;
+  }
+  .callout-icon {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+  .callout-funding {
+    background-color: #fdf8f8;
+    border: 1px solid #f3d8d8;
+    border-left: 4px solid var(--primary-accent);
+  }
+  .callout-funding .callout-icon {
+    background-color: #fae6e6;
+    color: var(--primary-accent);
+  }
+  .project-badge {
+    display: inline-block;
+    background: #ffffff;
+    border: 1px solid #e2c2c2;
+    color: var(--primary-accent);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 5px;
+  }
+  .callout-language {
+    background-color: #f4f7fb;
+    border: 1px solid #dbe5f1;
+    border-left: 4px solid var(--secondary-accent);
+    font-size: 0.92rem;
+  }
+  .callout-language .callout-icon {
+    background-color: #e0eaf8;
+    color: var(--secondary-accent);
+  }
+
+  /* Contact channels grid */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .contact-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 16px 18px;
+    text-decoration: none !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .contact-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--primary-accent) !important;
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+  }
+  .contact-card-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #0f172a;
+  }
+  .contact-card-header svg {
+    color: var(--primary-accent);
+    flex-shrink: 0;
+  }
+  .contact-card-desc {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+  }
+  .contact-card-link {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--primary-accent);
+    margin-top: auto;
+    padding-top: 4px;
+  }
+
+  /* Responsiveness */
+  @media (max-width: 640px) {
+    .featured-top,
+    .support-card {
+      flex-direction: column;
+      text-align: center;
+      gap: 16px;
+    }
+    .featured-logo,
+    .support-logo-wrapper {
+      flex: initial;
+      width: 100%;
+      max-width: 220px;
+    }
+    .callout-box {
+      flex-direction: column;
+      gap: 12px;
+    }
+  }
+</style>
+
+<div class="apoyos-container">
+
+  <!-- SECTION 1: ALLIANCE -->
+  <section class="apoyos-section">
+    <h2 class="apoyos-heading">International Alliance and Integration</h2>
+    <div class="featured-alliance">
+      <div class="featured-top">
+        <div class="featured-logo">
+          <a href="https://www.itm.edu.co" target="_blank" rel="noopener noreferrer" style="border-bottom: none;">
+            <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/rebeccaia.jpg" alt="REBECCA-IA Logo" />
+          </a>
+        </div>
+        <div>
+          <p style="margin-top: 0;">This workshop is presented within the framework of <strong>REBECCA-IA</strong>, an initiative funded by the Ibero-American Program of Science and Technology for Development (CYTED) and led by the <a href="https://www.itm.edu.co" target="_blank" rel="noopener noreferrer">Instituto Tecnológico Metropolitano (ITM)</a>.</p>
+          <p style="margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem;">Participating international institutions from the <strong>REBECCA-IA</strong> network:</p>
+        </div>
+      </div>
+      <div class="inst-grid">
+        <div class="inst-pill">
+          <strong>Institución Universitaria ITM</strong>
+          <span>Medellín, Colombia</span>
+        </div>
+        <div class="inst-pill">
+          <strong>Univ. Militar Nueva Granada</strong>
+          <span>Bogotá, Colombia</span>
+        </div>
+        <div class="inst-pill">
+          <strong>Universidad de Zacatecas</strong>
+          <span>Zacatecas, Mexico</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: NATIONAL RECOGNITION -->
+  <section class="apoyos-section">
+    <h2 class="apoyos-heading">National Recognition</h2>
+    <div class="support-card">
+      <div class="support-logo-wrapper">
+        <a href="https://i-health.cl/" target="_blank" rel="noopener noreferrer">
+          <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/iHEALTH.png" alt="iHEALTH Logo" />
+        </a>
+      </div>
+      <div class="support-content">
+        <p>We gratefully acknowledge the valuable support of <strong>iHEALTH</strong> (<em>Millennium Institute for Intelligent Healthcare Engineering</em>), a center of excellence dedicated to technological development and innovation for health, driving interdisciplinary research and the advancement of medical image analysis.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: INTERNATIONAL RECOGNITION -->
+  <section class="apoyos-section">
+    <h2 class="apoyos-heading">International Recognition</h2>
+
+    <div class="support-card">
+      <div class="support-logo-wrapper">
+        <a href="https://www.ismrm.org/ismrt/" target="_blank" rel="noopener noreferrer">
+          <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/ISMRT.png" alt="ISMRT Logo" />
+        </a>
+      </div>
+      <div class="support-content">
+        <p>This workshop and its virtual laboratory environment have received the <strong>official Endorsement of the ISMRT</strong> (<em>International Society for Magnetic Resonance Technicians</em>), ratified by its Executive Board during the annual meeting in Cape Town, South Africa, 2026.</p>
+        <p>To learn more about the division and its international guidelines, please visit the official <a href="https://www.ismrm.org/ismrt/" target="_blank" rel="noopener noreferrer"><strong>ISMRT International</strong></a> website.</p>
+      </div>
+    </div>
+
+    <div class="support-card">
+      <div class="support-logo-wrapper">
+        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/ieee-embs.png" alt="IEEE EMBS Logo" />
+      </div>
+      <div class="support-content">
+        <p>Furthermore, this initiative counts on the valuable <strong>technical and academic endorsement of the EMBS Chapter</strong> (<em>Engineering in Medicine and Biology Society</em>) of the <strong>IEEE</strong>, strengthening the development and outreach of biomedical engineering and artificial intelligence in healthcare.</p>
+      </div>
+    </div>
+
+    <div class="support-card">
+      <div class="support-logo-wrapper">
+        <a href="https://www.guerbet.com" target="_blank" rel="noopener noreferrer">
+          <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/guerbet.jpg" alt="Guerbet Logo" />
+        </a>
+      </div>
+      <div class="support-content">
+        <p>We also thank <strong>Guerbet</strong>, a global leader in medical imaging solutions and contrast media, for their outstanding <strong>support and collaboration</strong>, whose commitment actively contributes to the success of this training and educational space in advanced neuroradiology.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: ACKNOWLEDGMENTS -->
+  <section class="apoyos-section">
+    <h2 class="apoyos-heading">Acknowledgments</h2>
+    <div class="callout-box callout-funding">
+      <div class="callout-icon" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+      </div>
+      <div>
+        <p style="margin: 0;">This work was funded by the Health R&amp;D Endowment Competition of <strong>Universidad Andrés Bello (UNAB) 2025</strong>, project <span class="project-badge">DI-07-25/ICS</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: CONTACT & INTERNATIONALIZATION -->
+  <section class="apoyos-section" style="margin-bottom: 1rem;">
+    <h2 class="apoyos-heading">Contact, Support, and Internationalization</h2>
+
+    <h3 class="apoyos-sub">Contact and Technical Support</h3>
+    <p style="margin-top: 0;">If you have academic questions, registration inquiries, or experience technical issues when running the Google Colab notebooks or executing the code locally, you can reach us through the following channels:</p>
+
+    <div class="contact-grid">
+      <a class="contact-card" href="https://github.com/pamelaFranco/workshop_glioma/issues" target="_blank" rel="noopener noreferrer">
+        <div class="contact-card-header">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          <span>Report an Issue</span>
+        </div>
+        <span class="contact-card-desc">Open an Issue detailing code or runtime errors in the notebooks.</span>
+        <span class="contact-card-link">GitHub Issues &rarr;</span>
+      </a>
+
+      <a class="contact-card" href="mailto:neurooncologia.ia@gmail.com">
+        <div class="contact-card-header">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>General Inquiries</span>
+        </div>
+        <span class="contact-card-desc">Email us directly for academic or registration questions.</span>
+        <span class="contact-card-link">neurooncologia.ia@gmail.com</span>
+      </a>
+
+      <a class="contact-card" href="https://www.instagram.com/neuro_artint/" target="_blank" rel="noopener noreferrer">
+        <div class="contact-card-header">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          <span>Community</span>
+        </div>
+        <span class="contact-card-desc">Follow us and send direct messages for workshop updates.</span>
+        <span class="contact-card-link">@neuro_artint &rarr;</span>
+      </a>
+    </div>
+
+    <h3 class="apoyos-sub" style="margin-top: 2rem;">Language</h3>
+    <div class="callout-box callout-language">
+      <div class="callout-icon" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </div>
+      <div>
+        <p style="margin-top: 0; margin-bottom: 8px;"><em>The materials, documentation, and interactive notebooks in this repository are originally written in <strong>Spanish</strong> to support the local Latin American neuro-oncology and medical physics community.</em></p>
+        <p style="margin-bottom: 0;"><strong>Non-Spanish speakers:</strong> You can easily run and translate the Google Colab notebooks using standard browser translation extensions. The underlying Python code and medical imaging libraries (PyRadiomics, NiLearn, DIPY) follow international standards.</p>
+      </div>
+    </div>
+  </section>
+
+</div>

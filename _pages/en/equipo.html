@@ -1,0 +1,650 @@
+---
+layout: archive
+permalink: /en/equipo/
+title: "Team"
+lang: en
+excerpt: "Interdisciplinary research and organizing team of the Glioma Workshop (UNAB - UC)."
+author_profile: true
+---
+
+<style>
+    .team-container {
+        max-width: 960px;
+        margin: 20px auto 50px auto;
+        padding: 0 16px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #2d3748;
+    }
+
+    .team-title {
+        font-size: 1.9rem;
+        color: #1a365d;
+        font-weight: 700;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 12px;
+    }
+
+    /* Institutional logos bar */
+    .institutions-bar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 36px;
+        background-color: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 16px 24px;
+        margin-bottom: 24px;
+    }
+
+    .institutions-label {
+        font-size: 0.8rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        color: #64748b;
+        width: 100%;
+        text-align: center;
+        margin-bottom: -16px;
+    }
+
+    .logo-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .logo-item img {
+        height: 58px;
+        width: auto;
+        max-width: 180px;
+        object-fit: contain;
+        transition: transform 0.2s ease;
+    }
+
+    .logo-item img:hover {
+        transform: scale(1.04);
+    }
+
+    /* Quick category navigation bar */
+    .category-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 32px;
+        justify-content: center;
+    }
+
+    .category-pill {
+        font-size: 0.82rem;
+        font-weight: 600;
+        padding: 6px 14px;
+        border-radius: 999px;
+        text-decoration: none !important;
+        transition: all 0.2s ease;
+        border: 1px solid transparent;
+    }
+
+    .pill-prof { background-color: #eff6ff; color: #1e3a8a !important; border-color: #bfdbfe; }
+    .pill-prof:hover { background-color: #dbeafe; }
+
+    .pill-tech { background-color: #f0fdfa; color: #115e59 !important; border-color: #99f6e4; }
+    .pill-tech:hover { background-color: #ccfbf1; }
+
+    .pill-collab { background-color: #fffbeb; color: #92400e !important; border-color: #fde68a; }
+    .pill-collab:hover { background-color: #fef3c7; }
+
+    .pill-student { background-color: #f5f3ff; color: #5b21b6 !important; border-color: #ddd6fe; }
+    .pill-student:hover { background-color: #ede9fe; }
+
+    /* Section headings */
+    .category-heading {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: #1e293b;
+        margin: 34px 0 16px 0;
+        padding-bottom: 8px;
+        border-bottom: 2px solid #e2e8f0;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .category-dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        display: inline-block;
+    }
+
+    .dot-prof { background-color: #1e3a8a; }
+    .dot-tech { background-color: #0d9488; }
+    .dot-collab { background-color: #d97706; }
+    .dot-student { background-color: #7c3aed; }
+
+    /* Member card */
+    .member-card {
+        display: flex;
+        align-items: flex-start;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-left-width: 5px;
+        border-radius: 12px;
+        padding: 24px;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .member-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Category border colors */
+    .card-prof { border-left-color: #1e3a8a; }
+    .card-tech { border-left-color: #0d9488; }
+    .card-collab { border-left-color: #d97706; }
+    .card-student { border-left-color: #7c3aed; }
+
+    /* Avatar */
+    .member-avatar-container {
+        flex-shrink: 0;
+        margin-right: 24px;
+    }
+
+    .member-avatar {
+        width: 112px;
+        height: 112px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 3px solid #f8fafc;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+        background-color: #e2e8f0;
+    }
+
+    /* Info and headers */
+    .member-info {
+        flex-grow: 1;
+    }
+
+    .member-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 6px;
+    }
+
+    .member-name {
+        font-size: 1.35rem;
+        font-weight: 700;
+        color: #1e3a8a;
+        margin: 0;
+        margin-right: 4px;
+    }
+
+    /* Institution and category badges */
+    .badge-inst, .badge-cat {
+        font-size: 0.72rem;
+        font-weight: 700;
+        padding: 3px 9px;
+        border-radius: 999px;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+    }
+
+    .badge-unab {
+        background-color: #fee2e2;
+        color: #991b1b;
+        border: 1px solid #fecaca;
+    }
+
+    .badge-uc {
+        background-color: #dbeafe;
+        color: #1e40af;
+        border: 1px solid #bfdbfe;
+    }
+
+    .badge-prof {
+        background-color: #eff6ff;
+        color: #1e3a8a;
+        border: 1px solid #bfdbfe;
+    }
+
+    .badge-tech {
+        background-color: #f0fdfa;
+        color: #115e59;
+        border: 1px solid #99f6e4;
+    }
+
+    .badge-collab {
+        background-color: #fffbeb;
+        color: #92400e;
+        border: 1px solid #fde68a;
+    }
+
+    .badge-student {
+        background-color: #f5f3ff;
+        color: #5b21b6;
+        border: 1px solid #ddd6fe;
+    }
+
+    /* ORCID link */
+    .link-orcid {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 0.76rem;
+        font-weight: 600;
+        color: #334155 !important;
+        background-color: #f8fafc;
+        border: 1px solid #cbd5e1;
+        border-radius: 999px;
+        padding: 2px 10px 2px 6px;
+        text-decoration: none !important;
+        transition: all 0.15s ease;
+    }
+
+    .link-orcid:hover {
+        background-color: #f0fdf4;
+        border-color: #86efac;
+        color: #166534 !important;
+    }
+
+    .orcid-icon {
+        width: 15px;
+        height: 15px;
+        flex-shrink: 0;
+    }
+
+    .member-role {
+        font-size: 0.88rem;
+        font-weight: 600;
+        color: #475569;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+    }
+
+    .member-bio {
+        font-size: 0.98rem;
+        line-height: 1.65;
+        color: #334155;
+        margin: 0;
+        text-align: left;
+    }
+
+    /* Synergy box */
+    .synergy-box {
+        background-color: #f0fdf4;
+        border-left: 4px solid #16a34a;
+        padding: 22px 24px;
+        margin-top: 36px;
+        border-radius: 0 12px 12px 0;
+    }
+
+    .synergy-title {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #14532d;
+        margin: 0 0 8px 0;
+    }
+
+    .synergy-text {
+        font-size: 0.96rem;
+        line-height: 1.65;
+        color: #166534;
+        margin: 0;
+        font-style: italic;
+    }
+
+    /* Join the Team box */
+    .join-box {
+        background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+        color: #ffffff;
+        border-radius: 12px;
+        padding: 32px 24px;
+        margin-top: 32px;
+        text-align: center;
+        box-shadow: 0 10px 15px -3px rgba(30, 58, 138, 0.2);
+    }
+
+    .join-title {
+        font-size: 1.4rem;
+        font-weight: 700;
+        margin: 0 0 10px 0;
+        color: #ffffff;
+    }
+
+    .join-text {
+        font-size: 0.98rem;
+        line-height: 1.6;
+        color: #e2e8f0;
+        margin: 0 auto 22px auto;
+        max-width: 720px;
+    }
+
+    .join-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background-color: #ffffff;
+        color: #1e3a8a !important;
+        font-weight: 700;
+        font-size: 0.95rem;
+        padding: 12px 24px;
+        border-radius: 8px;
+        text-decoration: none !important;
+        transition: all 0.2s ease;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.12);
+    }
+
+    .join-btn:hover {
+        background-color: #f8fafc;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.18);
+    }
+
+    @media (max-width: 640px) {
+        .institutions-bar {
+            gap: 24px;
+            padding: 14px 16px;
+        }
+        .logo-item img {
+            height: 48px;
+        }
+        .member-card {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            border-left-width: 1px;
+            border-top-width: 5px;
+        }
+        .card-prof { border-top-color: #1e3a8a; }
+        .card-tech { border-top-color: #0d9488; }
+        .card-collab { border-top-color: #d97706; }
+        .card-student { border-top-color: #7c3aed; }
+        .member-avatar-container {
+            margin-right: 0;
+            margin-bottom: 16px;
+        }
+        .member-header {
+            justify-content: center;
+        }
+        .member-bio {
+            text-align: left;
+        }
+    }
+</style>
+
+<section class="team-container">
+    <h2 class="team-title">Research &amp; Organizing Team</h2>
+
+    <!-- Institutional Logos -->
+    <div class="institutions-bar">
+        <span class="institutions-label">Participating Institutions</span>
+        <div class="logo-item">
+            <img src="{{ '/Figuras/unab.png' | relative_url }}" alt="Universidad Andrés Bello (UNAB)" loading="lazy">
+        </div>
+        <div class="logo-item">
+            <img src="{{ '/Figuras/uc.png' | relative_url }}" alt="Pontificia Universidad Católica de Chile (UC)" loading="lazy">
+        </div>
+    </div>
+
+    <!-- Quick navigation by role -->
+    <nav class="category-nav" aria-label="Team categories">
+        <a href="#profesores" class="category-pill pill-prof">Faculty &amp; Researchers (3)</a>
+        <a href="#personal-tecnico" class="category-pill pill-tech">Technical Staff (1)</a>
+        <a href="#colaboradores" class="category-pill pill-collab">Collaborator (1)</a>
+        <a href="#alumnos" class="category-pill pill-student">Students (4)</a>
+    </nav>
+
+    <!-- ==========================================
+         1. FACULTY & RESEARCHERS
+         ========================================== -->
+    <h3 id="profesores" class="category-heading">
+        <span class="category-dot dot-prof"></span>
+        Faculty &amp; Researchers
+    </h3>
+
+    <!-- Dra. M. Daniela Cornejo -->
+    <article class="member-card card-prof">
+        <div class="member-avatar-container">
+            <img class="member-avatar"
+                 src="{{ '/images/DM.jpg' | relative_url }}"
+                 alt="Dra. M. Daniela Cornejo"
+                 loading="lazy"
+                 onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22112%22 height=%22112%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23dbeafe%22/><text x=%2250%25%22 y=%2255%25%22 font-family=%22sans-serif%22 font-size=%2234%22 font-weight=%22bold%22 fill=%22%231e3a8a%22 text-anchor=%22middle%22>DC</text></svg>';">
+        </div>
+        <div class="member-info">
+            <div class="member-header">
+                <h4 class="member-name">Dra. M. Daniela Cornejo</h4>
+                <span class="badge-inst badge-uc">UC</span>
+                <span class="badge-cat badge-prof">Faculty / Researcher</span>
+                <a class="link-orcid" href="https://orcid.org/0009-0003-0425-5721" target="_blank" rel="noopener noreferrer" title="View ORCID profile">
+                    <svg class="orcid-icon" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#FFF" d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7C191.7 111.2 178 93 148 93h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/></svg>
+                    ORCID
+                </a>
+            </div>
+            <div class="member-role">Scientific Committee · External Co-Investigator</div>
+            <p class="member-bio">B.Sc. in Physics, Ph.D. in Medical Physics, and joint faculty member at the Department of Psychiatry (School of Medicine) and the Institute of Physics at UC. She holds an extensive scientific track record in advanced neuroimaging and functional magnetic resonance imaging (fMRI), overseeing the neuroscientific validation and clinical applicability of findings in glioma patients.</p>
+        </div>
+    </article>
+
+    <!-- Dr. Ignacio Espinoza -->
+    <article class="member-card card-prof">
+        <div class="member-avatar-container">
+            <img class="member-avatar"
+                 src="{{ '/images/IE.jpg' | relative_url }}"
+                 alt="Dr. Ignacio Espinoza"
+                 loading="lazy"
+                 onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22112%22 height=%22112%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23dbeafe%22/><text x=%2250%25%22 y=%2255%25%22 font-family=%22sans-serif%22 font-size=%2234%22 font-weight=%22bold%22 fill=%22%231e3a8a%22 text-anchor=%22middle%22>IE</text></svg>';">
+        </div>
+        <div class="member-info">
+            <div class="member-header">
+                <h4 class="member-name">Dr. Ignacio Espinoza</h4>
+                <span class="badge-inst badge-uc">UC</span>
+                <span class="badge-cat badge-prof">Faculty / Researcher</span>
+                <a class="link-orcid" href="https://orcid.org/0000-0003-2400-4498" target="_blank" rel="noopener noreferrer" title="View ORCID profile">
+                    <svg class="orcid-icon" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#FFF" d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7C191.7 111.2 178 93 148 93h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/></svg>
+                    ORCID
+                </a>
+            </div>
+            <div class="member-role">Scientific Committee · External Co-Investigator</div>
+            <p class="member-bio">Industrial Civil Engineer with an Academic Diploma in Electrical Engineering, B.Sc. in Physics, and Ph.D. in Physics. He is a faculty member at the Institute of Physics at Pontificia Universidad Católica de Chile (UC), where he leads a prominent research line in medical physics. He brings expertise in complex computational analysis and optimization of the radiomic extraction <em>pipeline</em>.</p>
+        </div>
+    </article>
+
+    <!-- Dra. Pamela Franco -->
+    <article class="member-card card-prof">
+        <div class="member-avatar-container">
+            <img class="member-avatar"
+                 src="{{ '/images/PF.jpg' | relative_url }}"
+                 alt="Dra. Pamela Franco"
+                 loading="lazy"
+                 onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22112%22 height=%22112%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23dbeafe%22/><text x=%2250%25%22 y=%2255%25%22 font-family=%22sans-serif%22 font-size=%2234%22 font-weight=%22bold%22 fill=%22%231e3a8a%22 text-anchor=%22middle%22>PF</text></svg>';">
+        </div>
+        <div class="member-info">
+            <div class="member-header">
+                <h4 class="member-name">Dra. Pamela Franco</h4>
+                <span class="badge-inst badge-unab">UNAB</span>
+                <span class="badge-cat badge-prof">Faculty / Researcher</span>
+                <a class="link-orcid" href="https://orcid.org/0000-0001-7629-3653" target="_blank" rel="noopener noreferrer" title="View ORCID profile">
+                    <svg class="orcid-icon" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#FFF" d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7C191.7 111.2 178 93 148 93h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/></svg>
+                    ORCID
+                </a>
+            </div>
+            <div class="member-role">Workshop Chair, Webmaster &amp; Technical Support · Principal Investigator</div>
+            <p class="member-bio">Physical Engineer, Medical Physicist, and Ph.D. in Engineering Sciences (Electrical Engineering). Faculty member at the School of Engineering at Universidad Andrés Bello (UNAB), specializing in advanced medical image processing, <em>machine learning</em>, and Explainable Artificial Intelligence (XAI). In this project, she leads strategic direction, predictive model design, and radiomic biomarker integration, as well as web platform development and technical support management for the event.</p>
+        </div>
+    </article>
+
+    <!-- ==========================================
+         2. TECHNICAL STAFF
+         ========================================== -->
+    <h3 id="personal-tecnico" class="category-heading">
+        <span class="category-dot dot-tech"></span>
+        Technical Staff
+    </h3>
+
+    <!-- Mg. Cristian Montalba -->
+    <article class="member-card card-tech">
+        <div class="member-avatar-container">
+            <img class="member-avatar"
+                 src="{{ '/images/CM.jpg' | relative_url }}"
+                 alt="Cristian Montalba"
+                 loading="lazy"
+                 onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22112%22 height=%22112%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23ccfbf1%22/><text x=%2250%25%22 y=%2255%25%22 font-family=%22sans-serif%22 font-size=%2234%22 font-weight=%22bold%22 fill=%22%23115e59%22 text-anchor=%22middle%22>CM</text></svg>';">
+        </div>
+        <div class="member-info">
+            <div class="member-header">
+                <h4 class="member-name">Mg. Cristian Montalba</h4>
+                <span class="badge-inst badge-uc">UC</span>
+                <span class="badge-cat badge-tech">Technical Staff</span>
+                <a class="link-orcid" href="https://orcid.org/0000-0003-3370-0233" target="_blank" rel="noopener noreferrer" title="View ORCID profile">
+                    <svg class="orcid-icon" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#FFF" d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7C191.7 111.2 178 93 148 93h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/></svg>
+                    ORCID
+                </a>
+            </div>
+            <div class="member-role">Biomedical Data Management &amp; Sponsorships</div>
+            <p class="member-bio">Radiologic Technologist, M.Sc. in Health Sciences Research, and researcher at the Biomedical Imaging Center (CIB) at UC. Specializing in magnetic resonance imaging (MRI) neuroscience data processing and management, he oversees the anonymization, curation, and structuring of biomedical databases, while actively collaborating on outreach and sponsorship acquisition for the workshop.</p>
+        </div>
+    </article>
+
+    <!-- ==========================================
+         3. COLLABORATOR
+         ========================================== -->
+    <h3 id="colaboradores" class="category-heading">
+        <span class="category-dot dot-collab"></span>
+        Collaborator
+    </h3>
+
+    <!-- Manuel Chapa -->
+    <article class="member-card card-collab">
+        <div class="member-avatar-container">
+            <img class="member-avatar"
+                 src="{{ '/images/MC.png' | relative_url }}"
+                 alt="Manuel Chapa"
+                 loading="lazy"
+                 onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22112%22 height=%22112%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23fef3c7%22/><text x=%2250%25%22 y=%2255%25%22 font-family=%22sans-serif%22 font-size=%2234%22 font-weight=%22bold%22 fill=%22%2392400e%22 text-anchor=%22middle%22>MC</text></svg>';">
+        </div>
+        <div class="member-info">
+            <div class="member-header">
+                <h4 class="member-name">Manuel Chapa</h4>
+                <span class="badge-inst badge-uc">UC</span>
+                <span class="badge-cat badge-collab">Collaborator</span>
+            </div>
+            <div class="member-role">3D Award Design &amp; Manufacturing · PhD Candidate</div>
+            <p class="member-bio">Chemist and Ph.D. candidate in Engineering Sciences (Electrical Engineering) at UC. Specialist responsible for the conceptual design, 3D modeling, and 3D printing of trophies and awards for the Scientific Poster Competition, combining additive manufacturing technology with custom aesthetics for the workshop.</p>
+        </div>
+    </article>
+
+    <!-- ==========================================
+         4. STUDENTS
+         ========================================== -->
+    <h3 id="alumnos" class="category-heading">
+        <span class="category-dot dot-student"></span>
+        Students
+    </h3>
+
+    <!-- Alejandra Espinoza -->
+    <article class="member-card card-student">
+        <div class="member-avatar-container">
+            <img class="member-avatar"
+                 src="{{ '/images/AE.jpg' | relative_url }}"
+                 alt="Alejandra Espinoza"
+                 loading="lazy"
+                 onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22112%22 height=%22112%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23ede9fe%22/><text x=%2250%25%22 y=%2255%25%22 font-family=%22sans-serif%22 font-size=%2234%22 font-weight=%22bold%22 fill=%22%235b21b6%22 text-anchor=%22middle%22>AE</text></svg>';">
+        </div>
+        <div class="member-info">
+            <div class="member-header">
+                <h4 class="member-name">Alejandra Espinoza</h4>
+                <span class="badge-inst badge-unab">UNAB</span>
+                <span class="badge-cat badge-student">Student</span>
+            </div>
+            <div class="member-role">Physical Engineering Student</div>
+            <p class="member-bio">Physical Engineering student at UNAB. Within the group, she works on diffusion magnetic resonance imaging in glioma patients, focusing specifically on tractography analysis using AI.</p>
+        </div>
+    </article>
+
+    <!-- Katerinne Flores -->
+    <article class="member-card card-student">
+        <div class="member-avatar-container">
+            <img class="member-avatar"
+                 src="{{ '/images/bio-photo.jpg' | relative_url }}"
+                 alt="Katerinne Flores"
+                 loading="lazy"
+                 onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22112%22 height=%22112%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23ede9fe%22/><text x=%2250%25%22 y=%2255%25%22 font-family=%22sans-serif%22 font-size=%2234%22 font-weight=%22bold%22 fill=%22%235b21b6%22 text-anchor=%22middle%22>KF</text></svg>';">
+        </div>
+        <div class="member-info">
+            <div class="member-header">
+                <h4 class="member-name">Katerinne Flores</h4>
+                <span class="badge-inst badge-uc">UC</span>
+                <span class="badge-cat badge-student">Student</span>
+            </div>
+            <div class="member-role">Research Student · Incoming M.Sc. Student in Medical Physics</div>
+            <p class="member-bio">B.Sc. in Physics from UC and incoming M.Sc. student in Medical Physics at UC starting March 2027. She works in functional magnetic resonance imaging, with experience in rs-fMRI processing using <em>Human Connectome Project</em> datasets and AFNI software.</p>
+        </div>
+    </article>
+
+    <!-- Francisco Puente -->
+    <article class="member-card card-student">
+        <div class="member-avatar-container">
+            <img class="member-avatar"
+                 src="{{ '/images/FP.png' | relative_url }}"
+                 alt="Francisco Puente"
+                 loading="lazy"
+                 onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22112%22 height=%22112%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23ede9fe%22/><text x=%2250%25%22 y=%2255%25%22 font-family=%22sans-serif%22 font-size=%2234%22 font-weight=%22bold%22 fill=%22%235b21b6%22 text-anchor=%22middle%22>FP</text></svg>';">
+        </div>
+        <div class="member-info">
+            <div class="member-header">
+                <h4 class="member-name">Francisco Puente</h4>
+                <span class="badge-inst badge-uc">UC</span>
+                <span class="badge-cat badge-student">Student</span>
+            </div>
+            <div class="member-role">M.Sc. Student in Medical Physics</div>
+            <p class="member-bio">Physicist from Escuela Politécnica Nacional (Quito, Ecuador) and currently an M.Sc. student in Medical Physics at UC. He works on glioma segmentation algorithms using <em>machine learning</em>, covering MRI database management, image processing, and model performance evaluation.</p>
+        </div>
+    </article>
+
+    <!-- Cristóbal Zapata -->
+    <article class="member-card card-student">
+        <div class="member-avatar-container">
+            <img class="member-avatar"
+                 src="{{ '/images/CZ.png' | relative_url }}"
+                 alt="Cristóbal Zapata"
+                 loading="lazy"
+                 onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22112%22 height=%22112%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23ede9fe%22/><text x=%2250%25%22 y=%2255%25%22 font-family=%22sans-serif%22 font-size=%2234%22 font-weight=%22bold%22 fill=%22%235b21b6%22 text-anchor=%22middle%22>CZ</text></svg>';">
+        </div>
+        <div class="member-info">
+            <div class="member-header">
+                <h4 class="member-name">Cristóbal Zapata</h4>
+                <span class="badge-inst badge-uc">UC</span>
+                <span class="badge-cat badge-student">Student</span>
+            </div>
+            <div class="member-role">M.Sc. Student in Medical Physics</div>
+            <p class="member-bio">B.Sc. in Physics from UC and M.Sc. student in Medical Physics at UC. Within the group, he works on functional magnetic resonance imaging in glioma patients, with specialized experience in analyzing alterations in the Default Mode Network (DMN) in the presence of gliomas.</p>
+        </div>
+    </article>
+
+    <!-- Synergy -->
+    <div class="synergy-box">
+        <h3 class="synergy-title">Cutting-Edge Interdisciplinary Synergy</h3>
+        <p class="synergy-text">What makes this team unique is the exact convergence of its disciplines. It is rare to bring together advanced capabilities in Medical Physics, Explainable Artificial Intelligence, and Clinical Informatics within a single project. This collaboration between UNAB and UC enables the project not only to develop high-precision algorithms, but also to ensure they are medically and physically interpretable, transforming complex multimodal MRI data into real, reliable diagnostic tools for neuro-oncology in Chile.</p>
+    </div>
+
+    <!-- Join Us -->
+    <div class="join-box">
+        <h3 class="join-title">Join Our Group or Collaborate With Us</h3>
+        <p class="join-text">
+            We are continuously looking for undergraduate and graduate thesis students as well as researchers interested in Artificial Intelligence, Medical Physics, and Neuro-oncology. If you would like to conduct your thesis, project, or collaborate with us toward our activities and the Glioma Workshop, write directly to our official email.
+        </p>
+        <a href="mailto:neurooncologia.ia@gmail.com?subject=Inquiry%20/%20Application%20-%20Glioma%20Workshop" class="join-btn">
+            <i class="fas fa-envelope" aria-hidden="true"></i> Contact neurooncologia.ia@gmail.com
+        </a>
+    </div>
+</section>

@@ -1,24 +1,37 @@
+# Menú en Español (por defecto)
 main:
   - title: "About"
     url: /
-
   - title: "Proyectos"
     url: /proyectos/
-
   - title: "Publicaciones"
     url: /publicaciones/
-
   - title: "Equipo"
     url: /equipo/
-
   - title: "Evento 2026"
     url: /evento-2026/
-
   - title: "Prensa"
     url: /prensa/
-
   - title: "Juegos"
     url: /juegos/
-
   - title: "Redes"
     url: /redes/
+
+# Menú en Inglés
+en:
+  - title: "About"
+    url: /en/
+  - title: "Projects"
+    url: /en/proyectos/
+  - title: "Publications"
+    url: /en/publicaciones/
+  - title: "Team"
+    url: /en/equipo/
+  - title: "2026 Event"
+    url: /en/evento-2026/
+  - title: "Press"
+    url: /en/prensa/
+  - title: "Games"
+    url: /en/juegos/
+  - title: "Networks"
+    url: /en/redes/
