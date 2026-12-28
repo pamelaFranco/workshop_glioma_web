@@ -27,7 +27,7 @@ author_profile: true
 
 <p style="text-align: left;">
   <a href="https://www.itm.edu.co" target="_blank" rel="noopener noreferrer">
-    <img src="https://github.com/pamelaFranco/workshop_glioma/raw/main/Figuras/rebeccaia.svg" alt="Logo REBECCA-IA" width="220"/>
+    <img src="/Figuras/rebeccaia.svg" alt="Logo REBECCA-IA" width="220"/>
   </a>
 </p>
 
@@ -38,7 +38,7 @@ author_profile: true
   <tr>
     <td width="25%" style="text-align: center; vertical-align: middle; padding: 10px;">
       <a href="https://www.ismrm.org/ismrt/" target="_blank" rel="noopener noreferrer">
-        <img src="Figuras/ISMRT.svg" alt="Logo ISMRT" width="180"/>
+        <img src="/Figuras/ISMRT.svg" alt="Logo ISMRT" width="180"/>
       </a>
     </td>
     <td width="75%" style="vertical-align: middle; padding: 10px; line-height: 1.5;">

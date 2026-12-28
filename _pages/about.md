@@ -481,7 +481,7 @@ redirect_from:
 
     <!-- VISOR 3D INTERACTIVO -->
     <div class="gl-viewer-hero">
-      <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/Paciente1_3DbrainTumor.gif" alt="Reconstrucción 3D de tumor cerebral en MRI" />
+      <img src="/Figuras/Paciente1_3DbrainTumor.gif" alt="Reconstrucción 3D de tumor cerebral en MRI" />
       <div class="gl-viewer-caption">
         <span><span class="gl-live-dot"></span>Reconstrucción Volumétrica 3D</span>
         <span>MRI Multimodal</span>
@@ -509,7 +509,7 @@ redirect_from:
     <!-- Tarjeta 1: Segmentación Axial -->
     <div class="gl-media-card">
       <div class="gl-media-frame">
-        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/axial_tumor.gif" alt="Segmentación volumétrica corte a corte" />
+        <img src="/Figuras/axial_tumor.gif" alt="Segmentación volumétrica corte a corte" />
       </div>
       <div class="gl-media-info">
         <span class="gl-media-tag">Segmentación 3D</span>
@@ -521,7 +521,7 @@ redirect_from:
     <!-- Tarjeta 2: Tractografía / Fibras -->
     <div class="gl-media-card">
       <div class="gl-media-frame">
-        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/Mosaico_Fibras_Vibrante.png" alt="Tractografía y lesión tumoral" />
+        <img src="/Figuras/Mosaico_Fibras_Vibrante.png" alt="Tractografía y lesión tumoral" />
       </div>
       <div class="gl-media-info">
         <span class="gl-media-tag" style="background: rgba(244, 63, 94, 0.2); color: #fb7185;">Conectómica & DTI</span>
@@ -533,7 +533,7 @@ redirect_from:
     <!-- Tarjeta 3: Vectores DTI DEC -->
     <div class="gl-media-card">
       <div class="gl-media-frame">
-        <img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/06_DTI_DEC_Vectores_Calculados.png" alt="Mapas de dirección principal de difusión DTI" />
+        <img src="/Figuras/06_DTI_DEC_Vectores_Calculados.png" alt="Mapas de dirección principal de difusión DTI" />
       </div>
       <div class="gl-media-info">
         <span class="gl-media-tag" style="background: rgba(52, 211, 153, 0.2); color: #34d399;">Física de Difusión</span>
@@ -623,8 +623,8 @@ redirect_from:
   </div>
 
   <div class="gl-logo-grid">
-    <div class="gl-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/unab.png" alt="Universidad Andrés Bello (UNAB)" /></div>
-    <div class="gl-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/uc.png" alt="Pontificia Universidad Católica de Chile (UC)" /></div>
+    <div class="gl-logo-item"><img src="/Figuras/unab.png" alt="Universidad Andrés Bello (UNAB)" /></div>
+    <div class="gl-logo-item"><img src="/Figuras/uc.png" alt="Pontificia Universidad Católica de Chile (UC)" /></div>
   </div>
 
 </div>

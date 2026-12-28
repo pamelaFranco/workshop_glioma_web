@@ -34,7 +34,7 @@
 
     p.preload = function() {
       imgOriginal = p.loadImage(
-        'https://raw.githubusercontent.com/pamelaFranco/workshop_glioma/main/Figuras/brain_mri.png',
+        '/Figuras/brain_mri.png',
         (img) => {
           imageLoadedSuccess = true;
           img.resize(IMG_WIDTH, IMG_HEIGHT);

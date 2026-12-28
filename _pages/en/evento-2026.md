@@ -969,14 +969,14 @@ author_profile: true
     <h3 class="ws-collab-heading">Institutions &amp; Collaborators</h3>
 
     <div class="ws-logo-grid">
-      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/unab.png" alt="UNAB" /></div>
-      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/uc.png" alt="UC" /></div>
-      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/falp.png" alt="FALP" /></div>
-      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/ISMRT.png" alt="ISMRT" /></div>
-      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/ieee-embs.png" alt="IEEE EMBS" /></div>
-      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/iHEALTH.png" alt="iHEALTH" /></div>
-      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/guerbet.jpg" alt="Guerbet" /></div>
-      <div class="ws-logo-item"><img src="https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/rebeccaia.jpg" alt="REBECCA-IA" style="border-radius: 6px;" /></div>
+      <div class="ws-logo-item"><img src="/Figuras/unab.png" alt="UNAB" /></div>
+      <div class="ws-logo-item"><img src="/Figuras/uc.png" alt="UC" /></div>
+      <div class="ws-logo-item"><img src="/Figuras/falp.png" alt="FALP" /></div>
+      <div class="ws-logo-item"><img src="/Figuras/ISMRT.png" alt="ISMRT" /></div>
+      <div class="ws-logo-item"><img src="/Figuras/ieee-embs.png" alt="IEEE EMBS" /></div>
+      <div class="ws-logo-item"><img src="/Figuras/iHEALTH.png" alt="iHEALTH" /></div>
+      <div class="ws-logo-item"><img src="/Figuras/guerbet.jpg" alt="Guerbet" /></div>
+      <div class="ws-logo-item"><img src="/Figuras/rebeccaia.jpg" alt="REBECCA-IA" style="border-radius: 6px;" /></div>
     </div>
 
     <div class="ws-footer-grant">

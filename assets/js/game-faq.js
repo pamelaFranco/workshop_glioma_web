@@ -38,7 +38,7 @@
         '/workshop_glioma_web/Figuras/warhol_brain_fixed.png',
         () => console.log("Imagen MRI cargada."),
         () => {
-          imgWarhol = p.loadImage('https://raw.githubusercontent.com/pamelaFranco/workshop_glioma_web/master/Figuras/warhol_brain_fixed.png');
+          imgWarhol = p.loadImage('/Figuras/warhol_brain_fixed.png');
         }
       );
     };
